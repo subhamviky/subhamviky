@@ -6,6 +6,22 @@
 
 > **Status:** Solo-authored architecture R&D, actively evolving. The architectural spikes and the completed projects built from them exercise the framework ideas on non-production workloads; nothing here claims production validation unless a repository explicitly states otherwise.
 
+## In one sentence
+
+> **A reusable engineering platform that translates business and architectural requirements into governed, AI-enabled applications, with reusable execution contracts, cloud adapters, deterministic transaction boundaries and automated verification.**
+
+## The Framework Family at a Glance
+
+| Name | What it is, in one line | Where |
+|---|---|---|
+| **E2A** | the runtime: execution contracts and deterministic transaction boundaries (idempotent claims, approvals, outbox, identity), with cloud adapters for AWS, Google Cloud and Azure | [`e2a-framework`](https://github.com/subhamviky/e2a-framework) |
+| **A2C**, with **G2C** and **P0** | the generator: turns one request file into a governed project (code on E2A, infrastructure as code, a CI/CD pipeline, an evaluation gate) | [`a2c-framework`](https://github.com/subhamviky/a2c-framework) |
+| **e2a-managed-providers** | model providers behind E2A's contracts, chosen by configuration | [`e2a-managed-providers`](https://github.com/subhamviky/e2a-managed-providers) |
+| **DSA** | small deterministic algorithms the services use (exact match, bounded subset search, bounds) | [`capability-oriented-dsa`](https://github.com/subhamviky/capability-oriented-dsa) |
+| **AI-DLC** and **Deterministic CQRS** | the build pipeline (scaffold, build, evaluate, gate) and E2A's profile for command, query and saga paths | inside E2A and A2C |
+
+**Proof in a minute.** Four services built on it run together on a real cloud: [the assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant), [settlement](https://github.com/subhamviky/financial-settlement-platform), [reconciliation](https://github.com/subhamviky/payment-reconciliation-engine) and [order-to-cash](https://github.com/subhamviky/order-to-cash-agentic-ai). The platform's measured effect, including the numbers that are not flattering, is in [`platform-leverage.md`](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/platform-leverage.md).
+
 ## The Journey at a Glance
 
 ```text
