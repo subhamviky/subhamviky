@@ -4,6 +4,8 @@
 
 *Translating 13+ years of enterprise transaction integrity, distributed-systems discipline, and cloud-native architecture into governed Agentic AI systems.*
 
+**📖 [Architecture Journey: Enterprise → Cloud Native → Agentic AI](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey)**: why I built these frameworks, with a worked example, the evidence and its limits.
+
 > **Status:** Solo-authored architecture R&D, actively evolving. The architectural spikes and the completed projects built from them exercise the framework ideas on non-production workloads; nothing here claims production validation unless a repository explicitly states otherwise.
 
 ## In one sentence
