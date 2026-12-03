@@ -36,7 +36,7 @@
 | Project | 1. The spike | 3. The completed project | What the frameworks changed |
 |---|---|---|---|
 | **Financial Settlement Platform** | [`spike/v1-original`](https://github.com/subhamviky/financial-settlement-platform/tree/spike/v1-original): three Java services, Kafka, Redis, Spring AI | [`main`](https://github.com/subhamviky/financial-settlement-platform): CQRS ledger with saga and outbox + Python audit agent · Azure IaC | E2A Deterministic CQRS profile, E2A agent + RAG |
-| **Payment Reconciliation Engine** | [`spike/v1-original`](https://github.com/subhamviky/payment-reconciliation-engine/tree/spike/v1-original): serverless payment intake on AWS, agent layer planned | [`main`](https://github.com/subhamviky/aws-reconciliation-engine): DSA-governed matching, agent proposes / rules decide, ledger write-offs · AWS IaC applied in CI | DSA, E2A propose-authorize-confirm |
+| **Payment Reconciliation Engine** | [`spike/v1-original`](https://github.com/subhamviky/payment-reconciliation-engine/tree/spike/v1-original): serverless payment intake on AWS, agent layer planned | [`main`](https://github.com/subhamviky/payment-reconciliation-engine): DSA-governed matching, agent proposes / rules decide, ledger write-offs · AWS IaC applied in CI | DSA, E2A propose-authorize-confirm |
 | **Order-to-Cash Agentic AI** | [`spike/v1-original`](https://github.com/subhamviky/order-to-cash-agentic-ai/tree/spike/v1-original): five-agent LangGraph design on Bedrock | [`main`](https://github.com/subhamviky/order-to-cash-agentic-ai): five E2A agents, governed tools, human approval, release gate · GCP IaC | E2A workflow, tools, governance, AI-DLC gate |
 
 Every completed service was scaffolded by the AI-DLC pipeline (P0 + G2C + A2C) from one request file, and the three projects run together in one end-to-end demo (`landscape-demo`, 16 checked steps): an order in plain language, a settlement in the ledger, a bank statement reconciled, a write-off posted back.
@@ -62,6 +62,8 @@ The framework family did not begin as a top-down attempt to invent abstractions 
 It emerged through **architectural spikes** I built to explore and validate how enterprise-grade reliability, transaction integrity, integration, observability, and failure-management principles translate into cloud-native and Agentic AI runtimes.
 
 Those spikes repeatedly exposed structural correspondence across runtime generations. The implementation technologies changed, but responsibilities such as contracts, idempotency, execution context, policy, observability, reconciliation, failure isolation, and deterministic systems of record remained important.
+
+**My architecture journey: enterprise → cloud native → agentic AI.** The framework thinking comes from asking which enterprise responsibilities survive a change of runtime and which change fundamentally. The reasoning, with the evidence and its limits, is in the [architecture journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey) (public concepts only; architectural validation on synthetic data, not production experience).
 
 ### Evolution of the architecture R&D
 
