@@ -57,6 +57,10 @@ A second principle follows from this:
 
 ---
 
+### Production Engineering Foundations
+
+This work builds on 13+ years of enterprise engineering, including nearly a decade of ownership of a shared charge-calculation platform. The responsibilities that modern cloud-native architectures address (background execution, asynchronous decoupling, transactional consistency, reliability, authorization, observability, recovery) are ones I met in enterprise production, so I started from those stable responsibilities and business invariants, studied how their mechanisms and guarantees change across runtimes, and tested the correspondence in independent implementations. The reference applications (charge-style settlement, reconciliation, orders and approvals) run on synthetic data and reproduce no employer system. Agentic AI adds probabilistic reasoning, retrieval, tool selection and evaluation on top of the same foundation. The mappings, with an evidence tag on every row and what is *not* validated, are in [production engineering transferability](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/04-production-engineering-transferability.md).
+
 ## How the Framework Family Emerged
 
 The framework family did not begin as a top-down attempt to invent abstractions for Agentic AI.
