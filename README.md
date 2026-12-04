@@ -1,343 +1,666 @@
+
 # Hi, I'm Subham Gupta 👋
 
-**Principal Engineer and Systems Architect & AI Architecture Framework Author | Enterprise-to-Cloud & Agentic AI Architecture**
+**Staff / Principal Platform & Agentic AI Engineering | Enterprise AI Architecture & Integration | Systems Architect & AI Architecture Framework Author**
 
-*Translating 13+ years of enterprise transaction integrity, distributed-systems discipline, and cloud-native architecture into governed Agentic AI systems.*
+*Translating 13+ years of enterprise production engineering, transactional integrity and distributed-systems discipline into governed cloud-native and Agentic AI architectures.*
 
-**📖 [Architecture Journey: Enterprise → Cloud Native → Agentic AI](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey)**: why I built these frameworks, with a worked example, the evidence and its limits.
+---
 
-> **Status:** Solo-authored architecture R&D, actively evolving. The architectural spikes and the completed projects built from them exercise the framework ideas on non-production workloads; nothing here claims production validation unless a repository explicitly states otherwise.
+## 🚀 Explore My Work
 
-## In one sentence
+Choose an entry point based on your interests and available time.
 
-> **A reusable engineering platform that translates business and architectural requirements into governed, AI-enabled applications, with reusable execution contracts, cloud adapters, deterministic transaction boundaries and automated verification.**
-
-## The Framework Family at a Glance
-
-| Name | What it is, in one line | Where |
+| Entry Point | What You Will Find | Suggested Time |
 |---|---|---|
-| **E2A** | the runtime: execution contracts and deterministic transaction boundaries (idempotent claims, approvals, outbox, identity), with cloud adapters for AWS, Google Cloud and Azure | [`e2a-framework`](https://github.com/subhamviky/e2a-framework) |
-| **A2C**, with **G2C** and **P0** | the generator: turns one request file into a governed project (code on E2A, infrastructure as code, a CI/CD pipeline, an evaluation gate) | [`a2c-framework`](https://github.com/subhamviky/a2c-framework) |
-| **e2a-managed-providers** | model providers behind E2A's contracts, chosen by configuration | [`e2a-managed-providers`](https://github.com/subhamviky/e2a-managed-providers) |
-| **DSA** | small deterministic algorithms the services use (exact match, bounded subset search, bounds) | [`capability-oriented-dsa`](https://github.com/subhamviky/capability-oriented-dsa) |
-| **AI-DLC** and **Deterministic CQRS** | the build pipeline (scaffold, build, evaluate, gate) and E2A's profile for command, query and saga paths | inside E2A and A2C |
+| **[Interactive Enterprise Agentic Showcase](https://github.com/subhamviky/enterprise-agentic-showcase)** | An accessible walkthrough of the integrated enterprise finance landscape, business workflows, architecture, AI governance and human approvals | 2–5 minutes |
+| **[Architecture Journey: Enterprise → Cloud Native → Agentic AI](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey)** | How enterprise production engineering responsibilities translate across runtime generations, why the frameworks emerged, and the evidence and limitations behind them | 5–15 minutes |
+| **[Integrated Enterprise GenAI Reference Implementation](https://github.com/subhamviky/enterprise-finance-genai-assistant)** | Real Google Cloud deployment evidence, live LLM evaluations, financial workflows, governance controls and engineering validation | 10–20 minutes |
+| **[E2A Framework — Technical Deep Dive](https://github.com/subhamviky/e2a-framework)** | Runtime architecture, execution contracts, governed tools, deterministic transaction boundaries, implementation patterns and tests | Detailed technical review |
 
-**Proof in a minute.** Four services built on it run together on a real cloud: [the assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant), [settlement](https://github.com/subhamviky/financial-settlement-platform), [reconciliation](https://github.com/subhamviky/payment-reconciliation-engine) and [order-to-cash](https://github.com/subhamviky/order-to-cash-agentic-ai). The platform's measured effect, including the numbers that are not flattering, is in [`platform-leverage.md`](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/platform-leverage.md).
+**Start with the interactive showcase:** [Open Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/)
 
-## The Journey at a Glance
+The showcase provides guided architecture exploration, recorded cloud workflows, simulated governance scenarios and interactive demonstrations. It is a presentation and exploration layer, not an additional production business application.
 
-```text
- 1. ARCHITECTURAL SPIKES          2. FRAMEWORKS                  3. COMPLETED PROJECTS
-    (Mar - Apr 2026)                 (Apr - Nov 2026)               (Nov 2026)
- hands-on experiments that  -->   the recurring controls   -->   the same three systems,
- found the patterns and the       became reusable contracts:     rebuilt by consuming the
- gaps: the same controls          E2A, A2C, P0, G2C, AI-DLC,     frameworks; now one working
- rebuilt by hand everywhere       Deterministic CQRS, DSA        Order-to-Cash landscape
-```
+---
 
-| Project | 1. The spike | 3. The completed project | What the frameworks changed |
-|---|---|---|---|
-| **Financial Settlement Platform** | [`spike/v1-original`](https://github.com/subhamviky/financial-settlement-platform/tree/spike/v1-original): three Java services, Kafka, Redis, Spring AI | [`main`](https://github.com/subhamviky/financial-settlement-platform): CQRS ledger with saga and outbox + Python audit agent · Azure IaC | E2A Deterministic CQRS profile, E2A agent + RAG |
-| **Payment Reconciliation Engine** | [`spike/v1-original`](https://github.com/subhamviky/payment-reconciliation-engine/tree/spike/v1-original): serverless payment intake on AWS, agent layer planned | [`main`](https://github.com/subhamviky/payment-reconciliation-engine): DSA-governed matching, agent proposes / rules decide, ledger write-offs · AWS IaC applied in CI | DSA, E2A propose-authorize-confirm |
-| **Order-to-Cash Agentic AI** | [`spike/v1-original`](https://github.com/subhamviky/order-to-cash-agentic-ai/tree/spike/v1-original): five-agent LangGraph design on Bedrock | [`main`](https://github.com/subhamviky/order-to-cash-agentic-ai): five E2A agents, governed tools, human approval, release gate · GCP IaC | E2A workflow, tools, governance, AI-DLC gate |
+## Professional Foundation
 
-Every completed service was scaffolded by the AI-DLC pipeline (P0 + G2C + A2C) from one request file, and the three projects run together in one end-to-end demo (`landscape-demo`, 16 checked steps): an order in plain language, a settlement in the ledger, a bank statement reconciled, a write-off posted back.
+My work is grounded in **13+ years of enterprise product engineering, customer advisory, core platform development, architecture and technical leadership**, including nearly a decade of ownership of a financially critical shared charge-calculation platform at SAP.
 
-## Core Thesis
+My professional experience spans:
+
+- Shared transactional platform architecture and reusable business capabilities.
+- Financial correctness, transactional consistency, reliability and extensibility.
+- Enterprise modernization and evolving application consumption contracts.
+- Customer and partner advisory, complex production escalations and root-cause analysis.
+- Cross-organizational architecture, integration and technical leadership.
+- Long-term platform evolution, backward compatibility and production accountability.
+
+The independent architecture R&D presented here explores how the engineering judgment developed through that professional experience translates into modern cloud-native and Agentic AI systems.
+
+> **Production engineering experience is the foundation. Cloud-native and Agentic AI architectures are evolving applications of that foundation.**
+
+---
+
+## Core Thesis — The Evolution of Enterprise Consumption
 
 Enterprise modernization and Agentic AI are connected engineering problems.
 
-Agentic AI increases the architectural pressure for clean application contracts, deterministic transactional boundaries, explicit state, governed tools, observable execution paths, and reliable recovery. The runtime can change substantially while many of the core engineering invariants remain recognizable.
+Throughout my professional journey, the consumption mechanisms of enterprise transactional capabilities have evolved from native enterprise user interfaces toward service-oriented APIs and increasingly distributed integration models.
+
+I see Agentic AI as a further evolution of this consumption layer.
+
+```text
+        EVOLUTION OF ENTERPRISE CONSUMPTION
+
+    Native Enterprise UI
+    Human-driven business operations
+                |
+                v
+    Service-Oriented APIs
+    Programmatic business operations
+                |
+                v
+    Agentic AI
+    Probabilistic reasoning, retrieval,
+    orchestration and governed tool execution
+
+
+         CONTINUING ENGINEERING RESPONSIBILITIES
+
+    Business correctness     Transactional integrity
+    Reliability              Authorization
+    Extensibility            Auditability
+    Compatibility            Recovery
+```
+
+The consumption mechanisms change. The responsibility to preserve business correctness, transactional integrity and operational reliability remains.
+
+Agentic AI introduces additional architectural requirements:
+
+- Probabilistic reasoning and uncertain outputs.
+- Context management and knowledge retrieval.
+- Governed tool selection and execution.
+- Explicit authorization and bounded autonomy.
+- Evaluation of semantic quality and behavioral safety.
+- Model-specific reliability, latency and cost considerations.
+- Human oversight for material business decisions.
+
+These requirements extend established enterprise engineering responsibilities rather than eliminating them.
+
+Two principles guide my architectural work:
 
 > **Same enterprise engineering invariants. Different runtime. New implementation mechanisms.**
 
-A second principle follows from this:
-
-> **Probabilistic intelligence may propose an action. Deterministic enterprise controls must authorize, execute, and confirm material outcomes.**
+> **Probabilistic intelligence may propose an action. Deterministic enterprise controls must authorize, execute and confirm material outcomes.**
 
 ---
 
-### Production Engineering Foundations
+## 🌐 Integrated Enterprise Finance Reference Landscape
 
-This work builds on 13+ years of enterprise engineering, including nearly a decade of ownership of a shared charge-calculation platform. The responsibilities that modern cloud-native architectures address (background execution, asynchronous decoupling, transactional consistency, reliability, authorization, observability, recovery) are ones I met in enterprise production, so I started from those stable responsibilities and business invariants, studied how their mechanisms and guarantees change across runtimes, and tested the correspondence in independent implementations. The reference applications (charge-style settlement, reconciliation, orders and approvals) run on synthetic data and reproduce no employer system. Agentic AI adds probabilistic reasoning, retrieval, tool selection and evaluation on top of the same foundation. The mappings, with an evidence tag on every row and what is *not* validated, are in [production engineering transferability](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/04-production-engineering-transferability.md).
+The following independent reference applications explore how enterprise transactional systems can be augmented with governed Agentic AI while preserving deterministic business correctness.
 
-## How the Framework Family Emerged
+They are inspired by publicly understood enterprise transportation, charge calculation, settlement, invoicing and reconciliation workflows.
+
+All reference implementations use synthetic data and reproduce no employer system.
+
+```text
+                  ENTERPRISE FINANCE LANDSCAPE
+
+    +-------------------+
+    |   Order-to-Cash   |
+    | Orders & workflow |
+    +---------+---------+
+              |
+              v
+    +-------------------+
+    |    Financial      |
+    |    Settlement     |
+    | Ledger & audit    |
+    +---------+---------+
+              |
+              v
+    +-------------------+
+    |     Payment       |
+    |  Reconciliation   |
+    | Matching & issues |
+    +---------+---------+
+              |
+              v
+    +-------------------------------+
+    | Governed Enterprise GenAI     |
+    | Assistant                     |
+    |                               |
+    | Investigate                   |
+    | Explain                       |
+    | Propose                       |
+    +---------------+---------------+
+                    |
+                    v
+          Human Authorization
+                    |
+                    v
+          Deterministic Execution
+                    |
+                    v
+          Confirmed Business Outcome
+
+
+    Cross-cutting engineering capabilities:
+
+    E2A  - Runtime, orchestration and governance
+    A2C  - Architecture-to-code and delivery
+    DSA  - Deterministic algorithmic operations
+    CQRS - Transactional correctness
+```
+
+| Application | Business and Engineering Purpose | Repository |
+|---|---|---|
+| **Order-to-Cash Agentic AI** | Governed order workflows, multi-agent coordination and enterprise integration | [order-to-cash-agentic-ai](https://github.com/subhamviky/order-to-cash-agentic-ai) |
+| **Financial Settlement Platform** | Financial settlement, double-entry ledger, auditability, saga compensation and transactional correctness | [financial-settlement-platform](https://github.com/subhamviky/financial-settlement-platform) |
+| **Payment Reconciliation Engine** | Payment matching, discrepancy identification, idempotent processing and governed resolution | [payment-reconciliation-engine](https://github.com/subhamviky/payment-reconciliation-engine) |
+| **Enterprise GenAI Assistant** | Grounded financial investigation, cited explanations, policy-controlled proposals and four-eyes approval | [enterprise-finance-genai-assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant) |
+| **Enterprise Agentic Showcase** | Interactive architecture exploration, recorded workflows and governance demonstrations | [enterprise-agentic-showcase](https://github.com/subhamviky/enterprise-agentic-showcase) |
+
+---
+
+## ☁️ Implementation and Validation Evidence
+
+The integrated finance landscape has been deployed and exercised on **real Google Cloud infrastructure**, using synthetic workloads and live Gemini inference.
+
+The reference deployment used Cloud Run, Firestore, Pub/Sub, a PostgreSQL ledger and Gemini within a free-tier-oriented architecture.
+
+The assistant investigates why a payment is unmatched or a settlement is flagged, proposes a write-off within policy, and the deterministic ledger posts the authorized outcome only after approval by a second person.
+
+### Selected Validation Evidence
+
+| Engineering Dimension | Evidence |
+|---|---|
+| **Cloud integration** | End-to-end workflow across five deployed services |
+| **Transactional correctness** | One authorized ledger posting; repeated execution produces no additional posting |
+| **Human governance** | Requester cannot approve their own proposal; approval requires a second authorized person |
+| **Tenant isolation** | Cross-tenant data access refused |
+| **AI security** | Prompt-injection scenario refused |
+| **Live-model evaluation** | 53 golden cases; mean score improved from 0.855 to 0.943 following fixes identified through live-model testing |
+| **Adversarial evaluation** | All nine red-team cases passed in the reported evaluation run |
+| **Operational debugging** | Real deployment and model-output failures identified, corrected and covered by regression tests |
+| **Cost awareness** | Reference deployment operated within the reported free-tier budget |
+
+### What Real Deployment Revealed
+
+The first cloud deployment exposed issues that emulator-based tests had not identified, including:
+
+- PostgreSQL credential formatting differences.
+- Identity-token issuer inconsistencies.
+- Model-generated JSON wrapped in Markdown fences.
+- Reworded model explanations affecting proposal identity and potentially creating duplicate postable proposals.
+
+These issues were investigated, corrected and covered by regression tests.
+
+The objective was not merely to demonstrate successful execution, but to identify where architectural assumptions fail when exposed to real infrastructure and probabilistic model behavior.
+
+### Supporting Evidence
+
+- [Integrated GenAI reference implementation](https://github.com/subhamviky/enterprise-finance-genai-assistant)
+- [Platform leverage and measured engineering outcomes](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/platform-leverage.md)
+- [Interactive architecture and governance showcase](https://github.com/subhamviky/enterprise-agentic-showcase)
+
+> **Evidence boundary:** These are independent reference implementations exercised on synthetic data, including real cloud integration and live-model validation. They demonstrate selected architectural capabilities and engineering practices, not commercial production-scale validation or production SLAs.
+
+---
+
+## Architecture Journey — From Production Engineering to Agentic AI
 
 The framework family did not begin as a top-down attempt to invent abstractions for Agentic AI.
 
-It emerged through **architectural spikes** I built to explore and validate how enterprise-grade reliability, transaction integrity, integration, observability, and failure-management principles translate into cloud-native and Agentic AI runtimes.
-
-Those spikes repeatedly exposed structural correspondence across runtime generations. The implementation technologies changed, but responsibilities such as contracts, idempotency, execution context, policy, observability, reconciliation, failure isolation, and deterministic systems of record remained important.
-
-**My architecture journey: enterprise → cloud native → agentic AI.** The framework thinking comes from asking which enterprise responsibilities survive a change of runtime and which change fundamentally. The reasoning, with the evidence and its limits, is in the [architecture journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey) (public concepts only; architectural validation on synthetic data, not production experience).
-
-### Evolution of the architecture R&D
+It emerged through architectural spikes designed to explore how established enterprise engineering responsibilities translate into cloud-native distributed systems and Agentic AI runtimes.
 
 ```text
-Enterprise Transactional & Distributed-Systems Experience
+    ENTERPRISE PRODUCTION ENGINEERING
+    Professional experience and business invariants
+                       |
+                       v
+    ARCHITECTURAL SPIKES
+    Explore new runtimes and implementation mechanisms
+                       |
+                       v
+    IDENTIFY RECURRING ENGINEERING RESPONSIBILITIES
+    Contracts, execution, state, identity, policy,
+    reliability, observability and recovery
+                       |
+                       v
+    EXTRACT REUSABLE FRAMEWORK CAPABILITIES
+    E2A, A2C, P0, G2C, AI-DLC, CQRS and DSA
+                       |
+                       v
+    COMPLETE REFERENCE APPLICATIONS
+    Rebuild the original applications as framework consumers
+                       |
+                       v
+    INTEGRATED CLOUD AND LIVE-MODEL VALIDATION
+    Test assumptions, identify failures and refine contracts
+                       |
+                       v
+    INTERACTIVE ARCHITECTURE SHOWCASE
+    Make the architecture accessible to technical
+    and nontechnical stakeholders
+```
+
+### Evolution of the Independent Work
+
+| Phase | Period | Purpose |
+|---|---|---|
+| **Architectural discovery** | March–April 2026 | Explore cloud-native and Agentic AI patterns through hands-on architectural spikes |
+| **Framework extraction** | April–November 2026 | Identify recurring responsibilities and formalize reusable execution, governance and engineering contracts |
+| **Reference application completion** | November 2026 | Rebuild the original applications using the framework family |
+| **Integrated validation** | November 2026 | Exercise the applications together on real cloud infrastructure and against a live model |
+| **Architecture accessibility** | December 2026 | Provide an interactive walkthrough of the architecture, workflows and evidence |
+
+The framework family is therefore an outcome of architectural discovery and repeated implementation needs, rather than an assumption that every application requires a new framework.
+
+The detailed reasoning, worked examples, evidence and limitations are documented in the [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey).
+
+---
+
+## Production Engineering Transferability
+
+The engineering responsibilities addressed by modern cloud-native systems are often recognizable from established enterprise environments.
+
+However, the implementation mechanisms, failure modes, operational boundaries and guarantees can differ substantially.
+
+My approach is to:
+
+1. Identify the underlying business invariant or engineering responsibility.
+2. Understand how it was addressed in established enterprise environments.
+3. Study how the responsibility changes across runtime and deployment models.
+4. Evaluate the available cloud-native or Agentic AI mechanisms.
+5. Implement and validate the correspondence through independent reference applications.
+6. Explicitly identify where the correspondence stops.
+
+### Representative Cross-Runtime Responsibilities
+
+| Engineering Responsibility | Enterprise Runtime | Cloud-Native Runtime | Agentic AI Extension |
+|---|---|---|---|
+| Contract definition | Business-object and service contracts | API, event and service contracts | Agent and tool contracts |
+| External consumption | Enterprise UI and service APIs | REST APIs, events and integration services | Agent-driven tool and service consumption |
+| Business execution | Business operations and application logic | Domain services and command handlers | Governed tools and deterministic execution |
+| Background processing | Scheduled and asynchronous application execution | Background jobs, queues and event-driven workers | Asynchronous agent and workflow execution |
+| Parallel processing | Controlled work distribution and batching | Worker pools, replicas, concurrency and partitioning | Concurrent agent and tool execution |
+| Transactional correctness | Transaction boundaries, locking and consistency controls | Local transactions, conditional writes, outbox and sagas | Deterministic authorization, execution and confirmation |
+| Request context | Business and execution context | Request state and distributed tracing | Workflow state, agent context and memory |
+| Authorization | Enterprise roles and application permissions | IAM, RBAC and service identities | Scoped agent identities and governed tool permissions |
+| Validation | Business rules and application validations | Validators, policies and contract checks | Deterministic policies plus AI evaluations |
+| Testing | Unit, integration and business-process tests | Contract, integration, resilience and property-based tests | Model evaluations, adversarial tests and behavioral verification |
+| Recovery | Application retries, reconciliation and corrective processing | Retry, dead-letter handling, compensation and replay | Model fallback, workflow recovery and safe tool replay |
+| Observability | Application logs and operational monitoring | Distributed logs, metrics and traces | Model, token, retrieval, evaluation and tool traces |
+| System authority | Transactional system of record | Authoritative databases and domain services | Deterministic systems of record remain authoritative |
+
+These are **conceptual correspondences of engineering responsibility**, not claims of identical technology, semantics or operational guarantees.
+
+For example:
+
+- Background execution and message distribution are related but distinct responsibilities.
+- Batch size, worker concurrency and replica count are different scaling controls.
+- Ordered message delivery does not by itself guarantee exactly-once business outcomes.
+- AI evaluations extend conventional software testing; they do not replace it.
+- A probabilistic model cannot be assumed to provide deterministic business correctness.
+
+The detailed mappings, evidence classifications and limitations are available in:
+
+**[Production Engineering Transferability — Enterprise → Cloud → Agentic AI](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/04-production-engineering-transferability.md)**
+
+---
+
+## 🧩 The Framework Family at a Glance
+
+The framework family addresses recurring engineering responsibilities across the application lifecycle.
+
+The objective is a reusable engineering foundation that translates business and architectural requirements into governed AI-enabled applications, with explicit execution contracts, deterministic transaction boundaries, cloud adapters and automated verification.
+
+| Framework / Capability | Primary Responsibility | Repository |
+|---|---|---|
+| **E2A — Enterprise-to-Agentic** | Governed runtime, agent orchestration, execution contracts, identity, tools and deterministic transaction boundaries | [e2a-framework](https://github.com/subhamviky/e2a-framework) |
+| **A2C — Architecture-to-Code** | NFR-aware generation of application code, tests, infrastructure and delivery artifacts | [a2c-framework](https://github.com/subhamviky/a2c-framework) |
+| **P0 — Project Bootstrap** | Repeatable project, runtime and platform foundations | [a2c-framework](https://github.com/subhamviky/a2c-framework) |
+| **G2C — Governed Contract Synthesis** | Translation of architectural intent into implementation-ready contracts | [a2c-framework](https://github.com/subhamviky/a2c-framework) |
+| **Managed Provider Adapters** | Configuration-driven integration of model providers behind E2A contracts | [e2a-managed-providers](https://github.com/subhamviky/e2a-managed-providers) |
+| **AI-DLC — Evaluation and Assurance Lifecycle** | Static checks, deterministic tests, AI evaluations and release gates | E2A and A2C |
+| **Deterministic CQRS Profile** | Transactional command/query boundaries, idempotency, outbox, concurrency and compensation | E2A |
+| **Capability-Oriented DSA** | Deterministic algorithmic operations with governed contracts and structured outcomes | [capability-oriented-dsa](https://github.com/subhamviky/capability-oriented-dsa) |
+
+These are complementary lifecycle and control capabilities within one evolving architecture, not unrelated frameworks.
+
+---
+
+## Architectural Composition
+
+```text
+            BUSINESS / ARCHITECTURE INTENT
                          |
                          v
-              Architectural Spikes
-                         |
-                         v
-       Discovery: stable engineering invariants
-          across changing runtime models
-                         |
-                         v
-                        E2A
-            Enterprise-to-Agentic runtime
-                         |
-              +----------+----------+
-              |                     |
-              v                     v
-             A2C                   P0
-    governed generation     foundation/scaffolding
-              |                     |
-              +----------+----------+
+                        P0
+             Context and Scaffolding
                          |
                          v
                         G2C
-             contract/class synthesis
+              Governed Contract Synthesis
+                         |
+               +---------+---------+
+               |                   |
+               v                   v
+              A2C                 E2A
+         Artifact Generation   Runtime Execution
+               |                   |
+               +---------+---------+
                          |
                          v
-               Further E2A evolution
-                    /           \
-                   v             v
-        Deterministic CQRS     AI-DLC
-             Profile        Assurance Lifecycle
-                    \           /
-                     v         v
-         Completed projects: the spikes rebuilt
-           by consuming the framework family
+                       AI-DLC
+              Evaluation and Assurance
 ```
 
-Chronology and runtime composition are deliberately different views. **E2A emerged first historically**, while **P0 and G2C can execute earlier in a solution lifecycle** because they prepare foundations and contracts before runtime execution.
+Deterministic CQRS applies where transactional semantics require stronger correctness guarantees.
 
-The architectural spikes therefore have three roles:
+Managed provider adapters isolate supported provider-specific mechanisms.
 
-- **Discovery spikes** helped reveal and test the cross-runtime invariants that led to E2A.
-- **Reference runtimes** exercise, challenge, and refine formalized framework patterns after those patterns exist.
-- **Completed projects** close the loop: each spike was rebuilt on the released frameworks, and its spike is kept on a branch so the growth stays visible.
+Capability-oriented DSA provides deterministic algorithmic operations where business decisions require explicit, reproducible results.
+
+Chronology and runtime composition are deliberately different views.
+
+**E2A emerged first historically**, while P0 and G2C can execute earlier in a solution lifecycle because they prepare foundations and contracts before runtime execution.
 
 ---
 
-## Architectural Mental Model — Structural Correspondence Across Runtimes
-
-My core mental model comes from comparing recurring architectural responsibilities across enterprise applications, cloud-native distributed systems, and Agentic AI.
-
-The important claim is **not literal technology equivalence**. An OData service is not a FastAPI router, and a Behavior Definition is not literally a `BaseAgent`. The useful observation is that they can occupy comparable architectural responsibilities: contract definition, exposure, execution, policy, observability, and lifecycle control.
-
-```text
-Enterprise Runtime        Cloud-Native Runtime       Agentic Runtime
-------------------        --------------------       ---------------
-Domain contract       ->  API/service contract   ->  Agent/tool contract
-Business operation    ->  Service/command        ->  Governed tool/action
-Request context       ->  Trace/request state    ->  Workflow/agent state
-Validation            ->  Policy/validator       ->  Evaluation + policy gate
-Recovery              ->  Retry/saga/outbox      ->  Retry/fallback/compensation
-Observability         ->  Logs/metrics/traces    ->  + tokens/evals/tool traces
-System authority      ->  Database / SoR         ->  Deterministic SoR remains authoritative
-```
-
-This cross-runtime correspondence became the conceptual basis for **E2A structural isomorphism**.
-
----
-
-## Architecture R&D — Framework Family
-
-The frameworks are different lifecycle and control layers of one evolving architecture, not six independent abstractions.
-
-### Current architectural composition
-
-```text
-BUSINESS / ARCHITECTURE INTENT
-             |
-             v
-            P0
-     Context + Scaffolding
-             |
-             v
-            G2C
-       Contract Synthesis
-             |
-       +-----+-----+
-       |           |
-       v           v
-      A2C         E2A
- Generation   Runtime Execution
-       |           |
-       +-----+-----+
-             |
-             v
-           AI-DLC
-    Evaluation / Assurance
-
-Deterministic CQRS applies where transactional
-semantics require stronger correctness guarantees.
-```
-
-| Framework / profile | Primary responsibility | Intended outcome |
-|---|---|---|
-| **E2A** | Governed runtime for agents, RAG, tools, enterprise integration, and execution context | Auditable Agentic AI execution |
-| **A2C** | NFR-aware generation of code, tests, configuration, IaC, and delivery artifacts | Consistent engineering artifacts |
-| **P0** | Project, runtime, configuration, and platform scaffolding | Repeatable foundation |
-| **G2C** | Governed contract synthesis; Generate-to-Class is the initial concrete realization | Implementation-ready contracts and class structures |
-| **AI-DLC** | Evaluation and assurance across generated artifacts and runtime behavior | Evidence of quality, safety, and fitness |
-| **Deterministic CQRS Profile** | Commands, queries, idempotency, outbox, concurrency, and compensation | Safe state mutation and scalable reads |
-
-### E2A — Enterprise-to-Agentic
+## E2A — Enterprise-to-Agentic
 
 🔗 [github.com/subhamviky/e2a-framework](https://github.com/subhamviky/e2a-framework)
 
-E2A is the runtime and governance core of the family. It explores:
+E2A is the runtime and governance core of the framework family.
 
-- Stable public lifecycle entry points
-- Protected extension hooks for bounded specialization
-- Explicit request-scoped execution context
-- Governed RAG and knowledge boundaries
-- Governed REST/MCP tool execution
-- Evaluation before trust
-- Reliability, observability, and cost controls
-- Deterministic confirmation before material side effects are declared successful
+It explores how established enterprise execution responsibilities can be extended into Agentic AI without transferring deterministic business authority to probabilistic models.
 
-**Multi-cloud portability:** E2A is designed around stable contracts and provider adapters. Agent implementations written exclusively against supported common contracts can remain largely provider-independent, while provider adapters, configuration, model capabilities, and cloud-specific infrastructure remain intentionally isolated.
+### Representative Capabilities
 
-### A2C — Architecture-to-Code
+- Stable public lifecycle entry points.
+- Protected extension hooks for bounded specialization.
+- Explicit request-scoped execution context.
+- Agent and workflow orchestration contracts.
+- Governed RAG and knowledge boundaries.
+- Governed REST and MCP tool execution.
+- Identity, authorization and policy boundaries.
+- Human approval for material business actions.
+- Evaluation before trust.
+- Reliability, observability and cost controls.
+- Deterministic confirmation before material side effects are declared successful.
+
+### Multi-Cloud Portability
+
+E2A is designed around stable contracts and provider adapters.
+
+Agent implementations written exclusively against supported common contracts can remain largely provider-independent.
+
+Provider adapters, model capabilities, cloud infrastructure, identity mechanisms and operational guarantees remain intentionally isolated rather than assumed to be equivalent.
+
+Reference mappings span AWS Bedrock, Google Cloud / Vertex AI, Microsoft Azure AI and standalone or open-model runtimes.
+
+The repository documentation distinguishes implemented adapters, simulated provider integrations, architectural mappings and validated execution paths.
+
+---
+
+## A2C — Architecture-to-Code
 
 🔗 [github.com/subhamviky/a2c-framework](https://github.com/subhamviky/a2c-framework)
 
-A2C explores **Correct-by-Design generation**: moving architectural and NFR constraints from loose prompt instructions into governed generation policies.
+A2C explores **Correct-by-Design generation**: translating architectural and non-functional requirements into governed engineering artifacts rather than relying exclusively on informal prompt instructions.
 
-Representative generated artifacts include application code, tests, configuration, Infrastructure as Code, CI/CD definitions, and policy-aware templates.
+Representative generated artifacts include:
+
+- Application code.
+- Tests and verification contracts.
+- Runtime configuration.
+- Infrastructure as Code.
+- CI/CD definitions.
+- Policy-aware templates.
+- Evaluation and release gates.
+
+The objective is to reduce repeated engineering effort while preserving explicit architectural ownership and verification.
 
 ### P0 — Project Bootstrap / Phase Zero
 
 P0 separates project and platform foundation from later business-code generation.
 
-Current concepts include build/dependency metadata, directory structure, environment configuration, README/license scaffolding, container artifacts, developer automation, runtime/platform selection, and baseline quality/security integration points.
+Representative responsibilities include:
 
-### G2C — Governed Contract Synthesis / Generate-to-Class
+- Build and dependency metadata.
+- Directory structure.
+- Environment configuration.
+- README and license scaffolding.
+- Container artifacts.
+- Developer automation.
+- Runtime and platform selection.
+- Baseline quality and security integration points.
 
-G2C translates architectural intent into implementation-ready contracts. **Generate-to-Class** is the initial concrete realization, where E2A-governed generator agents produce framework and domain class structures.
+### G2C — Governed Contract Synthesis
 
-The broader direction includes class/interface, workflow, data, API/event, NFR, and test contracts.
+G2C translates architectural intent into implementation-ready contracts.
 
-### AI-DLC — Evaluation & Assurance Lifecycle
+**Generate-to-Class** is the initial concrete realization, where E2A-governed generator agents produce framework and domain class structures.
 
-AI-DLC is a cross-cutting lifecycle spanning contract synthesis, generation, runtime execution, and production feedback. It covers static policy checks, deterministic tests, AI evaluations, integration verification, runtime reliability/cost evaluation, and business-outcome feedback.
+The broader architectural direction includes:
 
-### Deterministic CQRS Profile
+- Class and interface contracts.
+- Workflow contracts.
+- Data contracts.
+- API and event contracts.
+- NFR contracts.
+- Test and verification contracts.
 
-The CQRS profile extends E2A where Agentic workflows interact with material transactional state. It keeps command correctness, scalable reads, idempotency, concurrency, transactional outbox behavior, events, and compensation inside deterministic control boundaries.
+### AI-DLC — Evaluation and Assurance Lifecycle
+
+AI-DLC is a cross-cutting lifecycle spanning contract synthesis, generation, runtime execution and production feedback.
+
+It covers:
+
+- Static policy checks.
+- Deterministic software tests.
+- AI evaluations.
+- Integration verification.
+- Runtime reliability and cost evaluation.
+- Release gates.
+- Business-outcome feedback.
 
 ---
 
-## 🎯 Vision — From Field Patterns to Reusable Platform Capabilities
+## Deterministic CQRS and Capability-Oriented DSA
 
-The long-term direction is to turn recurring enterprise AI engineering friction into reusable platform capabilities.
+Agentic workflows interacting with material business state require explicit boundaries between probabilistic reasoning and deterministic execution.
 
-| Recurring need | Framework response | Potential productization form |
+The Deterministic CQRS profile extends E2A where stronger transactional guarantees are required.
+
+Representative responsibilities include:
+
+- Command correctness and scalable reads.
+- Idempotency and transaction fencing.
+- Conditional state transitions.
+- Transactional outbox behavior.
+- Event contracts.
+- Concurrency control.
+- Saga compensation.
+- Reconciliation and auditability.
+
+[Capability-Oriented DSA](https://github.com/subhamviky/capability-oriented-dsa) applies similar engineering principles to deterministic algorithmic operations.
+
+It explores governed entry points, declared operations, ordered configuration resolution, request identifiers and structured outcomes across classical data structures and algorithms.
+
+Representative applications include exact matching, bounded subset search and deterministic reconciliation decisions.
+
+---
+
+## 📦 From Architectural Spikes to Completed Projects
+
+The original architectural spikes remain available as historical branches.
+
+The completed projects exercise the reusable framework contracts that emerged from those experiments.
+
+| Project | Original Architectural Spike | Completed Reference Implementation |
 |---|---|---|
-| Governed Agentic AI runtime | E2A | Agent execution / governance control plane |
-| NFR-aware artifact generation | A2C | Developer productivity / paved-path tooling |
-| Repeatable project foundation | P0 | Project bootstrap tooling |
-| Architecture-to-contract synthesis | G2C | Architect productivity tooling |
-| Continuous evaluation and assurance | AI-DLC | AI quality and release-gating platform |
-| Deterministic enterprise mutation paths | CQRS profile | Transactional integration patterns |
+| **Financial Settlement Platform** | Java services, Kafka, Redis, Spring AI and distributed transaction patterns | E2A Deterministic CQRS, double-entry ledger, saga, outbox and Python audit agent |
+| **Payment Reconciliation Engine** | AWS serverless intake, DynamoDB, asynchronous processing and idempotency | Governed deterministic matching, E2A proposals, replay-safe write-offs and cloud adapters |
+| **Order-to-Cash Agentic AI** | LangGraph, Bedrock and multi-agent workflow exploration | E2A agents, governed tools, human approvals, hybrid retrieval and release gates |
 
-The objective is not abstraction for its own sake. A reusable platform is justified when multiple domains repeatedly need the same contracts, guardrails, observability, and operational controls.
+Each completed service was scaffolded through the AI-DLC pipeline using P0, G2C and A2C.
 
-The framework family is vendor-neutral by design. Reference mappings span **AWS Bedrock, Google Cloud / Vertex AI, Microsoft Azure AI, and standalone/open-model runtimes**, with provider-specific capabilities isolated behind adapters rather than assumed to be equivalent.
-
----
-
-## 🌐 Live Reference Landscape — Finance Investigation on Google Cloud (free tier)
-
-🔗 [enterprise-finance-genai-assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)
-
-The three reference runtimes below, plus a new GenAI application, run together as one landscape on **real Google Cloud, inside the free tier** (Cloud Run scaled to zero, Firestore, Pub/Sub, a PostgreSQL ledger on an Always Free VM, Gemini's free tier). The assistant investigates why a payment is unmatched or a settlement is flagged, **proposes** a write-off within policy, and the ledger posts it **only after a second person approves**, exactly once. That is the second principle above, running against real infrastructure.
-
-| System | Repository |
-|---|---|
-| GenAI assistant (investigate, propose, four-eyes approval) | [enterprise-finance-genai-assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant) |
-| Settlement ledger and audit service | [financial-settlement-platform](https://github.com/subhamviky/financial-settlement-platform) |
-| Bank-line reconciliation | [payment-reconciliation-engine](https://github.com/subhamviky/payment-reconciliation-engine) |
-| Order-to-cash assistant | [order-to-cash-agentic-ai](https://github.com/subhamviky/order-to-cash-agentic-ai) |
-
-**What was measured (25 November 2026, synthetic data, one author):**
-
-- An end-to-end scenario across the five deployed services passed (about 125 seconds on 25 November, 1 minute 49 seconds in total on 26 November after the fixes the first run led to): order, event, audit flag, short payment, cited explanation, proposal, refusal of the requester, approval by a second person, one posting to a balanced ledger, replays with no second posting, an injection refused, another tenant reading nothing. Billing for the project stayed at 0.00.
-- Against the live model (`gemini-3.5-flash-lite`, free tier) the 53 golden cases scored **0.943** (mean), up from 0.855 after two fixes that only the live run could find, and all nine red-team cases passed. The report states what that score does not show.
-- The first deployment found real problems that the emulator-based tests had not (a password newline between PostgreSQL and Cloud Run, an identity-token issuer spelled two ways, JSON wrapped in a markdown fence ending a workflow, a reworded model reason that could have made a second postable proposal, and others). Each has a cause, a fix and a test in the repositories.
-
-> **Evidence discipline:** a free-tier reference landscape with synthetic data. It shows the architecture running and being measured; it is not a production claim.
-
----
-
-## 📦 From Spikes to Completed Projects
-
-Each project shows both stages: `main` is the completed project built on the framework family; the branch `spike/v1-original` (tag `spike-v1`) keeps the spike that informed it.
+The completed applications also participate in an integrated end-to-end landscape demonstration.
 
 ### Order-to-Cash Agentic AI Platform
 
-🔗 [order-to-cash-agentic-ai](https://github.com/subhamviky/order-to-cash-agentic-ai) · [the spike](https://github.com/subhamviky/order-to-cash-agentic-ai/tree/spike/v1-original)
+🔗 [Completed project](https://github.com/subhamviky/order-to-cash-agentic-ai) · [Original spike](https://github.com/subhamviky/order-to-cash-agentic-ai/tree/spike/v1-original)
 
-- **Spike (Apr 2026):** Python · FastAPI · LangGraph · Amazon Bedrock · OpenSearch · Terraform. *Explored* multi-agent coordination, hybrid retrieval, policy controls and idempotency.
-- **Completed (Nov 2026):** Python · FastAPI · E2A · DSA · Cloud Run (Terraform). Five E2A agents in one workflow, governed tools with typed outcomes against the two other projects, hybrid RAG, MCP, human approval with four eyes, and an AI-DLC release gate (seven stages, RAGAS gate, red team). Runs in the live Google Cloud free-tier landscape above (state in Firestore).
+**Original spike — April 2026**
+
+Python · FastAPI · LangGraph · Amazon Bedrock · OpenSearch · Terraform
+
+Explored multi-agent coordination, hybrid retrieval, policy controls and idempotency.
+
+**Completed reference implementation — November 2026**
+
+Python · FastAPI · E2A · DSA · Cloud Run · Terraform
+
+Five E2A agents participate in a governed workflow with typed tool outcomes, hybrid RAG, MCP, four-eyes human approval and an AI-DLC release gate.
+
+The application participated in the integrated Google Cloud reference deployment with state persisted in Firestore.
 
 ### Cloud-Native Financial Settlement Platform
 
-🔗 [financial-settlement-platform](https://github.com/subhamviky/financial-settlement-platform) · [the spike](https://github.com/subhamviky/financial-settlement-platform/tree/spike/v1-original)
+🔗 [Completed project](https://github.com/subhamviky/financial-settlement-platform) · [Original spike](https://github.com/subhamviky/financial-settlement-platform/tree/spike/v1-original)
 
-- **Spike (Apr 2026):** Java 21 · Spring Boot · Spring AI · Kafka · Redis · PostgreSQL. *Explored* saga orchestration, compensation, Redis-backed idempotency, distributed messaging and financial-integrity controls.
-- **Completed (Nov 2026):** Java 21 on E2A's Deterministic CQRS profile (double-entry ledger, saga with compensation, transactional outbox, versioned event contract, write-offs and refunds) and a Python E2A audit agent with policy retrieval · Azure (Terraform). Runs on Azure and, in the live landscape above, on the Google Cloud free tier (the ledger on an Always Free VM).
+**Original spike — April 2026**
+
+Java 21 · Spring Boot · Spring AI · Kafka · Redis · PostgreSQL
+
+Explored saga orchestration, compensation, distributed messaging, Redis-backed idempotency and financial-integrity controls.
+
+**Completed reference implementation — November 2026**
+
+Java 21 · E2A Deterministic CQRS · PostgreSQL · Python E2A Audit Agent · Terraform
+
+Implements double-entry ledger behavior, saga compensation, transactional outbox, versioned event contracts, write-offs, refunds and policy-aware audit investigation.
+
+Includes Azure-oriented infrastructure artifacts and participated in the integrated Google Cloud reference deployment.
 
 ### Cloud-Native Payment Reconciliation Engine
 
-🔗 [payment-reconciliation-engine](https://github.com/subhamviky/payment-reconciliation-engine) (renamed from `aws-reconciliation-engine`; old links redirect) · [the spike](https://github.com/subhamviky/payment-reconciliation-engine/tree/spike/v1-original)
+🔗 [Completed project](https://github.com/subhamviky/payment-reconciliation-engine) · [Original spike](https://github.com/subhamviky/payment-reconciliation-engine/tree/spike/v1-original)
 
-- **Spike (Mar 2026):** Python · FastAPI · AWS Lambda · SQS/DLQ · DynamoDB · Amazon Bedrock. *Explored* asynchronous processing, conditional-write idempotency, DLQ handling and agent routing.
-- **Completed (Nov 2026):** Python on Lambda with matching on governed DSA operations, one DynamoDB transaction per match, an E2A agent that proposes while rules decide, and write-offs posted to the settlement ledger · AWS Terraform applied to a local AWS emulator in CI. The same service also runs on Cloud Run, Pub/Sub and Firestore by configuration, and runs in the live landscape above.
+Formerly `aws-reconciliation-engine`.
 
-### Capability-Oriented DSA (Enterprise Lens)
+**Original spike — March 2026**
 
-🔗 [capability-oriented-dsa](https://github.com/subhamviky/capability-oriented-dsa)
+Python · FastAPI · AWS Lambda · SQS/DLQ · DynamoDB · Amazon Bedrock
 
-Python · zero runtime dependencies · mypy strict · GitHub Actions
+Explored asynchronous processing, conditional-write idempotency, dead-letter handling and agent routing.
 
-**Patterns explored:** one governed entry point, declared operations instead of branching, ordered configuration resolution, request identifiers (`correlation_id`, `tenant_id`, `idempotency_key`) and honest structured results, applied to classical data structures and algorithms as a bridge for enterprise developers.
+**Completed reference implementation — November 2026**
 
-> **Evidence discipline:** The completed projects are verified in CI (tests, contracts, Terraform, a cross-project demo) with a simulated model and are not deployed. They demonstrate architectural feasibility and implementation patterns; they are not presented as production validation unless a specific repository provides explicit production evidence.
+Python · E2A · DSA · DynamoDB / Firestore · Terraform
 
----
+Implements governed matching operations, transactional state updates, deterministic decision boundaries and replay-safe write-offs integrated with the settlement ledger.
 
-## Enterprise Production Engineering — Where the Invariants Came From
+AWS-oriented infrastructure is exercised through a local AWS emulator in CI.
 
-My framework thinking is grounded in enterprise transactional and distributed-systems work, particularly financial settlement and transportation-management domains.
+The Google Cloud configuration uses Cloud Run, Pub/Sub and Firestore and participated in the integrated reference deployment.
 
-The important connection is not that cloud and Agentic AI systems should copy SAP implementations. It is that production experience with transactional consistency, zero-loss processing, idempotency, integration boundaries, auditability, failure recovery, and major NFRs provides a strong set of invariants to test against new runtime models.
+### Enterprise Finance GenAI Assistant
 
-This is what the architectural spikes were intended to challenge: **which principles survive when the runtime changes?**
+🔗 [enterprise-finance-genai-assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)
 
-The answer became the foundation of E2A.
+The assistant provides a governed Agentic AI consumption layer over the integrated finance reference applications.
+
+Representative workflow:
+
+1. Investigate a financial discrepancy.
+2. Retrieve relevant business context.
+3. Generate a grounded explanation.
+4. Propose a resolution within policy.
+5. Obtain authorization from an independent approver.
+6. Execute through deterministic business services.
+7. Confirm the resulting business outcome.
+8. Preserve auditability and replay safety.
+
+The application exercises the relationship between probabilistic reasoning and deterministic transactional correctness through real cloud integration, live-model evaluation and synthetic-data workflows.
+
+### Enterprise Agentic Showcase
+
+🔗 [Repository](https://github.com/subhamviky/enterprise-agentic-showcase) · [Interactive application](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/)
+
+A lightweight Streamlit application designed to make the overall architecture accessible without requiring visitors to execute individual repositories, infrastructure deployments or command-line workflows.
+
+It provides:
+
+- Architecture diagrams and guided exploration.
+- Integrated enterprise finance workflows.
+- Recorded cloud execution evidence.
+- Simulated AI governance and approval scenarios.
+- Interactive reconciliation examples.
+- Framework integration and documentation navigation.
+- Automated UI tests.
+
+The hosted showcase is read-only. Recorded workflows, simulated scenarios and simplified interactive examples are distinguished from actual cloud execution and live-model validation.
 
 ---
 
 ## 🏛️ Architectural Philosophy — Correct by Design
 
-**Idempotency and reconciliation can be business features, not merely technical safeguards.**
+### Business Invariants Before Technology Selection
 
-For financial and settlement-oriented workflows, the correct control layer depends on the domain.
+My architectural approach starts with the business problem and its required outcomes rather than a predetermined technology stack.
 
-A useful calibration asks:
+```text
+    Business Problem and Use Case
+                |
+                v
+    Functional Requirements
+                |
+                v
+    Business Invariants and NFRs
+                |
+                v
+    High-Level Architecture
+                |
+                v
+    Low-Level Design and Contracts
+                |
+                v
+    Technology and Runtime Selection
+                |
+                v
+    Implementation and Verification
+                |
+                v
+    Operational Feedback and Evolution
+```
 
-1. **Input mutability** — can amounts or quantities legitimately change mid-flight?
-2. **Output ambiguity** — can identical values represent different business meaning?
-3. **Audit exposure** — what is the consequence of an incorrect posting?
+Technology selection remains iterative.
 
-Higher ambiguity and exposure justify stronger business-layer controls such as explicit idempotency, sagas, reconciliation, and ledger invariants. Lower-risk flows may be adequately protected by simpler infrastructure controls.
+Provider capabilities, implementation constraints, operational requirements and validation results can influence architectural decisions without changing the underlying business invariants.
 
-The broader principle is:
+### Transactional Correctness as a Business Capability
+
+Idempotency and reconciliation can be business features, not merely infrastructure safeguards.
+
+For financial and settlement-oriented workflows, the appropriate control layer depends on the domain.
+
+A useful calibration considers:
+
+1. **Input mutability** — Can amounts or quantities legitimately change mid-flight?
+2. **Output ambiguity** — Can identical values represent different business meaning?
+3. **Audit exposure** — What are the consequences of an incorrect posting?
+4. **Recovery requirements** — Can the business outcome be safely reconstructed or compensated?
+5. **System authority** — Which component is authorized to confirm the final business state?
+
+Higher ambiguity and exposure justify stronger business-layer controls, including explicit idempotency, reconciliation, transaction boundaries, sagas and ledger invariants.
+
+Lower-risk workflows may be adequately protected by simpler controls.
 
 > **Make invalid business states difficult or impossible by architecture before relying on exception handling.**
 
@@ -345,33 +668,18 @@ The broader principle is:
 
 ## NFR-First Engineering
 
-A representative production-oriented sequence used across the framework thinking is:
+A representative production-oriented implementation sequence used across the framework thinking is:
 
-1. **Scaffold** — establish structure and engineering standards
-2. **Infrastructure** — establish a reproducible execution substrate
-3. **Observability** — make behavior measurable
-4. **CI/CD** — automate engineering gates
-5. **NFR controls** — reliability, security, policy, cost, and recovery
-6. **Business logic** — build domain capability on the governed foundation
+1. **Scaffold** — Establish structure and engineering standards.
+2. **Infrastructure** — Establish a reproducible execution substrate.
+3. **Observability** — Make system behavior measurable.
+4. **CI/CD** — Automate engineering and verification gates.
+5. **NFR controls** — Establish reliability, security, policy, cost and recovery boundaries.
+6. **Business logic** — Implement domain capabilities on the governed foundation.
 
-This is a reference sequence, not a requirement that every use case implement every layer. **Why not simpler?** remains an explicit architectural test.
+This is a reference implementation sequence, not a universal requirement that every application implement every layer.
 
----
-
-## Claim & Evidence Discipline
-
-I distinguish these categories across the repositories:
-
-| Classification | Meaning |
-|---|---|
-| **Framework invariant** | Architectural rule the framework intends to enforce |
-| **Implemented capability** | Present in concrete code |
-| **Architectural spike** | Experiment used to discover or challenge an architectural hypothesis |
-| **Reference runtime** | Implementation used to exercise formalized framework patterns |
-| **Recommended production pattern** | Guidance requiring contextual validation |
-| **Directional design** | Extension or hypothesis still under architectural exploration |
-
-This distinction is especially important for portability, reliability targets, multi-cloud mappings, and production-readiness claims.
+Business requirements, architectural trade-offs and delivery constraints determine the appropriate level of engineering investment.
 
 ---
 
@@ -381,30 +689,118 @@ A framework is useful only when the problem justifies it.
 
 - If conventional deterministic application logic solves the problem, use it.
 - If a bounded RAG assistant is sufficient, do not introduce transactional orchestration.
+- If a single agent satisfies the requirements, do not introduce multi-agent coordination.
 - If a managed cloud capability directly satisfies a requirement, prefer it over unnecessary custom abstraction.
-- Introduce E2A-level controls when probabilistic reasoning interacts with enterprise data, tools, regulated boundaries, material business actions, or systems of record.
+- If existing enterprise service contracts provide sufficient controls, reuse them.
+- Introduce E2A-level controls when probabilistic reasoning interacts with enterprise data, regulated boundaries, material business actions or systems of record.
+
+The objective is not abstraction for its own sake.
+
+A reusable platform is justified when multiple applications repeatedly require the same contracts, governance controls, observability and operational capabilities.
 
 ---
 
-## 📐 Framework Documentation
+## 🎯 Vision — From Enterprise Engineering Patterns to Reusable Platform Capabilities
+
+The long-term architectural direction is to translate recurring enterprise AI engineering friction into reusable platform capabilities.
+
+| Recurring Engineering Need | Framework Response | Potential Productization Direction |
+|---|---|---|
+| Governed Agentic AI execution | E2A | Agent runtime and governance control plane |
+| NFR-aware artifact generation | A2C | Developer productivity and paved-path tooling |
+| Repeatable project foundations | P0 | Project bootstrap and platform tooling |
+| Architecture-to-contract synthesis | G2C | Architect productivity tooling |
+| Continuous evaluation and assurance | AI-DLC | AI quality and release-gating capabilities |
+| Deterministic enterprise mutation paths | CQRS profile | Transactional integration patterns |
+| Model and runtime portability | Managed provider adapters | Configuration-driven provider integration |
+| Deterministic algorithmic operations | Capability-Oriented DSA | Reusable business algorithm capabilities |
+
+The framework family is vendor-neutral by design.
+
+Cloud-specific capabilities and operational guarantees are evaluated explicitly rather than hidden behind an assumption of universal portability.
+
+These productization directions represent architectural possibilities, not claims of existing commercial products.
+
+---
+
+## Claim and Evidence Discipline
+
+I distinguish professional production experience from independent architectural exploration, implementation and validation.
+
+| Evidence Category | Meaning |
+|---|---|
+| **Professional production experience** | Enterprise engineering responsibilities handled in professional environments |
+| **Production-derived engineering principle** | An architectural responsibility or invariant informed by professional experience |
+| **Architectural correspondence** | A conceptual mapping between responsibilities across runtime models |
+| **Framework invariant** | An architectural rule the framework intends to enforce |
+| **Implemented capability** | A capability present in concrete code |
+| **Architectural spike** | An experiment used to discover or challenge an architectural hypothesis |
+| **Reference implementation** | An application exercising formalized architectural patterns |
+| **CI / emulator validation** | Verification through automated tests, simulated providers or local infrastructure emulators |
+| **Real cloud validation** | Selected workflows exercised against actual cloud infrastructure using synthetic data |
+| **Live-model validation** | Selected behaviors evaluated against a real model rather than a simulated response |
+| **Recommended production pattern** | Architectural guidance requiring contextual production validation |
+| **Directional design** | An extension or hypothesis still under exploration |
+
+Different repositories and execution paths have different levels of validation.
+
+Some capabilities are exercised through CI, emulators and simulated models. Selected integrated finance workflows have also been exercised on real Google Cloud infrastructure with live Gemini inference.
+
+Recorded cloud execution does not imply that every service remains continuously deployed or that every provider integration has been validated on real infrastructure.
+
+No independent reference implementation is presented as commercial production-scale validation unless explicit supporting evidence establishes that claim.
+
+---
+
+## 📐 Architecture and Engineering Documentation
+
+### Architecture Journey
+
+- [Architecture Journey — Overview](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey)
+- [Engineering Invariants Across Runtimes](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/01-invariants-across-runtimes.md)
+- [Deterministic to Probabilistic Architecture](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/02-deterministic-to-probabilistic.md)
+- [Architecture Evolution and Framework Journey](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/03-journey.md)
+- [Production Engineering Transferability](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/04-production-engineering-transferability.md)
+
+### Framework Documentation
 
 - [E2A Framework](https://github.com/subhamviky/e2a-framework)
 - [A2C Framework](https://github.com/subhamviky/a2c-framework)
-- [E2A Framework document](https://github.com/subhamviky/e2a-framework/blob/main/docs/Subham_Gupta_E2A_Enterprise_Agentic_Framework.pdf)
-- [G2C Phase Trigger Decision Reference](https://github.com/subhamviky/a2c-framework/raw/main/docs/G2C_Phase_Trigger_Decision_Reference.pdf)
+- [Managed Provider Adapters](https://github.com/subhamviky/e2a-managed-providers)
+- [Capability-Oriented DSA](https://github.com/subhamviky/capability-oriented-dsa)
+- [Cross-Runtime Mapping Tables](https://github.com/subhamviky/e2a-framework/blob/main/reference/mapping-tables.md)
+- [E2A Framework Architecture Document — PDF](https://github.com/subhamviky/e2a-framework/blob/main/docs/Subham_Gupta_E2A_Enterprise_Agentic_Framework.pdf)
+- [G2C Phase Trigger Decision Reference — PDF](https://github.com/subhamviky/a2c-framework/raw/main/docs/G2C_Phase_Trigger_Decision_Reference.pdf)
+
+### Implementation and Validation
+
+- [Enterprise Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)
+- [Financial Settlement Platform](https://github.com/subhamviky/financial-settlement-platform)
+- [Payment Reconciliation Engine](https://github.com/subhamviky/payment-reconciliation-engine)
+- [Order-to-Cash Agentic AI](https://github.com/subhamviky/order-to-cash-agentic-ai)
+- [Platform Leverage and Measured Engineering Outcomes](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/platform-leverage.md)
+- [Enterprise Agentic Showcase](https://github.com/subhamviky/enterprise-agentic-showcase)
 
 ---
 
 ## Areas of Focus
 
-- Enterprise and Agentic AI architecture
-- Distributed systems and transactional correctness
-- RAG and enterprise knowledge systems
-- Agent orchestration and tool integration
-- Multi-cloud architecture
-- Developer platforms and paved paths
-- Evaluation, observability, and AI production readiness
-- Cloud-native modernization
+- Enterprise and Agentic AI architecture.
+- Agent runtimes, orchestration and governed execution.
+- Enterprise AI integration and modernization.
+- Distributed systems and transactional correctness.
+- RAG and enterprise knowledge systems.
+- MCP and governed tool integration.
+- AI evaluation, observability and production readiness.
+- Developer platforms and architecture-to-code engineering.
+- Multi-cloud architecture and provider integration.
+- Enterprise technical advisory and reusable solution architectures.
+
+---
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [GitHub](https://github.com/subhamviky) · [Interactive Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/)
 
 ---
 
@@ -414,6 +810,14 @@ A framework is useful only when the problem justifies it.
 
 ---
 
-### Attribution and trademarks
+### Independence, Confidentiality and Attribution
 
-All trademarks, service marks, and logos referenced in architecture examples remain the property of their respective owners. References to AWS, Google Cloud, Microsoft Azure, SAP, Meta, LangGraph, and other technologies are for educational and architectural comparison and do not imply endorsement.
+This portfolio represents independent, solo-authored architecture R&D informed by professional engineering experience and publicly available technical concepts.
+
+The reference applications use synthetic data and independently developed implementations. They do not reproduce employer source code, internal configurations, confidential customer information or proprietary implementation details.
+
+The framework family and reference applications are actively evolving. Architectural claims are bounded by the evidence documented in the relevant repositories.
+
+All trademarks, service marks and logos referenced in architecture examples remain the property of their respective owners.
+
+References to AWS, Google Cloud, Microsoft Azure, SAP, Meta, LangGraph and other technologies are for educational and architectural comparison and do not imply endorsement.
