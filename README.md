@@ -24,6 +24,20 @@ The showcase provides guided architecture exploration, recorded cloud workflows,
 
 ---
 
+## 🧩 Agent Skills by Audience
+
+A small catalog of 14 advisory, read-only agent skills in the open `SKILL.md` format, grouped by who they serve. They carry the design rules from the frameworks in a form a coding assistant can load. They approve nothing, post nothing and call no live system.
+
+| Audience | Skills | Where |
+|---|---|---|
+| **Finance domain** (business users, operations) | check ledger integrity, review an adjustment request, tell a duplicate from a revision, explain a payment variance | [Settlement skills](https://github.com/subhamviky/financial-settlement-platform/tree/main/skills), [Reconciliation skills](https://github.com/subhamviky/payment-reconciliation-engine/tree/main/skills) |
+| **Core architecture** (developers) | governed agents, replay-safe execution, base-class contract, config-driven behaviour, ports and adapters, abstraction boundaries, architecture to implementation | [E2A skills](https://github.com/subhamviky/e2a-framework/tree/main/skills), [A2C skills](https://github.com/subhamviky/a2c-framework/tree/main/skills) |
+| **Platform architecture** | enterprise-to-cloud mapping, non-functional-first sequence, release gate and evidence | [E2A skills](https://github.com/subhamviky/e2a-framework/tree/main/skills) |
+
+**Evidence status:** the skills are proposed behaviour and their advice is unvalidated. A first activation check (one run per prompt, one host and model) loaded the intended skill for all 14 positive prompts and none for the irrelevant ones. It missed one adversarial prompt, where the assistant refused safely without the skill. That check says nothing about answer quality.
+
+---
+
 ## Professional Foundation
 
 My work is grounded in **13+ years of enterprise product engineering, customer advisory, core platform development, architecture and technical leadership**, including nearly a decade of ownership of a financially critical shared charge-calculation platform at SAP.
