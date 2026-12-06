@@ -19,7 +19,9 @@ Choose an entry point based on your interests and available time.
 | **[Integrated Enterprise GenAI Reference Implementation](https://github.com/subhamviky/enterprise-finance-genai-assistant)** | Real Google Cloud deployment evidence, live LLM evaluations, financial workflows, governance controls and engineering validation | 10–20 minutes |
 | **[E2A Framework — Technical Deep Dive](https://github.com/subhamviky/e2a-framework)** | Runtime architecture, execution contracts, governed tools, deterministic transaction boundaries, implementation patterns and tests | Detailed technical review |
 
-**Start with the interactive showcase:** [Open Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/)
+**Short on time, or reading for a role?** Start with the [interactive Engineering Portfolio](https://subhamviky.github.io/subhamviky/): strengths, decisions and evidence, filterable by interest.
+
+**Want to see the system run?** [Open the Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/), a guided replay of the recorded cloud scenario.
 
 The showcase provides guided architecture exploration, recorded cloud workflows, simulated governance scenarios and interactive demonstrations. It is a presentation and exploration layer, not an additional production business application.
 
@@ -35,7 +37,7 @@ A small catalog of 14 advisory, read-only agent skills in the open `SKILL.md` fo
 | **Core architecture** (developers) | governed agents, replay-safe execution, base-class contract, config-driven behaviour, ports and adapters, abstraction boundaries, architecture to implementation | [E2A skills](https://github.com/subhamviky/e2a-framework/tree/main/skills), [A2C skills](https://github.com/subhamviky/a2c-framework/tree/main/skills) |
 | **Platform architecture** | enterprise-to-cloud mapping, non-functional-first sequence, release gate and evidence | [E2A skills](https://github.com/subhamviky/e2a-framework/tree/main/skills) |
 
-**Evidence status:** the skills are proposed behaviour and their advice is unvalidated. A first activation check (one run per prompt, one host and model) loaded the intended skill for all 14 positive prompts and none for the irrelevant ones. It missed one adversarial prompt, where the assistant refused safely without the skill. That check says nothing about answer quality.
+**Evidence status:** the skills are proposed behaviour and their advice is unvalidated. A first activation check (two runs per prompt, one host and model) loaded the intended skill for all 14 positive prompts and none for the irrelevant ones. It missed one adversarial prompt, where the assistant refused safely without the skill. That check says nothing about answer quality.
 
 ---
 
@@ -827,7 +829,7 @@ No independent reference implementation is presented as commercial production-sc
 
 ### Independence, Confidentiality and Attribution
 
-This portfolio represents independent, solo-authored architecture R&D informed by professional engineering experience and publicly available technical concepts.
+This portfolio represents independently led, AI-assisted architecture R&D informed by professional engineering experience and publicly available technical concepts.
 
 The reference applications use synthetic data and independently developed implementations. They do not reproduce employer source code, internal configurations, confidential customer information or proprietary implementation details.
 
