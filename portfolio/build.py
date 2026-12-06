@@ -27,7 +27,8 @@ PDF = HERE / "Subham_Gupta_Engineering_Portfolio.pdf"
 PDF_STAMP = HERE / "pdf.sha256"
 BEGIN, END = "<!-- claims:begin -->", "<!-- claims:end -->"
 SITE_URL = "https://subhamviky.github.io/subhamviky/"
-ALLOWED = ("https://github.com/subhamviky/", "https://subhamviky.github.io/", "#")
+ALLOWED = ("https://github.com/subhamviky/", "https://subhamviky.github.io/", "#",
+           "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/")
 # Text that must never reach the public document: employer-confidential figures and names, and private career content.
 FORBIDDEN = ["350M", "10,000", "300+", "Amazon", "sponsorship", "visa", "L6", "o2c-platform-hub",
              "Hyderabad", "Private |"]
@@ -92,6 +93,9 @@ def problems(md: str, claims: dict) -> list[str]:
         for e in c["evidence"]:
             if e["url"].startswith("#") and e["url"][1:] not in slugs:
                 out.append(f"claim '{c['strength']}': anchor {e['url']} matches no chapter")
+    for anchor in re.findall(r"\]\(#([^)\s]+)\)", md):
+        if anchor not in slugs:
+            out.append(f"markdown link #{anchor} matches no chapter")
     for url in re.findall(r"\]\((https?://[^)\s]+)\)", md):
         if not url.startswith(ALLOWED):
             out.append(f"markdown link outside the allowed hosts: {url}")
