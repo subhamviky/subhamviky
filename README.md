@@ -43,7 +43,7 @@ A small catalog of 14 advisory, read-only agent skills in the open `SKILL.md` fo
 
 ## Professional Foundation
 
-My work is grounded in **13+ years of enterprise product engineering, customer advisory, core platform development, architecture and technical leadership**, including nearly a decade of ownership of a financially critical shared charge-calculation platform at SAP.
+My work is grounded in **13+ years of enterprise product engineering, customer advisory, core platform development, architecture and technical leadership**, including over a decade (since 2015) of ownership of a financially critical shared charge-calculation platform at SAP.
 
 My professional experience spans:
 
@@ -203,6 +203,7 @@ The assistant investigates why a payment is unmatched or a settlement is flagged
 | **Adversarial evaluation** | All nine red-team cases passed in the reported evaluation run |
 | **Operational debugging** | Real deployment and model-output failures identified, corrected and covered by regression tests |
 | **Cost awareness** | Reference deployment operated within the reported free-tier budget |
+| **Specification drift** | Requirement and invariant IDs linked to code and tests, with a CI validator that fails the build when a link is wrong (settlement and reconciliation; a pilot) |
 
 ### What Real Deployment Revealed
 
@@ -610,7 +611,7 @@ The application exercises the relationship between probabilistic reasoning and d
 
 🔗 [Repository](https://github.com/subhamviky/enterprise-agentic-showcase) · [Interactive application](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/)
 
-A lightweight Streamlit application designed to make the overall architecture accessible without requiring visitors to execute individual repositories, infrastructure deployments or command-line workflows.
+Developed in December 2026 as a lightweight presentation layer over the landscape above, this Streamlit application is designed to make the overall architecture accessible without requiring visitors to execute individual repositories, infrastructure deployments or command-line workflows.
 
 It provides:
 
@@ -797,6 +798,8 @@ No independent reference implementation is presented as commercial production-sc
 - [Order-to-Cash Agentic AI](https://github.com/subhamviky/order-to-cash-agentic-ai)
 - [Platform Leverage and Measured Engineering Outcomes](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/platform-leverage.md)
 - [Enterprise Agentic Showcase](https://github.com/subhamviky/enterprise-agentic-showcase)
+- [Engineering Portfolio](https://subhamviky.github.io/subhamviky/), with the evidence map
+- Specification layers: [settlement](https://github.com/subhamviky/financial-settlement-platform/blob/main/specs/README.md), [reconciliation](https://github.com/subhamviky/payment-reconciliation-engine/blob/main/specs/README.md) and the [E2A engineering constitution](https://github.com/subhamviky/e2a-framework/blob/main/docs/constitution.md)
 
 ---
 
