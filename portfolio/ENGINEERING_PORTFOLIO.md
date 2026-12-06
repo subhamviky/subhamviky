@@ -6,7 +6,7 @@ Independent reference engineering built on enterprise production experience. All
 
 ## Summary
 
-For more than a decade I have owned a financially critical, shared calculation platform in enterprise software. Since April 2026 I have applied the same discipline to agentic AI, in a connected set of independent reference projects where models propose and deterministic controls decide.
+For more than a decade I have owned a financially critical, shared calculation platform in enterprise software. Since March 2026 I have applied the same discipline to agentic AI, in a connected set of independent reference projects where models propose and deterministic controls decide.
 
 ### What you will find here
 
@@ -183,7 +183,7 @@ The portfolio is a connected architecture programme, not a list of unrelated dem
 
 ### Timeline
 
-- **April – November 2026:** initial financial-system spikes, extraction of repeated controls into E2A and A2C, and rebuilding the original projects as framework consumers. The original spikes are preserved on branches. The period dates come from my own records.
+- **March – November 2026:** initial financial-system spikes, extraction of repeated controls into E2A and A2C, and rebuilding the original projects as framework consumers. The original spikes are preserved on branches. The period dates come from my own records.
 - **25–26 November 2026:** the five-service landscape ran on Google Cloud with live identity and a live model, and the scenario was repeated the next day.
 - **29 November 2026:** the showcase recorded a 14-step cloud scenario before the environment was scheduled for teardown.
 - **December 2026:** specifications, an engineering constitution, advisory skills and the lightweight showcase made intent and evidence easier to inspect.
