@@ -9,6 +9,7 @@
 
 Standard library only (Python 3.11+). The page needs no JavaScript to read; scripts only filter and expand.
 """
+import hashlib
 import html
 import json
 import os
@@ -23,16 +24,25 @@ MD = HERE / "ENGINEERING_PORTFOLIO.md"
 CLAIMS = HERE / "claims.toml"
 OUT = HERE / "_site"
 PDF = HERE / "Subham_Gupta_Engineering_Portfolio.pdf"
+PDF_STAMP = HERE / "pdf.sha256"
 BEGIN, END = "<!-- claims:begin -->", "<!-- claims:end -->"
 SITE_URL = "https://subhamviky.github.io/subhamviky/"
 ALLOWED = ("https://github.com/subhamviky/", "https://subhamviky.github.io/", "#")
 # Text that must never reach the public document: employer-confidential figures and names, and private career content.
-FORBIDDEN = ["SAP", "Accenture", "350M", "10,000", "300+", "Amazon", "sponsorship", "visa", "L6", "o2c-platform-hub",
+FORBIDDEN = ["350M", "10,000", "300+", "Amazon", "sponsorship", "visa", "L6", "o2c-platform-hub",
              "Hyderabad", "Private |"]
 
 
 def slug(text: str) -> str:
     return re.sub(r"\s+", "-", re.sub(r"[^a-z0-9\s-]", "", text.lower())).strip("-")
+
+
+def source_hash() -> str:
+    """Fingerprint of everything the PDF is rendered from."""
+    h = hashlib.sha256()
+    for f in (MD, CLAIMS, HERE / "template.html"):
+        h.update(f.read_bytes())
+    return h.hexdigest()
 
 
 def load_claims() -> dict:
@@ -71,6 +81,8 @@ def problems(md: str, claims: dict) -> list[str]:
         for e in c.get("evidence", []):
             if not e["url"].startswith(ALLOWED):
                 out.append(f"claim '{c.get('strength')}': link outside the allowed hosts: {e['url']}")
+    if not PDF.exists() or not PDF_STAMP.exists() or PDF_STAMP.read_text().strip() != source_hash():
+        out.append("the PDF is older than its sources; run: python portfolio/build.py --pdf")
     slugs = {ch["slug"] for ch in parse(md)[1]}
     for p in claims["path"]:
         for s in p["chapters"]:
@@ -203,6 +215,7 @@ def build_pdf(md: str, claims: dict) -> None:
         pg.pdf(path=str(PDF), format="A4", print_background=True, margin={"top": "16mm", "bottom": "16mm", "left": "14mm", "right": "14mm"})
         b.close()
     build_site(md, claims)
+    PDF_STAMP.write_text(source_hash() + "\n")
 
 
 def online(md: str, claims: dict) -> list[str]:
@@ -224,6 +237,8 @@ def main(argv: list[str]) -> int:
         MD.write_text(synced(md, claims), encoding="utf-8")
         md = MD.read_text(encoding="utf-8")
     errs = problems(md, claims)
+    if "--pdf" in argv:  # rebuilding the PDF is the fix for a stale one
+        errs = [e for e in errs if "PDF is older" not in e]
     if "--online" in argv:
         errs += online(md, claims)
     if errs:

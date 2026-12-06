@@ -16,9 +16,18 @@ class PortfolioTests(unittest.TestCase):
         self.assertTrue(any("stale" in p for p in build.problems(stale, self.claims)))
 
     def test_forbidden_text_is_detected(self):
-        leaked = self.md + "\nWorkflows with $350M+ volume at SAP.\n"
+        leaked = self.md + "\nWorkflows with 350M+ volume.\n"
         found = build.problems(build.synced(leaked, self.claims), self.claims)
-        self.assertTrue(any("'SAP'" in p for p in found))
+        self.assertTrue(any("'350M'" in p for p in found))
+
+    def test_stale_pdf_is_detected(self):
+        changed = self.md + "\nAn added sentence.\n"
+        build.MD.write_text(changed, encoding="utf-8")
+        try:
+            found = build.problems(build.synced(changed, self.claims), self.claims)
+        finally:
+            build.MD.write_text(self.md, encoding="utf-8")
+        self.assertTrue(any("PDF is older" in p for p in found))
 
     def test_unknown_label_and_host_are_detected(self):
         bad = {**self.claims, "claim": [{**self.claims["claim"][0], "label": "made-up",

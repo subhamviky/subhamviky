@@ -79,10 +79,10 @@ I guide senior engineers, align product and engineering dependencies, review des
 ### Career timeline
 
 - **2009–2013:** B.Tech, Electronics and Telecommunication Engineering, KIIT University, Bhubaneswar.
-- **Feb 2013 – May 2015:** Software Engineering Associate and Analyst at a global IT services company. Enterprise integrations connecting procurement, order management, invoicing and financial accounting. Includes an earlier internship.
-- **Jun 2015 – Mar 2018:** Associate Developer at a global enterprise software company. Configurable pricing and charge calculation, settlement and reconciliation components, and integration with dependent teams.
-- **Apr 2018 – Apr 2022:** Developer, same company. Customer advisory leadership alongside calculation-engine development, release ownership and UI-to-service integration.
-- **Apr 2022 – present:** Senior Application Engineering Specialist, operating at staff-architect scope. Core platform development, architectural decisions, technical direction, cross-team initiatives and production issue resolution.
+- **Feb 2013 – May 2015:** Software Engineering Associate and Analyst at Accenture. Enterprise integrations connecting procurement, order management, invoicing and financial accounting. Includes an earlier internship.
+- **Jun 2015 – Mar 2018:** Associate Developer at SAP Labs India. Configurable pricing and charge calculation, settlement and reconciliation components, and integration with dependent teams.
+- **Apr 2018 – Apr 2022:** Developer, SAP Labs India. Customer advisory leadership alongside calculation-engine development, release ownership and UI-to-service integration.
+- **Apr 2022 – present:** Senior Application Engineering Specialist at SAP Labs India, operating at staff-architect scope. Core platform development, architectural decisions, technical direction, cross-team initiatives and production issue resolution.
 
 Responsibilities overlap across these roles. The chronology follows formal designations, not rigid changes of persona.
 
