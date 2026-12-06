@@ -1,28 +1,37 @@
 # Enterprise Engineering to Agentic AI
 
-**Subham Gupta · Engineering and architecture portfolio · Version 1.1 · December 2026**
+**Subham Gupta · Engineering and architecture portfolio · Version 1.2 · December 2026**
 
 Independent reference engineering built on enterprise production experience. All reference projects use synthetic data and are not customer AI production deployments.
 
 ## Summary
 
-For more than a decade I have owned a financially critical, shared calculation platform in enterprise software. Since March 2026 I have applied the same discipline to agentic AI, in a connected set of independent reference projects where models propose and deterministic controls decide.
+I am a staff-level engineer and architect who turns production engineering discipline into governed AI systems, where models propose and deterministic controls decide.
 
-### What you will find here
+### In 30 seconds
 
-- **A governed runtime** ([E2A](https://github.com/subhamviky/e2a-framework)) that extracts the controls every agent needs: identity, idempotency, approval, replay safety and release gates.
-- **Architecture-to-code generation** ([A2C](https://github.com/subhamviky/a2c-framework)) that moves architectural intent and verification into the way software is generated.
-- **A finance landscape** of three systems of record plus a GenAI assistant, with a recorded run on Google Cloud.
-- **Specifications that are checked by CI**, so that requirements, invariants, code and tests cannot drift apart silently.
-- **An evidence label on every claim**, so you can tell what was reported, documented, tested or run live.
+- **Target scope:** Staff and Principal engineering and architecture roles across platform engineering, agentic AI, enterprise AI architecture and forward-deployed engineering.
+- **Established foundation:** 13+ years of enterprise production engineering, including over a decade of architectural ownership of a business-critical, shared transactional platform at SAP (since 2015).
+- **Demonstrated transferability:** since March 2026, governed agentic AI, cloud-native engineering, live cloud-based LLM inference, enterprise reference implementations and their evaluations.
+- **Evidence boundary:** independent reference engineering with synthetic data, not a commercial production AI deployment. Every claim carries an evidence label.
 
-### How to read it
+### How I decide what to build
 
-- **2 minutes:** this summary and the evidence map below.
-- **10 minutes:** the "How I work" chapters, which show how I think and decide.
-- **30 minutes:** the project chapters, each with links to code, tests and reports.
+Consume existing capabilities first. Extend only the gaps. Build only when the lifetime cost is justified. A reusable abstraction should come from a requirement that has recurred in real projects, not from speculative generalisation. The governed runtime below, for example, was extracted from controls that repeated across my early spikes. More in [How I work: frugality and judgment](#how-i-work-frugality-and-judgment).
 
-An [interactive version](https://subhamviky.github.io/subhamviky/) lets you filter the evidence by what you care about.
+### What I have built
+
+- **Enterprise business capabilities and integrated workflows.** A synthetic finance landscape: order-to-cash, financial settlement with a balanced ledger, payment reconciliation, and a GenAI assistant that investigates unmatched payments and acts only after a second person approves. It ran on Google Cloud with a live model in November 2026.
+- **Reusable execution, governance and reliability capabilities.** A governed runtime ([E2A](https://github.com/subhamviky/e2a-framework)) that supplies identity, idempotency, approval, replay safety and release gates, so each application does not rebuild them.
+- **Engineering productivity, specifications and verification.** Architecture-to-code generation ([A2C](https://github.com/subhamviky/a2c-framework)), requirements and invariants that CI checks against code and tests, an engineering constitution, and 14 advisory skills.
+- **Accessible evidence and stakeholder communication.** A read-only showcase, this page, and an evidence label on every claim.
+
+### Start here
+
+- [Hosted Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/): a read-only replay of the recorded cloud scenario.
+- [GenAI evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md): what the live evaluation shows and what it does not.
+- [E2A implementation](https://github.com/subhamviky/e2a-framework): the governed runtime, its contracts and tests.
+- The [evidence map](#evidence-map) below and the chapters after it. The [interactive version](https://subhamviky.github.io/subhamviky/) filters the evidence by interest and offers 2-minute and 10-minute reading paths.
 
 ## Evidence map
 

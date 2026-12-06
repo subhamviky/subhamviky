@@ -57,7 +57,7 @@ footer{margin-top:3rem;color:var(--mute);font-size:.85rem}
 <p class="sub">{{SUBTITLE}}</p>
 <p class="note">{{NOTE}}</p>
 <nav class="cta" aria-label="Start here">
-<a class="btn p" href="#evidence">See the evidence map</a>
+<a class="btn p" href="#evidence-map">See the evidence map</a>
 <a class="btn" href="#read">Read the chapters</a>
 <a class="btn" href="{{PDF}}">Download PDF</a>
 <a class="btn" href="https://github.com/subhamviky/subhamviky">GitHub profile</a>
@@ -70,7 +70,7 @@ footer{margin-top:3rem;color:var(--mute);font-size:.85rem}
 {{SUMMARY}}
 </section>
 
-<section id="evidence">
+<section id="evidence-map">
 <h2>Evidence map</h2>
 <p>Each card pairs a strength with a decision I made, what exists as a result, and how strong the evidence is. Filter by what you care about.</p>
 <div class="chips noprint" role="group" aria-label="Filter by interest">{{LENSES}}</div>
@@ -104,7 +104,7 @@ footer{margin-top:3rem;color:var(--mute);font-size:.85rem}
     document.querySelectorAll('[data-path]').forEach(function(c){c.classList.toggle('on',c===b)});
     if(ids[0]==='all'){det.forEach(function(d){d.open=true});return}
     openOnly(ids);
-    var t=document.getElementById(ids[ids.length-1])||document.getElementById('evidence');
+    var t=document.getElementById(ids[ids.length-1])||document.getElementById('evidence-map');
     t.scrollIntoView({behavior:'smooth'});
   })});
   function fromHash(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
