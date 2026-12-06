@@ -13,6 +13,7 @@ Choose an entry point based on your interests and available time.
 
 | Entry Point | What You Will Find | Suggested Time |
 |---|---|---|
+| **[Engineering Portfolio: interactive version](https://subhamviky.github.io/subhamviky/)** | The strengths, decisions and evidence behind this profile, filterable by interest, with an evidence label on every claim. Also as [Markdown](portfolio/ENGINEERING_PORTFOLIO.md) and [PDF](portfolio/Subham_Gupta_Engineering_Portfolio.pdf) | 2–10 minutes |
 | **[Interactive Enterprise Agentic Showcase](https://github.com/subhamviky/enterprise-agentic-showcase)** | An accessible walkthrough of the integrated enterprise finance landscape, business workflows, architecture, AI governance and human approvals | 2–5 minutes |
 | **[Architecture Journey: Enterprise → Cloud Native → Agentic AI](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey)** | How enterprise production engineering responsibilities translate across runtime generations, why the frameworks emerged, and the evidence and limitations behind them | 5–15 minutes |
 | **[Integrated Enterprise GenAI Reference Implementation](https://github.com/subhamviky/enterprise-finance-genai-assistant)** | Real Google Cloud deployment evidence, live LLM evaluations, financial workflows, governance controls and engineering validation | 10–20 minutes |

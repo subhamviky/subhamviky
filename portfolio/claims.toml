@@ -1,0 +1,125 @@
+# Single source for the evidence map. build.py writes the table into ENGINEERING_PORTFOLIO.md and the cards on the site,
+# and fails if a field, label, lens or link is invalid. Prose stays in the markdown file; this file holds only claims.
+
+[labels]
+reported   = "Reported: from my resume, not independently audited"
+documented = "Documented: described in a repository design document or README"
+tested     = "Tested in CI: automated tests, emulators or mocks"
+live       = "Live synthetic: real cloud services or a live model, synthetic data"
+recorded   = "Recorded: a captured run replayed in the showcase"
+
+[lenses]
+platform  = "Platform engineering"
+applied   = "Applied AI"
+customer  = "Customer-facing"
+architect = "Architecture"
+leader    = "Leadership"
+
+[[path]]
+name = "2 minutes"
+chapters = ["summary", "evidence-map"]
+
+[[path]]
+name = "10 minutes"
+chapters = ["summary", "evidence-map", "how-i-work-first-principles-and-systems", "how-i-work-frugality-and-judgment",
+            "how-i-work-learning-new-technology", "how-i-work-human-judgment-with-ai"]
+
+[[path]]
+name = "Everything"
+chapters = ["all"]
+
+[[claim]]
+strength = "First principles to transfer"
+decision = "Map each unfamiliar technology to the invariant it serves, then study where the analogy breaks."
+output = "One lower-bound problem mapped across ABAP, Java and Python; an enterprise-to-finance reference landscape; E2A lifecycle contracts."
+label = "documented"
+lens = ["architect", "platform"]
+evidence = [{ text = "capability-oriented-dsa", url = "https://github.com/subhamviky/capability-oriented-dsa" },
+            { text = "Architecture journey", url = "https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey" }]
+
+[[claim]]
+strength = "Systemic thinking to reusable capability"
+decision = "Extract a shared control only when repeated spikes show the need."
+output = "The E2A runtime: identity, idempotency, approval, leases, outbox and release gates, with Python and Java contracts."
+label = "tested"
+lens = ["platform", "architect"]
+evidence = [{ text = "e2a-framework", url = "https://github.com/subhamviky/e2a-framework" }]
+
+[[claim]]
+strength = "Shift left to early verification"
+decision = "Make requirements and invariants checkable, so drift fails the build."
+output = "A specs layer linking requirement and invariant IDs to code and tests, with a CI validator, plus a nine-principle engineering constitution."
+label = "tested"
+lens = ["platform", "architect", "leader"]
+evidence = [{ text = "Settlement specs", url = "https://github.com/subhamviky/financial-settlement-platform/blob/main/specs/README.md" },
+            { text = "Reconciliation specs", url = "https://github.com/subhamviky/payment-reconciliation-engine/blob/main/specs/README.md" },
+            { text = "Constitution", url = "https://github.com/subhamviky/e2a-framework/blob/main/docs/constitution.md" }]
+
+[[claim]]
+strength = "Frugality to bounded complexity"
+decision = "Consume a managed capability, extend only the gaps, build only when the lifetime cost is justified."
+output = "Managed-provider seams, a cost-aware Google Cloud reference deployment, a small read-only showcase."
+label = "documented"
+lens = ["architect", "platform"]
+evidence = [{ text = "e2a-managed-providers", url = "https://github.com/subhamviky/e2a-managed-providers" },
+            { text = "enterprise-agentic-showcase", url = "https://github.com/subhamviky/enterprise-agentic-showcase" }]
+
+[[claim]]
+strength = "Production rigour to controlled outcomes"
+decision = "A model never moves money. A deterministic ledger, outbox and approval gate decide."
+output = "A balanced double-entry ledger, transactional outbox, replay-safe adjustments, four-eyes approval and read-back."
+label = "tested"
+lens = ["platform", "applied"]
+evidence = [{ text = "financial-settlement-platform", url = "https://github.com/subhamviky/financial-settlement-platform" },
+            { text = "payment-reconciliation-engine", url = "https://github.com/subhamviky/payment-reconciliation-engine" }]
+
+[[claim]]
+strength = "Applied AI with evaluation"
+decision = "Ground every answer in cited evidence, fall back to verified facts, and test with golden and red-team cases."
+output = "53 golden cases averaged 0.943 on the live model (0.855 before two fixes); all nine red-team cases passed; 30 of 30 fact-based live trials passed."
+label = "live"
+lens = ["applied", "customer"]
+evidence = [{ text = "Evaluation report", url = "https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md" },
+            { text = "enterprise-finance-genai-assistant", url = "https://github.com/subhamviky/enterprise-finance-genai-assistant" }]
+
+[[claim]]
+strength = "AI augmentation with human judgment"
+decision = "I own intent, invariants and acceptance. AI generates and I verify against deterministic tests."
+output = "An A2C-generated scaffold preserved beside the completed domain logic; spikes preserved on branches; reusable skills."
+label = "documented"
+lens = ["architect", "leader"]
+evidence = [{ text = "a2c-framework", url = "https://github.com/subhamviky/a2c-framework" },
+            { text = "enterprise-finance-genai-assistant", url = "https://github.com/subhamviky/enterprise-finance-genai-assistant" }]
+
+[[claim]]
+strength = "Accessible knowledge"
+decision = "Give stakeholders a way in that needs no command line and adds no business system."
+output = "14 read-only advisory skills with an activation check, and a showcase with a recorded 14-step cloud scenario."
+label = "recorded"
+lens = ["customer", "leader"]
+evidence = [{ text = "Showcase", url = "https://github.com/subhamviky/enterprise-agentic-showcase" },
+            { text = "Skills evaluation", url = "https://github.com/subhamviky/e2a-framework/blob/main/skills/EVALUATION.md" }]
+
+[[claim]]
+strength = "Platform ownership and performance"
+decision = "Change execution mechanics while preserving business behaviour."
+output = "About 80% lower month-end processing time after asynchronous execution improvements."
+label = "reported"
+lens = ["platform"]
+evidence = [{ text = "Foundation chapter", url = "#foundation-production-engineering" }]
+
+[[claim]]
+strength = "Reuse and standards"
+decision = "Turn a recurring requirement into one shared capability."
+output = "A reusable soft-delete and audit framework, adopted as a corporate standard."
+label = "reported"
+lens = ["platform", "leader"]
+evidence = [{ text = "Foundation chapter", url = "#foundation-production-engineering" }]
+
+[[claim]]
+strength = "Customer advisory and technical direction"
+decision = "Separate one-off issues from recurring platform deficiencies and fix the recurring ones once."
+output = "Customer advisory leadership, technical direction for a group of senior engineers, and release accountability."
+label = "reported"
+lens = ["customer", "leader"]
+evidence = [{ text = "Foundation chapter", url = "#foundation-production-engineering" }]
