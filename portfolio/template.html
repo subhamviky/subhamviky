@@ -107,7 +107,7 @@ footer{margin-top:3rem;color:var(--mute);font-size:.85rem}
     var t=document.getElementById(ids[ids.length-1])||document.getElementById('evidence-map');
     t.scrollIntoView({behavior:'smooth'});
   })});
-  function fromHash(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
+  function fromHash(){var d=document.getElementById(location.hash.slice(1));if(!d)return;if(d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}else if(d.dataset&&d.dataset.path){d.click()}}
   window.addEventListener('hashchange',fromHash);fromHash();
 })();
 </script>

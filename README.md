@@ -43,7 +43,7 @@ Pick the line closest to your role. They overlap, and they all lead to the same 
 - The business case: [solution overview](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/solution-overview.md) and [platform leverage and measured engineering outcomes](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/platform-leverage.md)
 - Build-versus-buy judgment and cost: [frugality and judgment](https://subhamviky.github.io/subhamviky/#how-i-work-frugality-and-judgment), [why not simpler?](#why-not-simpler) and [cost-aware cloud choices](https://subhamviky.github.io/subhamviky/#cloud-deployment-and-trade-offs)
 - Risk and control: models propose and deterministic controls decide, shown in [the validation evidence](#-implementation-and-validation-evidence)
-- How far to trust the claims: [claim and evidence discipline](#claim-and-evidence-discipline). The [leadership brief reading path](https://subhamviky.github.io/subhamviky/) on the portfolio page gathers these in about five minutes.
+- How far to trust the claims: [claim and evidence discipline](#claim-and-evidence-discipline). The [leadership brief reading path](https://subhamviky.github.io/subhamviky/#path-leadership-brief) on the portfolio page gathers these in about five minutes.
 
 **Engineers and architects (10–20 minutes)**
 
