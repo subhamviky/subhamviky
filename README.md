@@ -29,18 +29,34 @@ The showcase provides guided architecture exploration, recorded cloud workflows,
 
 ### Find your way
 
-**Recruiter or hiring manager (2–5 minutes)**
+Pick the line closest to your role. They overlap, and they all lead to the same evidence.
+
+**Recruiters and hiring managers (2–5 minutes)**
 
 - [Who I am: professional foundation](#professional-foundation)
 - [What I proved: implementation and validation evidence](#-implementation-and-validation-evidence) and [what real deployment revealed](#what-real-deployment-revealed)
 - [How I judge: why not simpler?](#why-not-simpler) and [claim and evidence discipline](#claim-and-evidence-discipline)
 - [Evidence boundaries and areas I am still developing](https://subhamviky.github.io/subhamviky/#evidence-boundaries-and-next-steps)
 
-**Engineer or architect (10–20 minutes)**
+**Executives and senior leaders: VP, director, CTO, product and programme leaders (5 minutes)**
+
+- The business case: [solution overview](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/solution-overview.md) and [platform leverage and measured engineering outcomes](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/platform-leverage.md)
+- Build-versus-buy judgment and cost: [frugality and judgment](https://subhamviky.github.io/subhamviky/#how-i-work-frugality-and-judgment), [why not simpler?](#why-not-simpler) and [cost-aware cloud choices](https://subhamviky.github.io/subhamviky/#cloud-deployment-and-trade-offs)
+- Risk and control: models propose and deterministic controls decide, shown in [the validation evidence](#-implementation-and-validation-evidence)
+- How far to trust the claims: [claim and evidence discipline](#claim-and-evidence-discipline). The [leadership brief reading path](https://subhamviky.github.io/subhamviky/) on the portfolio page gathers these in about five minutes.
+
+**Engineers and architects (10–20 minutes)**
 
 - [Architecture journey](#architecture-journey--from-production-engineering-to-agentic-ai), [transferability](#production-engineering-transferability) and [the framework family](#-the-framework-family-at-a-glance)
 - [E2A](#e2a--enterprise-to-agentic), [A2C](#a2c--architecture-to-code) and [deterministic CQRS and DSA](#deterministic-cqrs-and-capability-oriented-dsa)
 - [From spikes to completed projects](#-from-architectural-spikes-to-completed-projects), [correct by design](#-architectural-philosophy--correct-by-design) and [NFR-first engineering](#nfr-first-engineering)
+
+**Security, risk, compliance and finance-operations reviewers (10 minutes)**
+
+- [Threat model](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/security/threat-model.md) and [data classification](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/security/data-classification.md)
+- [SLOs and error budget](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/operations/slo-and-error-budget.md), [disaster recovery](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/operations/disaster-recovery.md) and [teardown and exit plan](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/operations/teardown-and-exit.md)
+- Business invariants checked by CI: [settlement specs](https://github.com/subhamviky/financial-settlement-platform/blob/main/specs/README.md) and [reconciliation specs](https://github.com/subhamviky/payment-reconciliation-engine/blob/main/specs/README.md)
+- Approval, replay and tenant-isolation controls shown as recorded attempts to break them: the Governance and reliability page of the [hosted showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/)
 
 **Reference**
 

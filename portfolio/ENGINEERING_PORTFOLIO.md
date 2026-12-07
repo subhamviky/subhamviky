@@ -31,7 +31,7 @@ Consume existing capabilities first. Extend only the gaps. Build only when the l
 - [Hosted Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/): a read-only replay of the recorded cloud scenario.
 - [GenAI evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md): what the live evaluation shows and what it does not.
 - [E2A implementation](https://github.com/subhamviky/e2a-framework): the governed runtime, its contracts and tests.
-- The [evidence map](#evidence-map) below and the chapters after it. The [interactive version](https://subhamviky.github.io/subhamviky/) filters the evidence by interest and offers 2-minute and 10-minute reading paths.
+- The [evidence map](#evidence-map) below and the chapters after it. The [interactive version](https://subhamviky.github.io/subhamviky/) filters the evidence by interest and offers 2-minute, 10-minute and leadership-brief reading paths.
 
 ## Evidence map
 

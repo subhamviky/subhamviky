@@ -25,6 +25,11 @@ chapters = ["summary", "evidence-map", "how-i-work-first-principles-and-systems"
             "how-i-work-learning-new-technology", "how-i-work-human-judgment-with-ai"]
 
 [[path]]
+name = "Leadership brief"
+chapters = ["summary", "evidence-map", "how-i-work-frugality-and-judgment", "cloud-deployment-and-trade-offs",
+            "evidence-boundaries-and-next-steps"]
+
+[[path]]
 name = "Everything"
 chapters = ["all"]
 
