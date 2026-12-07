@@ -5,6 +5,8 @@
 
 *Translating 13+ years of enterprise production engineering, transactional integrity and distributed-systems discipline into governed cloud-native and Agentic AI architectures.*
 
+*Independent reference engineering with synthetic data. Not a commercial production AI deployment.*
+
 ---
 
 ## 🚀 Explore My Work
@@ -25,19 +27,24 @@ Choose an entry point based on your interests and available time.
 
 The showcase provides guided architecture exploration, recorded cloud workflows, simulated governance scenarios and interactive demonstrations. It is a presentation and exploration layer, not an additional production business application.
 
----
+### Find your way
 
-## 🧩 Agent Skills by Audience
+**Recruiter or hiring manager (2–5 minutes)**
 
-A small catalog of 14 advisory, read-only agent skills in the open `SKILL.md` format, grouped by who they serve. They carry the design rules from the frameworks in a form a coding assistant can load. They approve nothing, post nothing and call no live system.
+- [Who I am: professional foundation](#professional-foundation)
+- [What I proved: implementation and validation evidence](#-implementation-and-validation-evidence) and [what real deployment revealed](#what-real-deployment-revealed)
+- [How I judge: why not simpler?](#why-not-simpler) and [claim and evidence discipline](#claim-and-evidence-discipline)
+- [Evidence boundaries and areas I am still developing](https://subhamviky.github.io/subhamviky/#evidence-boundaries-and-next-steps)
 
-| Audience | Skills | Where |
-|---|---|---|
-| **Finance domain** (business users, operations) | check ledger integrity, review an adjustment request, tell a duplicate from a revision, explain a payment variance | [Settlement skills](https://github.com/subhamviky/financial-settlement-platform/tree/main/skills), [Reconciliation skills](https://github.com/subhamviky/payment-reconciliation-engine/tree/main/skills) |
-| **Core architecture** (developers) | governed agents, replay-safe execution, base-class contract, config-driven behaviour, ports and adapters, abstraction boundaries, architecture to implementation | [E2A skills](https://github.com/subhamviky/e2a-framework/tree/main/skills), [A2C skills](https://github.com/subhamviky/a2c-framework/tree/main/skills) |
-| **Platform architecture** | enterprise-to-cloud mapping, non-functional-first sequence, release gate and evidence | [E2A skills](https://github.com/subhamviky/e2a-framework/tree/main/skills) |
+**Engineer or architect (10–20 minutes)**
 
-**Evidence status:** the skills are proposed behaviour and their advice is unvalidated. A first activation check (two runs per prompt, one host and model) loaded the intended skill for all 14 positive prompts and none for the irrelevant ones. It missed one adversarial prompt, where the assistant refused safely without the skill. That check says nothing about answer quality.
+- [Architecture journey](#architecture-journey--from-production-engineering-to-agentic-ai), [transferability](#production-engineering-transferability) and [the framework family](#-the-framework-family-at-a-glance)
+- [E2A](#e2a--enterprise-to-agentic), [A2C](#a2c--architecture-to-code) and [deterministic CQRS and DSA](#deterministic-cqrs-and-capability-oriented-dsa)
+- [From spikes to completed projects](#-from-architectural-spikes-to-completed-projects), [correct by design](#-architectural-philosophy--correct-by-design) and [NFR-first engineering](#nfr-first-engineering)
+
+**Reference**
+
+- [Agent skills by audience](#-agent-skills-by-audience), [documentation index](#-architecture-and-engineering-documentation), [areas of focus](#areas-of-focus) and [connect](#connect)
 
 ---
 
@@ -59,6 +66,7 @@ The independent architecture R&D presented here explores how the engineering jud
 > **Production engineering experience is the foundation. Cloud-native and Agentic AI architectures are evolving applications of that foundation.**
 
 ---
+
 
 ## Core Thesis — The Evolution of Enterprise Consumption
 
@@ -232,6 +240,9 @@ The objective was not merely to demonstrate successful execution, but to identif
 
 The framework family did not begin as a top-down attempt to invent abstractions for Agentic AI.
 
+<details>
+<summary><strong>Show the full journey: diagrams and the evolution of the independent work</strong></summary>
+
 It emerged through architectural spikes designed to explore how established enterprise engineering responsibilities translate into cloud-native distributed systems and Agentic AI runtimes.
 
 ```text
@@ -279,11 +290,16 @@ The framework family is therefore an outcome of architectural discovery and repe
 
 The detailed reasoning, worked examples, evidence and limitations are documented in the [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey).
 
+</details>
+
 ---
 
 ## Production Engineering Transferability
 
 The engineering responsibilities addressed by modern cloud-native systems are often recognizable from established enterprise environments.
+
+<details>
+<summary><strong>Show the cross-runtime responsibility table and caveats</strong></summary>
 
 However, the implementation mechanisms, failure modes, operational boundaries and guarantees can differ substantially.
 
@@ -327,6 +343,8 @@ For example:
 The detailed mappings, evidence classifications and limitations are available in:
 
 **[Production Engineering Transferability — Enterprise → Cloud → Agentic AI](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/04-production-engineering-transferability.md)**
+
+</details>
 
 ---
 
@@ -395,6 +413,9 @@ Chronology and runtime composition are deliberately different views.
 
 E2A is the runtime and governance core of the framework family.
 
+<details>
+<summary><strong>Show E2A detail: capabilities, boundaries and multi-cloud portability</strong></summary>
+
 It explores how established enterprise execution responsibilities can be extended into Agentic AI without transferring deterministic business authority to probabilistic models.
 
 ### Representative Capabilities
@@ -423,6 +444,8 @@ Reference mappings span AWS Bedrock, Google Cloud / Vertex AI, Microsoft Azure A
 
 The repository documentation distinguishes implemented adapters, simulated provider integrations, architectural mappings and validated execution paths.
 
+</details>
+
 ---
 
 ## A2C — Architecture-to-Code
@@ -430,6 +453,9 @@ The repository documentation distinguishes implemented adapters, simulated provi
 🔗 [github.com/subhamviky/a2c-framework](https://github.com/subhamviky/a2c-framework)
 
 A2C explores **Correct-by-Design generation**: translating architectural and non-functional requirements into governed engineering artifacts rather than relying exclusively on informal prompt instructions.
+
+<details>
+<summary><strong>Show A2C detail: generated artifacts, P0, G2C and AI-DLC</strong></summary>
 
 Representative generated artifacts include:
 
@@ -487,6 +513,8 @@ It covers:
 - Release gates.
 - Business-outcome feedback.
 
+</details>
+
 ---
 
 ## Deterministic CQRS and Capability-Oriented DSA
@@ -514,6 +542,19 @@ Representative applications include exact matching, bounded subset search and de
 
 ---
 
+## 🧩 Agent Skills by Audience
+
+A small catalog of 14 advisory, read-only agent skills in the open `SKILL.md` format, grouped by who they serve. They carry the design rules from the frameworks in a form a coding assistant can load. They approve nothing, post nothing and call no live system.
+
+| Audience | Skills | Where |
+|---|---|---|
+| **Finance domain** (business users, operations) | check ledger integrity, review an adjustment request, tell a duplicate from a revision, explain a payment variance | [Settlement skills](https://github.com/subhamviky/financial-settlement-platform/tree/main/skills), [Reconciliation skills](https://github.com/subhamviky/payment-reconciliation-engine/tree/main/skills) |
+| **Core architecture** (developers) | governed agents, replay-safe execution, base-class contract, config-driven behaviour, ports and adapters, abstraction boundaries, architecture to implementation | [E2A skills](https://github.com/subhamviky/e2a-framework/tree/main/skills), [A2C skills](https://github.com/subhamviky/a2c-framework/tree/main/skills) |
+| **Platform architecture** | enterprise-to-cloud mapping, non-functional-first sequence, release gate and evidence | [E2A skills](https://github.com/subhamviky/e2a-framework/tree/main/skills) |
+
+**Evidence status:** the skills are proposed behaviour and their advice is unvalidated. A first activation check (two runs per prompt, one host and model) loaded the intended skill for all 14 positive prompts and none for the irrelevant ones. It missed one adversarial prompt, where the assistant refused safely without the skill. That check says nothing about answer quality.
+
+---
 ## 📦 From Architectural Spikes to Completed Projects
 
 The original architectural spikes remain available as historical branches.
@@ -529,6 +570,9 @@ The completed projects exercise the reusable framework contracts that emerged fr
 Each completed service was scaffolded through the AI-DLC pipeline using P0, G2C and A2C.
 
 The completed applications also participate in an integrated end-to-end landscape demonstration.
+
+<details>
+<summary><strong>Show the five project stories (spike, rebuild and evidence for each)</strong></summary>
 
 ### Order-to-Cash Agentic AI Platform
 
@@ -624,6 +668,8 @@ It provides:
 - Automated UI tests.
 
 The hosted showcase is read-only. Recorded workflows, simulated scenarios and simplified interactive examples are distinguished from actual cloud execution and live-model validation.
+
+</details>
 
 ---
 

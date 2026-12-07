@@ -21,6 +21,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 MD = HERE / "ENGINEERING_PORTFOLIO.md"
+README = HERE.parent / "README.md"
 CLAIMS = HERE / "claims.toml"
 OUT = HERE / "_site"
 PDF = HERE / "Subham_Gupta_Engineering_Portfolio.pdf"
@@ -44,6 +45,24 @@ def source_hash() -> str:
     for f in (MD, CLAIMS, HERE / "template.html"):
         h.update(f.read_bytes())
     return h.hexdigest()
+
+
+def github_slug(heading: str) -> str:
+    """GitHub's heading anchor: lowercase, drop symbols and emoji, each space becomes a hyphen."""
+    return re.sub(r"\s", "-", re.sub(r"[^\w\s-]", "", heading.strip().lower()))
+
+
+def readme_problems() -> list[str]:
+    """In-page links in the profile README must point at a real heading, and details tags must balance."""
+    if not README.exists():
+        return []
+    text = README.read_text(encoding="utf-8")
+    fenced = re.sub(r"```.*?```", "", text, flags=re.S)
+    anchors = {github_slug(h) for h in re.findall(r"^#{1,6} (.+)$", fenced, flags=re.M)}
+    out = [f"README link #{a} matches no heading" for a in re.findall(r"\]\(#([^)\s]+)\)", fenced) if a not in anchors]
+    if text.count("<details>") != text.count("</details>"):
+        out.append("README has unbalanced <details> tags")
+    return out
 
 
 def load_claims() -> dict:
@@ -99,6 +118,7 @@ def problems(md: str, claims: dict) -> list[str]:
     for url in re.findall(r"\]\((https?://[^)\s]+)\)", md):
         if not url.startswith(ALLOWED):
             out.append(f"markdown link outside the allowed hosts: {url}")
+    out += readme_problems()
     for word in FORBIDDEN:
         if re.search(rf"(?<![A-Za-z]){re.escape(word)}(?![A-Za-z])", md):
             out.append(f"forbidden text in the public document: {word!r}")

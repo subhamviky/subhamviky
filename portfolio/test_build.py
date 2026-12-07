@@ -20,6 +20,9 @@ class PortfolioTests(unittest.TestCase):
         found = build.problems(build.synced(leaked, self.claims), self.claims)
         self.assertTrue(any("'350M'" in p for p in found))
 
+    def test_readme_anchors_resolve(self):
+        self.assertEqual(build.readme_problems(), [])
+
     def test_stale_pdf_is_detected(self):
         changed = self.md + "\nAn added sentence.\n"
         build.MD.write_text(changed, encoding="utf-8")
