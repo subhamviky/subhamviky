@@ -2,9 +2,9 @@ name: portfolio
 on:
   push:
     branches: [main]
-    paths: ["portfolio/**", ".github/workflows/portfolio.yml"]
+    paths: ["portfolio/**", "README.md", ".github/workflows/portfolio.yml"]
   pull_request:
-    paths: ["portfolio/**", ".github/workflows/portfolio.yml"]
+    paths: ["portfolio/**", "README.md", ".github/workflows/portfolio.yml"]
   workflow_dispatch:
 permissions:
   contents: read
