@@ -213,7 +213,7 @@ def build_site(md: str, claims: dict) -> None:
     lenses = '<button class="chip on" data-lens="all">All</button>' + "".join(
         f'<button class="chip" data-lens="{k}">{html.escape(v)}</button>' for k, v in claims["lenses"].items())
     paths = "".join(
-        f'<button class="chip" data-path="{",".join(p["chapters"])}">{html.escape(p["name"])}</button>' for p in claims["path"])
+        f'<button class="chip" id="path-{slug(p["name"])}" data-path="{",".join(p["chapters"])}">{html.escape(p["name"])}</button>' for p in claims["path"])
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
     page = (tpl.replace("{{TITLE}}", html.escape(front["title"])).replace("{{SUBTITLE}}", inline(front["subtitle"]))
             .replace("{{NOTE}}", inline(front["note"])).replace("{{LEAD}}", inline(summary["lead"]))

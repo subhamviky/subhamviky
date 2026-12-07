@@ -23,6 +23,11 @@ class PortfolioTests(unittest.TestCase):
     def test_readme_anchors_resolve(self):
         self.assertEqual(build.readme_problems(), [])
 
+    def test_every_reading_path_has_a_linkable_id(self):
+        page = build.build_site(self.md, self.claims) or (build.OUT / "index.html").read_text(encoding="utf-8")
+        for p in self.claims["path"]:
+            self.assertIn(f'id="path-{build.slug(p["name"])}"', page)
+
     def test_stale_pdf_is_detected(self):
         changed = self.md + "\nAn added sentence.\n"
         build.MD.write_text(changed, encoding="utf-8")
