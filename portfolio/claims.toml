@@ -137,3 +137,12 @@ label = "tested"
 lens = ["platform", "applied", "architect"]
 evidence = [{ text = "Assistant conversation tests", url = "https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/83" },
             { text = "Orchestration runtime", url = "https://github.com/subhamviky/e2a-orchestration/tree/v0.1.1" }]
+
+[[claim]]
+strength = "Conversational engineering with governed change review"
+decision = "Use direct reads for known operations, adaptive reads for investigation and an explicitly reviewed change workflow for implementation."
+output = "A disposable engineering repository demonstrates requirement refinement, reviewed implementation, bounded correction and committed verification recovery. The showcase replays the offline recording."
+label = "recorded"
+lens = ["platform", "applied", "architect"]
+evidence = [{ text = "Engineering replay", url = "https://github.com/subhamviky/enterprise-agentic-showcase/pull/6" },
+            { text = "Offline paired evaluation", url = "https://github.com/subhamviky/a2c-framework/pull/32" }]
