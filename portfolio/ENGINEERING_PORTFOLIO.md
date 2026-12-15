@@ -51,6 +51,7 @@ Each row pairs a strength with a decision I made, what exists as a result, and h
 | **Platform ownership and performance** | Change execution mechanics while preserving business behaviour. | About 80% lower month-end processing time after asynchronous execution improvements. | *Reported*: [Foundation chapter](#foundation-production-engineering) |
 | **Reuse and standards** | Turn a recurring requirement into one shared capability. | A reusable soft-delete and audit framework, adopted as a corporate standard. | *Reported*: [Foundation chapter](#foundation-production-engineering) |
 | **Customer advisory and technical direction** | Separate one-off issues from recurring platform deficiencies and fix the recurring ones once. | Customer advisory leadership, technical direction for a group of senior engineers, and release accountability. | *Reported*: [Foundation chapter](#foundation-production-engineering) |
+| **Adaptive evidence gathering with governed approvals** | Use optional adaptive reads for follow-ups and preserve the existing workflow for financial decisions. | The finance assistant supports opt-in conversations, durable Firestore state and recovery of an existing approval after interruption. Coverage uses synthetic records and an emulator. | *Tested in CI*: [Assistant conversation tests](https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/83) · [Orchestration runtime](https://github.com/subhamviky/e2a-orchestration/tree/v0.1.1) |
 <!-- claims:end -->
 
 ## Foundation: production engineering

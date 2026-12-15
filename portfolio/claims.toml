@@ -128,3 +128,12 @@ output = "Customer advisory leadership, technical direction for a group of senio
 label = "reported"
 lens = ["customer", "leader"]
 evidence = [{ text = "Foundation chapter", url = "#foundation-production-engineering" }]
+
+[[claim]]
+strength = "Adaptive evidence gathering with governed approvals"
+decision = "Use optional adaptive reads for follow-ups and preserve the existing workflow for financial decisions."
+output = "The finance assistant supports opt-in conversations, durable Firestore state and recovery of an existing approval after interruption. Coverage uses synthetic records and an emulator."
+label = "tested"
+lens = ["platform", "applied", "architect"]
+evidence = [{ text = "Assistant conversation tests", url = "https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/83" },
+            { text = "Orchestration runtime", url = "https://github.com/subhamviky/e2a-orchestration/tree/v0.1.1" }]

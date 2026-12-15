@@ -335,6 +335,7 @@ The framework family addresses recurring engineering responsibilities across the
 | Framework / Capability | Primary Responsibility | Repository |
 |---|---|---|
 | **E2A: Enterprise-to-Agentic** | Governed runtime, agent orchestration, execution contracts, identity, tools and deterministic transaction boundaries | [e2a-framework](https://github.com/subhamviky/e2a-framework) |
+| **E2A Orchestration** | Optional governed adaptive evidence collection and typed workflow handoff, tested offline | [e2a-orchestration](https://github.com/subhamviky/e2a-orchestration) |
 | **A2C: Architecture-to-Code** | NFR-aware generation of application code, tests, infrastructure and delivery artifacts | [a2c-framework](https://github.com/subhamviky/a2c-framework) |
 | **P0: Project Bootstrap** | Repeatable project, runtime and platform foundations | [a2c-framework](https://github.com/subhamviky/a2c-framework) |
 | **G2C: Governed Contract Synthesis** | Translation of architectural intent into implementation-ready contracts | [a2c-framework](https://github.com/subhamviky/a2c-framework) |
