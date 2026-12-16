@@ -172,3 +172,14 @@ output = "An early-stage SAP BTP initiative for agents to consume established tr
 label = "reported"
 lens = ["customer", "platform", "applied"]
 evidence = [{ text = "Professional foundation", url = "#foundation-production-engineering" }]
+
+
+[[claim]]
+strength = "Governed capability selection and specialist delegation"
+decision = "Select the implementation through trusted policy and share the caller budget with a read-only specialist."
+output = "Synthetic finance and engineering fixtures preserve verified reads and existing approval boundaries. The engineering specialist adds no model calls to the tested investigation."
+label = "tested"
+lens = ["platform", "applied", "architect"]
+evidence = [{ text = "E2A capability release", url = "https://github.com/subhamviky/e2a-framework/tree/v1.15.0" },
+            { text = "Finance capability verification", url = "https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/85" },
+            { text = "Engineering evaluation", url = "https://github.com/subhamviky/a2c-framework/blob/ec3a36dee06586f70a7adfdcb12d9986db77bb13/docs/CONVERSATIONAL_AIDLC_EVALUATION.md" }]

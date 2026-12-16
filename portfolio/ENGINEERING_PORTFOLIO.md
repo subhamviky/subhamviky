@@ -73,6 +73,7 @@ Each row pairs a strength with a decision I made, what exists as a result, and h
 | **Conversational engineering with governed change review** | Use direct reads for known operations, adaptive reads for investigation and an explicitly reviewed change workflow for implementation. | A disposable engineering repository demonstrates requirement refinement, reviewed implementation, bounded correction and committed verification recovery. The showcase replays the offline recording. | *Recorded*: [Engineering replay](https://github.com/subhamviky/enterprise-agentic-showcase/pull/6) · [Offline paired evaluation](https://github.com/subhamviky/a2c-framework/pull/32) |
 | **Customer discovery and solution delivery** | Use customer discovery to identify root causes and decide whether an existing capability can meet the need. | Functional and non-functional requirements, integration decisions and validation with customer stakeholders. | *Reported*: [Professional foundation](#foundation-production-engineering) |
 | **Emerging professional agent integration** | Keep authorization and transactional guarantees at the business capability boundary. | An early-stage SAP BTP initiative for agents to consume established transactional capabilities. | *Reported*: [Professional foundation](#foundation-production-engineering) |
+| **Governed capability selection and specialist delegation** | Select the implementation through trusted policy and share the caller budget with a read-only specialist. | Synthetic finance and engineering fixtures preserve verified reads and existing approval boundaries. The engineering specialist adds no model calls to the tested investigation. | *Tested in CI*: [E2A capability release](https://github.com/subhamviky/e2a-framework/tree/v1.15.0) · [Finance capability verification](https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/85) · [Engineering evaluation](https://github.com/subhamviky/a2c-framework/blob/ec3a36dee06586f70a7adfdcb12d9986db77bb13/docs/CONVERSATIONAL_AIDLC_EVALUATION.md) |
 <!-- claims:end -->
 
 ## Foundation: production engineering
@@ -239,7 +240,7 @@ Controls repeated across my early spikes: policy, identity, state and failure ha
 
 ### What exists
 
-Base agent and workflow classes, declared steps, governed tools and MCP, typed outcomes, tenant and role checks, claims, checkpoints, leases, an outbox, conditional commits and release gates. There are Python and Java contracts and adapters for AWS, GCP and Azure. The [E2A v1.14.0 release](https://github.com/subhamviky/e2a-framework/tree/v1.14.0) adds evaluated prepared responses for read-only agents. The GCP identity and messaging paths ran live. The other adapters are tested against emulators and mocks.
+Base agent and workflow classes, declared steps, governed tools and MCP, typed outcomes, tenant and role checks, claims, checkpoints, leases, an outbox, conditional commits and release gates. There are Python and Java contracts and adapters for AWS, GCP and Azure. [E2A v1.15.0](https://github.com/subhamviky/e2a-framework/tree/v1.15.0) adds versioned capability selection and bounded local specialists. The optional adaptive runtime retains evaluated prepared responses for read-only agents. The GCP identity and messaging paths ran live. The other adapters are tested against emulators and mocks.
 
 ### Boundaries
 
