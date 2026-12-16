@@ -97,7 +97,7 @@ So I define the system of record, the authoritative state, the valid transitions
 
 ### Reliability, performance and reuse
 
-My production work covers application-level idempotency, transaction fencing, reconciliation, auditability, release validation and investigation of priority-zero production issues. The figures below come from my resume. They are not independently audited, and they describe the workflows I worked on, not revenue I generated.
+My production work covers application-level idempotency, transaction fencing, reconciliation, auditability, release validation and investigation of priority-zero production issues. The figures below come from my resume. They describe the workflows I worked on, not revenue I generated.
 
 | Result | Reported figure |
 |---|---|
@@ -397,7 +397,7 @@ I will keep mapping from first principles, run targeted experiments with AI-assi
 
 ### Evidence labels
 
-- **Reported:** from my resume, not independently audited.
+- **Reported:** from my resume.
 - **Documented:** described in a repository design document or README.
 - **Tested in CI:** exercised by automated tests, emulators or mocks.
 - **Live synthetic:** run against real cloud services or a live model with synthetic data.
