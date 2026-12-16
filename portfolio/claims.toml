@@ -30,6 +30,16 @@ chapters = ["summary", "evidence-map", "how-i-work-frugality-and-judgment", "clo
             "evidence-boundaries-and-next-steps"]
 
 [[path]]
+name = "Customer solutions"
+chapters = ["evidence-map", "foundation-production-engineering", "finance-genai-assistant-applied-ai",
+            "customer-solutions-and-applied-ai-architecture"]
+
+[[path]]
+name = "Shared platform"
+chapters = ["evidence-map", "foundation-production-engineering", "e2a-governed-runtime", "a2c-architecture-to-code",
+            "managed-providers-and-algorithms", "shared-platform-and-agentic-ai-architecture"]
+
+[[path]]
 name = "Everything"
 chapters = ["all"]
 
@@ -146,3 +156,19 @@ label = "recorded"
 lens = ["platform", "applied", "architect"]
 evidence = [{ text = "Engineering replay", url = "https://github.com/subhamviky/enterprise-agentic-showcase/pull/6" },
             { text = "Offline paired evaluation", url = "https://github.com/subhamviky/a2c-framework/pull/32" }]
+
+[[claim]]
+strength = "Customer discovery and solution delivery"
+decision = "Use customer discovery to identify root causes and decide whether an existing capability can meet the need."
+output = "Functional and non-functional requirements, integration decisions and validation with customer stakeholders."
+label = "reported"
+lens = ["customer", "architect"]
+evidence = [{ text = "Professional foundation", url = "#foundation-production-engineering" }]
+
+[[claim]]
+strength = "Emerging professional agent integration"
+decision = "Keep authorization and transactional guarantees at the business capability boundary."
+output = "An early-stage SAP BTP initiative for agents to consume established transactional capabilities."
+label = "reported"
+lens = ["customer", "platform", "applied"]
+evidence = [{ text = "Professional foundation", url = "#foundation-production-engineering" }]

@@ -33,6 +33,24 @@ Consume existing capabilities first. Extend only the gaps. Build only when the l
 - [E2A implementation](https://github.com/subhamviky/e2a-framework): the governed runtime, its contracts and tests.
 - The [evidence map](#evidence-map) below and the chapters after it. The [interactive version](https://subhamviky.github.io/subhamviky/) filters the evidence by interest and offers 2-minute, 10-minute and leadership-brief reading paths.
 
+## Customer Solutions and Applied AI Architecture
+
+I start by finding out what the customer needs to accomplish and whether new software or AI would help. Leading customer advisory alongside enterprise platform work taught me to distinguish symptoms from systemic causes and turn business needs into functional and non-functional requirements.
+
+I investigate with business users, customer IT teams and systems integrators. I use those conversations to define integration boundaries, reliability requirements and acceptance criteria, then decide whether to reuse an existing capability, extend it or build a new one.
+
+Early SAP BTP agent integration brings the same approach to established transactional capabilities. My independent Finance GenAI Assistant demonstrates how I apply these practices with synthetic data, including grounded investigation, evaluation and approval before a financial action.
+
+[Professional foundation](#foundation-production-engineering) · [Finance GenAI Assistant](#finance-genai-assistant-applied-ai) · [Evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md)
+
+## Shared Platform and Agentic AI Architecture
+
+I turn recurring engineering needs into shared capabilities when adoption, operational risk and long-term value justify the investment. A decade of custodianship of a shared transactional platform informs my independent work on governed agent execution, reusable contracts and supported paths for developers.
+
+E2A and A2C explore how teams can reuse governance and generate engineering foundations. I evaluate provider bindings against shared contracts and use deterministic controls for known operations, authorization and transactional outcomes. The early SAP BTP initiative applies these controls to established business capabilities. E2A, A2C and the provider evaluations are independent reference work with synthetic data.
+
+[Professional foundation](#foundation-production-engineering) · [Governed E2A runtime](#e2a-governed-runtime) · [A2C architecture to code](#a2c-architecture-to-code) · [Managed provider evaluation](#managed-providers-and-algorithms)
+
 ## Evidence map
 
 Each row pairs a strength with a decision I made, what exists as a result, and how strong the evidence is. The labels are explained in the last chapter.
@@ -53,6 +71,8 @@ Each row pairs a strength with a decision I made, what exists as a result, and h
 | **Customer advisory and technical direction** | Separate one-off issues from recurring platform deficiencies and fix the recurring ones once. | Customer advisory leadership, technical direction for a group of senior engineers, and release accountability. | *Reported*: [Foundation chapter](#foundation-production-engineering) |
 | **Adaptive evidence gathering with governed approvals** | Use optional adaptive reads for follow-ups and preserve the existing workflow for financial decisions. | The finance assistant supports opt-in conversations, durable Firestore state and recovery of an existing approval after interruption. Coverage uses synthetic records and an emulator. | *Tested in CI*: [Assistant conversation tests](https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/83) · [Orchestration runtime](https://github.com/subhamviky/e2a-orchestration/tree/v0.1.1) |
 | **Conversational engineering with governed change review** | Use direct reads for known operations, adaptive reads for investigation and an explicitly reviewed change workflow for implementation. | A disposable engineering repository demonstrates requirement refinement, reviewed implementation, bounded correction and committed verification recovery. The showcase replays the offline recording. | *Recorded*: [Engineering replay](https://github.com/subhamviky/enterprise-agentic-showcase/pull/6) · [Offline paired evaluation](https://github.com/subhamviky/a2c-framework/pull/32) |
+| **Customer discovery and solution delivery** | Use customer discovery to identify root causes and decide whether an existing capability can meet the need. | Functional and non-functional requirements, integration decisions and validation with customer stakeholders. | *Reported*: [Professional foundation](#foundation-production-engineering) |
+| **Emerging professional agent integration** | Keep authorization and transactional guarantees at the business capability boundary. | An early-stage SAP BTP initiative for agents to consume established transactional capabilities. | *Reported*: [Professional foundation](#foundation-production-engineering) |
 <!-- claims:end -->
 
 ## Foundation: production engineering
@@ -64,6 +84,10 @@ Enterprise production engineering is the foundation. Cloud-native and agentic AI
 Since 2015 I have worked on a configurable charge-calculation platform that sits upstream of settlement, invoicing, disputes and downstream finance. A shared calculation engine is a business capability with many consumers, not a function. Changes must preserve the meaning of financial amounts across every dependent process, so backward compatibility and safe evolution matter as much as new features.
 
 Long ownership shows the cost of early design decisions: regression risk, customer-specific extensions, performance degradation and integration friction. I judge every improvement by its effect on existing consumers as well as new ones. The platform evolved across on-premises, private-cloud and public-cloud deployments. My work was at the application layer, not hyperscaler infrastructure.
+
+### Emerging professional AI-agent integration
+
+My current professional work includes an early-stage initiative for SAP BTP-based agents to consume established transactional capabilities. The integration applies existing authorization, compatibility, idempotency and transactional integrity requirements, with controlled effects at the business operation boundary.
 
 ### Business correctness first
 

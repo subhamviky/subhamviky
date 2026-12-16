@@ -1,5 +1,4 @@
 import unittest
-from pathlib import Path
 import build
 
 
@@ -24,9 +23,24 @@ class PortfolioTests(unittest.TestCase):
         self.assertEqual(build.readme_problems(), [])
 
     def test_every_reading_path_has_a_linkable_id(self):
-        page = build.build_site(self.md, self.claims) or (build.OUT / "index.html").read_text(encoding="utf-8")
+        build.build_site(self.md, self.claims)
+        page = (build.OUT / "index.html").read_text(encoding="utf-8")
+        names = {p["name"] for p in self.claims["path"]}
+        self.assertTrue({"2 minutes", "10 minutes", "Leadership brief", "Everything"} <= names)
         for p in self.claims["path"]:
             self.assertIn(f'id="path-{build.slug(p["name"])}"', page)
+
+    def test_role_cards_link_to_generated_chapters(self):
+        build.build_site(self.md, self.claims)
+        page = (build.OUT / "index.html").read_text(encoding="utf-8")
+        role_nav = page.split('<nav class="role-paths" aria-label="Explore by role">', 1)[1].split("</nav>", 1)[0]
+        for role, chapter_id in (
+            ("Customer-Facing Applied AI / FDE / Specialist SA", "customer-solutions-and-applied-ai-architecture"),
+            ("Agentic AI Platform / Staff-Principal Engineering", "shared-platform-and-agentic-ai-architecture"),
+        ):
+            self.assertIn(f'<a href="#{chapter_id}">{role}', role_nav)
+            self.assertEqual(page.count(f'id="{chapter_id}"'), 1)
+            self.assertTrue(any(chapter_id in path["chapters"] for path in self.claims["path"]))
 
     def test_stale_pdf_is_detected(self):
         changed = self.md + "\nAn added sentence.\n"
@@ -47,6 +61,10 @@ class PortfolioTests(unittest.TestCase):
     def test_every_claim_has_a_visible_label_on_the_site(self):
         out = build.cards(self.claims)
         self.assertEqual(out.count('class="badge'), len(self.claims["claim"]))
+        for label, description in self.claims["labels"].items():
+            name, _, tooltip = description.partition(": ")
+            count = sum(claim["label"] == label for claim in self.claims["claim"])
+            self.assertEqual(out.count(f'class="badge {label}" title="{tooltip}">{name}</span>'), count)
 
     def test_site_builds_without_scripts_needed_to_read(self):
         build.build_site(self.md, self.claims)
