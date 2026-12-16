@@ -18,14 +18,17 @@ h3{font-size:1.05rem;margin:1.2rem 0 .3rem;color:var(--acc)}
 .sub{color:var(--mute);margin:0}
 .note{background:var(--card);border-left:4px solid var(--acc);padding:.6rem .9rem;margin:1rem 0}
 .lead{font-size:1.15rem}
+.role-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:1rem 0}
+.role-paths a{display:block;background:var(--card);border:1px solid var(--acc);border-radius:.6rem;padding:.9rem 1rem;font-weight:700}
+.role-paths span{display:block;margin-top:.25rem;color:var(--fg);font-weight:400}
+@media(max-width:38rem){.role-paths{grid-template-columns:1fr}}
 .cta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0}
 .btn{display:inline-block;padding:.55rem 1rem;border-radius:.4rem;border:1px solid var(--acc);text-decoration:none;font-weight:600}
-.btn.p{background:var(--acc);color:var(--acc-fg)}
 .chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.6rem 0 1rem}
 .chip{font:inherit;font-size:.9rem;padding:.35rem .8rem;border-radius:2rem;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
 .chip.on,.chip:hover{border-color:var(--acc)}
 .chip.on{background:var(--acc);color:var(--acc-fg)}
-.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:.9rem 1rem}
 .card h3{margin:.1rem 0 .4rem}
 .card p{margin:.35rem 0;font-size:.93rem}
@@ -47,7 +50,7 @@ th,td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left;vertical-
 th{background:var(--card)}
 footer{margin-top:3rem;color:var(--mute);font-size:.85rem}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-@media print{.cta,.chips,.legend-only,.noprint{display:none}details.ch{border:0}details.ch>summary::after{content:""}.card{break-inside:avoid}h2{break-after:avoid}body{font-size:11pt}}
+@media print{.role-paths,.cta,.chips,.legend-only,.noprint{display:none}details.ch{border:0}details.ch>summary::after{content:""}.card{break-inside:avoid}h2{break-after:avoid}body{font-size:11pt}}
 </style>
 </head>
 <body>
@@ -56,8 +59,12 @@ footer{margin-top:3rem;color:var(--mute);font-size:.85rem}
 <h1>{{TITLE}}</h1>
 <p class="sub">{{SUBTITLE}}</p>
 <p class="note">{{NOTE}}</p>
+<nav class="role-paths" aria-label="Explore by role">
+<a href="#customer-solutions-and-applied-ai-architecture">Customer-Facing Applied AI / FDE / Specialist SA<span>Customer advisory, solution architecture and evaluated AI applications.</span></a>
+<a href="#shared-platform-and-agentic-ai-architecture">Agentic AI Platform / Staff-Principal Engineering<span>Shared platform ownership, reusable engineering capabilities and governed execution.</span></a>
+</nav>
 <nav class="cta" aria-label="Start here">
-<a class="btn p" href="#evidence-map">See the evidence map</a>
+<a class="btn" href="#evidence-map">See the evidence map</a>
 <a class="btn" href="#read">Read the chapters</a>
 <a class="btn" href="{{PDF}}">Download PDF</a>
 <a class="btn" href="https://github.com/subhamviky/subhamviky">GitHub profile</a>
