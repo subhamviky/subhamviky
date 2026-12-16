@@ -239,7 +239,7 @@ Controls repeated across my early spikes: policy, identity, state and failure ha
 
 ### What exists
 
-Base agent and workflow classes, declared steps, governed tools and MCP, typed outcomes, tenant and role checks, claims, checkpoints, leases, an outbox, conditional commits and release gates. There are Python and Java contracts and adapters for AWS, GCP and Azure. The current tag is v1.11.0. The GCP identity and messaging paths ran live. The other adapters are tested against emulators and mocks.
+Base agent and workflow classes, declared steps, governed tools and MCP, typed outcomes, tenant and role checks, claims, checkpoints, leases, an outbox, conditional commits and release gates. There are Python and Java contracts and adapters for AWS, GCP and Azure. The [E2A v1.14.0 release](https://github.com/subhamviky/e2a-framework/tree/v1.14.0) adds evaluated prepared responses for read-only agents. The GCP identity and messaging paths ran live. The other adapters are tested against emulators and mocks.
 
 ### Boundaries
 
