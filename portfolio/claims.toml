@@ -2,7 +2,7 @@
 # and fails if a field, label, lens or link is invalid. Prose stays in the markdown file; this file holds only claims.
 
 [labels]
-reported   = "Reported: from my resume, not independently audited"
+reported   = "Reported: from my resume"
 documented = "Documented: described in a repository design document or README"
 tested     = "Tested in CI: automated tests, emulators or mocks"
 live       = "Live synthetic: real cloud services or a live model, synthetic data"
