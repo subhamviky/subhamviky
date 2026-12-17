@@ -24,6 +24,8 @@
 
 **[Interactive engineering portfolio — business, architecture, decisions, evidence, and reading paths](https://subhamviky.github.io/subhamviky/)** · [Markdown portfolio](portfolio/ENGINEERING_PORTFOLIO.md) · [PDF portfolio](portfolio/Subham_Gupta_Engineering_Portfolio.pdf)
 
+**Architecture decisions** · [Finance case study](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/05-managed-service-composition-case-study.md) · [Abstraction trade-offs](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/06-abstraction-restraint-and-design-tradeoffs.md)
+
 ### Find your way
 
 - **Recruiters / hiring managers (2–5 minutes):** [Professional foundation](https://github.com/subhamviky/subhamviky#professional-foundation) · [Customer-facing fit](https://github.com/subhamviky/subhamviky#customer-solutions--applied-ai-architecture) · [Platform fit](https://github.com/subhamviky/subhamviky#shared-platform--agentic-ai-architecture) · [Validation evidence](https://github.com/subhamviky/subhamviky#implementation-and-validation-evidence).

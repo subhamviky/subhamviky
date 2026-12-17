@@ -19,6 +19,8 @@ I am a staff-level engineer and architect who turns production engineering disci
 
 Consume existing capabilities first. Extend only the gaps. Build only when the lifetime cost is justified. A reusable abstraction should come from a requirement that has recurred in real projects, not from speculative generalisation. The governed runtime below, for example, was extracted from controls that repeated across my early spikes. More in [How I work: frugality and judgment](#how-i-work-frugality-and-judgment).
 
+**Worked architecture decisions** · [Finance case study](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/05-managed-service-composition-case-study.md) · [Abstraction trade-offs](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/06-abstraction-restraint-and-design-tradeoffs.md)
+
 ### What I have built
 
 - **Enterprise business capabilities and integrated workflows.** A synthetic finance landscape: order-to-cash, financial settlement with a balanced ledger, payment reconciliation, and a GenAI assistant that investigates unmatched payments and acts only after a second person approves. It ran on Google Cloud with a live model in November 2026.
