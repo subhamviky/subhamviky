@@ -10,7 +10,7 @@
 
 **Independent AI engineering:** E2A, A2C, integrated finance reference applications, and a GenAI assistant developed with synthetic data; selected workflows validated on Google Cloud with live Gemini inference. These are **not commercial production AI deployments**.
 
-[LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · [Interactive Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) · [Framework-family tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) · [Assistant replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=adaptive) · [GitHub](https://github.com/subhamviky)
+[LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · [Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) · [E2A & A2C Developer Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) · [Finance GenAI Assistant — Interactive Replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=adaptive) · [GitHub](https://github.com/subhamviky)
 
 ---
 
@@ -19,7 +19,7 @@
 | **Customer-Facing Applied AI / FDE / Specialist SA** | **Staff / Principal Agentic AI Platform Engineering** |
 |---|---|
 | **What I bring:** customer advisory and complex production problem-solving; business-first discovery; translating expectations into FR/NFRs, HLD/LLD, integration and reliable delivery. | **What I bring:** long-term ownership of a shared transactional platform; architecture across consumers; cross-team leadership; contracts, governance, paved roads and production reliability. |
-| **AI application evidence:** [Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant) · [Solution overview](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/solution-overview.md) · [Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) | **Platform evidence:** [E2A](https://github.com/subhamviky/e2a-framework) · [A2C](https://github.com/subhamviky/a2c-framework) · [Framework-family tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) · [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey) |
+| **AI application evidence:** [Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant) · [Solution overview](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/solution-overview.md) · [Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) | **Platform evidence:** [E2A](https://github.com/subhamviky/e2a-framework) · [A2C](https://github.com/subhamviky/a2c-framework) · [E2A & A2C Developer Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) · [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey) |
 | [Why I fit customer-facing AI roles](https://subhamviky.github.io/subhamviky/#customer-solutions-and-applied-ai-architecture) | [Why I fit Agentic AI platform roles](https://subhamviky.github.io/subhamviky/#shared-platform-and-agentic-ai-architecture) |
 
 **[Interactive engineering portfolio — business, architecture, decisions, evidence, and reading paths](https://subhamviky.github.io/subhamviky/)** · [Markdown portfolio](portfolio/ENGINEERING_PORTFOLIO.md) · [PDF portfolio](portfolio/Subham_Gupta_Engineering_Portfolio.pdf)
@@ -72,7 +72,7 @@ Long-term custodianship of a shared SAP platform taught me how architecture choi
 
 **Consume → extend/compose → build justified gaps → reuse proven patterns.** A managed service, deterministic application or single agent is preferable when it meets the requirements. Framework complexity must earn its place.
 
-**Evidence to explore:** [E2A governed runtime](https://github.com/subhamviky/e2a-framework) · [A2C developer platform](https://github.com/subhamviky/a2c-framework) · [Managed provider bindings](https://github.com/subhamviky/e2a-managed-providers) · [Framework-family tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) · [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey).
+**Evidence to explore:** [E2A governed runtime](https://github.com/subhamviky/e2a-framework) · [A2C developer platform](https://github.com/subhamviky/a2c-framework) · [Managed provider bindings](https://github.com/subhamviky/e2a-managed-providers) · [E2A & A2C Developer Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) · [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey).
 
 ---
 
@@ -107,7 +107,7 @@ Independent, synthetic-data finance applications inspired by publicly understood
 | [Enterprise Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant) | Grounded investigation, policy-bounded proposals, four-eyes approval and deterministic confirmation. |
 | [Enterprise Agentic Showcase](https://github.com/subhamviky/enterprise-agentic-showcase) | Stakeholder-facing Streamlit navigation, recorded cloud workflow and simulated governance demonstrations. |
 
-The [hosted showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) is **read-only replay**, not a continuously live cloud system. The [Framework-family tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) is a separate read-only page that explains how applications consume E2A, orchestration and A2C (patterns, contracts and a static build walkthrough). It does not run the frameworks.
+The [hosted showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) is **read-only replay**, not a continuously live cloud system. The [E2A & A2C Developer Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) is a separate read-only page that explains how applications consume E2A, orchestration and A2C (patterns, contracts and a static build walkthrough). It does not run the frameworks.
 
 ---
 
@@ -148,7 +148,7 @@ I map engineering **responsibilities**, not superficial technology labels: busin
 
 These are complementary, evolving reference capabilities, **not claims of commercial products or production equivalence to every managed platform**.
 
-A business-oriented walkthrough of how applications consume the family is in the [Framework-family tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) (read-only; no generation UI, no live execution).
+A business-oriented walkthrough of how applications consume the family is in the [E2A & A2C Developer Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) (read-only; no generation UI, no live execution).
 
 ---
 
@@ -182,6 +182,6 @@ Independent, AI-assisted architecture R&D informed by professional experience an
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [GitHub](https://github.com/subhamviky) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · [Interactive Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/)
+[LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [GitHub](https://github.com/subhamviky) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · [Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/)
 
 > **Customer outcomes first. Shared capabilities where justified. Production rigor across changing runtimes.**
