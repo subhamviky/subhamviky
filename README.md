@@ -70,6 +70,8 @@ Long-term custodianship of a shared SAP platform taught me how architecture choi
 
 **Evidence to explore:** [E2A governed runtime](https://github.com/subhamviky/e2a-framework) · [A2C developer platform](https://github.com/subhamviky/a2c-framework) · [Managed provider bindings](https://github.com/subhamviky/e2a-managed-providers) · [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey).
 
+**Continuous architectural discovery and evolution:** Over the past year, I have developed E2A, A2C, and related reference implementations iteratively—starting from business use cases and architectural hypotheses, identifying new scenarios and capability gaps, evaluating existing solutions, implementing improvements, and validating the results. This ongoing process combines my professional enterprise platform engineering experience with deliberate cloud-native and Agentic AI upskilling. The frameworks are not final solutions; they evolve as my understanding, requirements, technologies, and evidence change. I use AI-assisted technical review and independent verification to challenge decisions, and welcome further critical feedback from engineering specialists and colleagues. I am prepared to simplify, replace, or remove abstractions when better alternatives emerge.
+
 ---
 
 ## Implementation and Validation Evidence
