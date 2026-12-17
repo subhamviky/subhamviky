@@ -10,7 +10,7 @@
 
 **Independent AI engineering:** E2A, A2C, integrated finance reference applications, and a GenAI assistant developed with synthetic data; selected workflows validated on Google Cloud with live Gemini inference. These are **not commercial production AI deployments**.
 
-[LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · [Interactive Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) · [Framework-family tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) · [GitHub](https://github.com/subhamviky)
+[LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · [Interactive Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) · [Framework-family tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) · [Assistant replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=adaptive) · [GitHub](https://github.com/subhamviky)
 
 ---
 
