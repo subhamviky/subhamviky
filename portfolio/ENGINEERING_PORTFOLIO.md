@@ -21,6 +21,8 @@ Consume existing capabilities first. Extend only the gaps. Build only when the l
 
 **Worked architecture decisions** · [Finance case study](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/05-managed-service-composition-case-study.md) · [Abstraction trade-offs](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/06-abstraction-restraint-and-design-tradeoffs.md)
 
+For current contracts and verified consumer combinations, use the [E2A adaptive compatibility guide](https://github.com/subhamviky/e2a-framework/blob/main/docs/adaptive-compatibility.md). The portfolio's recordings retain the versions and validation conditions of their original runs.
+
 ### What I have built
 
 - **Enterprise business capabilities and integrated workflows.** A synthetic finance landscape: order-to-cash, financial settlement with a balanced ledger, payment reconciliation, and a GenAI assistant that investigates unmatched payments and acts only after a second person approves. It ran on Google Cloud with a live model in November 2026.
