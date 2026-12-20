@@ -6,7 +6,7 @@
 
 **My approach:** Understand the customer and the business outcome → ask **should we do/build this?** → define requirements and business invariants → **consume existing capabilities, extend or compose where justified, build only validated gaps** → implement, verify, and reuse proven patterns.
 
-**Professional Agentic AI work:** Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP BTP-based agentic workflows. This extends my established enterprise platform responsibility into AI-enabled integration, applying production engineering rigor, governed execution, and hands-on Agentic AI knowledge. The work is at an early stage; it does **not** represent years of operating production LLM platforms.
+**Professional Agentic AI work:** Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP BTP-based agentic workflows. This extends my established enterprise platform responsibility into AI-enabled integration, applying production engineering rigor, governed execution, and hands-on Agentic AI knowledge.
 
 **Independent AI engineering:** E2A, A2C, integrated finance reference applications, and a GenAI assistant developed with synthetic data; selected workflows validated on Google Cloud with live Gemini inference. These are **not commercial production AI deployments**.
 
