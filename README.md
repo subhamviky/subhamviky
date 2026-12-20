@@ -14,6 +14,19 @@
 
 ---
 
+## Agentic AI Engineering — Explore the Implementations
+
+My **independent engineering portfolio** demonstrates reusable agent infrastructure and governed enterprise finance workflows. Start with the [portfolio architecture and navigation guide](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md) for role-based reading paths and evidence boundaries.
+
+- **[Enterprise Agentic Showcase](https://github.com/subhamviky/enterprise-agentic-showcase)** — Integrated demos, developer studio, finance scenarios, and architecture navigation.
+- **[E2A Framework](https://github.com/subhamviky/e2a-framework)** — Reusable agent runtime, capability contracts, governance, orchestration, and reliable execution.
+- **[Managed Providers and Concrete Agents](https://github.com/subhamviky/e2a-managed-providers)** — Managed integrations, concrete agent patterns, and MCP gateway examples.
+- **[Enterprise Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)** — Governed financial investigation, specialist delegation, and integration testing of managed MCP capabilities.
+
+**Evidence boundary:** Independent portfolio implementations and offline tests are distinct from recorded demonstrations and selected live cloud inference validation; none implies a commercial production Agentic AI deployment. My emerging professional SAP BTP agent work is described separately above.
+
+---
+
 ## Start Here — Choose Your Role Path
 
 | **Customer-Facing Applied AI / FDE / Specialist SA** | **Staff / Principal Agentic AI Platform Engineering** |
