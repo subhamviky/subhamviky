@@ -6,11 +6,24 @@
 
 **My approach:** Understand the customer and the business outcome → ask **should we do/build this?** → define requirements and business invariants → **consume existing capabilities, extend or compose where justified, build only validated gaps** → implement, verify, and reuse proven patterns.
 
-**Professional AI connection:** My established platform responsibility is now extending to emerging SAP BTP-based AI-agent consumption of existing business capabilities. I contribute production engineering rigor and hands-on Agentic AI knowledge to safe integration. This is **early-stage professional integration work**, not a claim of years operating production LLM platforms.
+**Professional Agentic AI work:** Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP BTP-based agentic workflows. This extends my established enterprise platform responsibility into AI-enabled integration, applying production engineering rigor, governed execution, and hands-on Agentic AI knowledge. The work is at an early stage; it does **not** represent years of operating production LLM platforms.
 
 **Independent AI engineering:** E2A, A2C, integrated finance reference applications, and a GenAI assistant developed with synthetic data; selected workflows validated on Google Cloud with live Gemini inference. These are **not commercial production AI deployments**.
 
 [LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · [Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) · [E2A & A2C Developer Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio) · [Finance GenAI Assistant — Interactive Replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=adaptive) · [GitHub](https://github.com/subhamviky)
+
+---
+
+## Agentic AI Engineering — Explore the Implementations
+
+My **independent engineering portfolio** demonstrates reusable agent infrastructure and governed enterprise finance workflows. Start with the [portfolio architecture and navigation guide](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md) for role-based reading paths and evidence boundaries.
+
+- **[Enterprise Agentic Showcase](https://github.com/subhamviky/enterprise-agentic-showcase)** — Integrated demos, developer studio, finance scenarios, and architecture navigation.
+- **[E2A Framework](https://github.com/subhamviky/e2a-framework)** — Reusable agent runtime, capability contracts, governance, orchestration, and reliable execution.
+- **[Managed Providers and Concrete Agents](https://github.com/subhamviky/e2a-managed-providers)** — Managed integrations, concrete agent patterns, and MCP gateway examples.
+- **[Enterprise Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)** — Governed financial investigation, specialist delegation, and integration testing of managed MCP capabilities.
+
+**Evidence boundary:** Independent portfolio implementations and offline tests are distinct from recorded demonstrations and selected live cloud inference validation; none implies a commercial production Agentic AI deployment. My emerging professional SAP BTP agent work is described separately above.
 
 ---
 
