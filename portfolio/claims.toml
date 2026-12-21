@@ -174,7 +174,7 @@ evidence = [{ text = "Professional foundation", url = "#foundation-production-en
 [[claim]]
 strength = "Professional Agentic AI work"
 decision = "Keep authorization and transactional guarantees at the business capability boundary."
-output = "Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP based agentic workflows."
+output = "Leading the agent creation for the core charges modules in SAP Transportation Management (SAP TM). Agents are the next consumption layer after native UI and APIs."
 label = "reported"
 lens = ["customer", "platform", "applied"]
 evidence = [{ text = "Professional foundation", url = "#foundation-production-engineering" }]

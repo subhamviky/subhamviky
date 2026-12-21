@@ -6,7 +6,9 @@
 
 **My approach:** Understand the customer and the business outcome → ask **should we do/build this?** → define requirements and business invariants → **consume existing capabilities, extend or compose where justified, build only validated gaps** → implement, verify, and reuse proven patterns.
 
-**Professional Agentic AI work:** Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP based agentic workflows. This extends my established enterprise platform responsibility into AI-enabled integration, applying production engineering rigor, governed execution, and hands-on Agentic AI knowledge.
+**Professional Agentic AI work:** Leading the agent creation for the core charges modules in SAP Transportation Management (SAP TM).
+
+**Positioning:** Agentic AI is the next consumption layer after native UI and APIs. It keeps every distributed-systems challenge (retries, idempotency, consistency across services) and adds new ones from probabilistic behaviour. As long-term custodian of charge calculation in SAP TM, I have kept transactional and ledger consistency as consumption moved from native UI to APIs, and I now carry the same guarantees into agent-based consumption.
 
 **Independent AI engineering:** E2A, A2C, integrated finance reference applications, and a GenAI assistant developed with synthetic data; selected workflows validated on Google Cloud with live Gemini inference. These are **not commercial production AI deployments**.
 
@@ -61,7 +63,7 @@ My work spans **13+ years of enterprise product engineering, customer advisory, 
 - **Customer-facing responsibility:** led enterprise customer and partner advisory, working with business users, IT teams, global systems integrators, product and operations teams to resolve 300+ annual escalations through RCA, corrective engineering and validation. I distinguish isolated configuration/integration problems from systemic platform deficiencies and turn recurring needs into product improvements.
 - **Platform responsibility:** own and evolve configurable calculation and service contracts used across transportation, settlement, carrier invoicing, disputes and downstream finance. Preserve transactional integrity, compatibility, authorization, extensibility and release reliability across dependent consumers.
 - **Technical leadership and implementation:** architecture, FR/NFRs, HLD/LLD, regular hands-on engineering, P0 investigations, cross-team initiatives and technical direction for 10+ senior engineers. An asynchronous execution improvement reduced month-end processing from 35 to 7 minutes (~80%), as reported in my professional experience.
-- **Consumption evolution:** native enterprise UI → service APIs/OData → **AI-agent consumption**. I lead the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP based agentic workflows, applying established transactional safeguards and hands-on Agentic AI knowledge to secure exposure and controlled execution of existing capabilities. I do not claim a completed production AI platform deployment.
+- **Consumption evolution:** native enterprise UI → service APIs/OData → **AI agents**. I lead the agent creation for the core charges modules in SAP TM, keeping the transactional and ledger consistency that held through UI and API consumption and handling the added risks of probabilistic behaviour. I do not claim a completed production AI platform deployment.
 
 **Production experience is the foundation. Independent cloud and Agentic AI projects extend the technology-specific skills and explore additional probabilistic risks.**
 

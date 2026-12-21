@@ -12,7 +12,8 @@ I am a staff-level engineer and architect who turns production engineering disci
 
 - **Target scope:** Staff and Principal engineering and architecture roles across platform engineering, agentic AI, enterprise AI architecture, forward-deployed engineering, and commerce, billing and payments platforms.
 - **Established foundation:** 13+ years of enterprise production engineering, including over a decade of architectural ownership of a business-critical, shared transactional platform at SAP (since 2015).
-- **Professional Agentic AI work:** Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP based agentic workflows. This extends my established enterprise platform responsibility into AI-enabled integration, applying production engineering rigor, governed execution, and hands-on Agentic AI knowledge.
+- **Professional Agentic AI work:** Leading the agent creation for the core charges modules in SAP Transportation Management (SAP TM).
+- **Positioning:** Agentic AI is the next consumption layer after native UI and APIs. It keeps every distributed-systems challenge (retries, idempotency, consistency across services) and adds new ones from probabilistic behaviour. As long-term custodian of charge calculation in SAP TM, I have kept transactional and ledger consistency as consumption moved from native UI to APIs, and I now carry the same guarantees into agent-based consumption.
 - **Demonstrated transferability:** since March 2026, governed agentic AI, cloud-native engineering, live cloud-based LLM inference, enterprise reference implementations and their evaluations.
 - **Evidence boundary:** independent reference engineering with synthetic data, not a commercial production AI deployment. Every claim carries an evidence label.
 
@@ -48,7 +49,7 @@ I start by finding out what the customer needs to accomplish and whether new sof
 
 I investigate with business users, customer IT teams and systems integrators. I use those conversations to define integration boundaries, reliability requirements and acceptance criteria, then decide whether to reuse an existing capability, extend it or build a new one.
 
-My professional Agentic AI work, connecting existing SAP Charge Management platform capabilities to SAP based agentic workflows, brings the same approach to established transactional capabilities. My independent Finance GenAI Assistant demonstrates how I apply these practices with synthetic data, including grounded investigation, evaluation and approval before a financial action.
+My professional work, leading the agent creation for the core charges modules in SAP TM, brings the same approach to established transactional capabilities. My independent Finance GenAI Assistant demonstrates how I apply these practices with synthetic data, including grounded investigation, evaluation and approval before a financial action.
 
 The concrete agents take the same approach down to individual capabilities: business case and use cases first, then bounded tools, retrieval and model steps, an evaluation gate and a deterministic approval boundary.
 
@@ -58,7 +59,7 @@ The concrete agents take the same approach down to individual capabilities: busi
 
 I turn recurring engineering needs into shared capabilities when adoption, operational risk and long-term value justify the investment. A decade of custodianship of a shared transactional platform informs my independent work on governed agent execution, reusable contracts and supported paths for developers.
 
-E2A and A2C explore how teams can reuse governance and generate engineering foundations. I evaluate provider bindings against shared contracts and use deterministic controls for known operations, authorization and transactional outcomes. My professional Agentic AI work applies these controls to existing SAP Charge Management platform capabilities. E2A, A2C and the provider evaluations are independent reference work with synthetic data.
+E2A and A2C explore how teams can reuse governance and generate engineering foundations. I evaluate provider bindings against shared contracts and use deterministic controls for known operations, authorization and transactional outcomes. My professional work applies these controls to agents for SAP TM charge calculation, the platform's newest consumption layer after native UI and APIs. E2A, A2C and the provider evaluations are independent reference work with synthetic data.
 
 The finance applications and the concrete agents are the consumers that test these contracts.
 
@@ -95,7 +96,7 @@ Each row pairs a strength with a decision I made, what exists as a result, and h
 | **Adaptive evidence gathering with governed approvals** | Use optional adaptive reads for follow-ups and preserve the existing workflow for financial decisions. | The finance assistant supports opt-in conversations, durable Firestore state and recovery of an existing approval after interruption. Coverage uses synthetic records and an emulator. | *Tested in CI*: [Assistant conversation tests](https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/83) · [Orchestration runtime](https://github.com/subhamviky/e2a-orchestration/tree/v0.1.1) |
 | **Conversational engineering with governed change review** | Use direct reads for known operations, adaptive reads for investigation and an explicitly reviewed change workflow for implementation. | A disposable engineering repository demonstrates requirement refinement, reviewed implementation, bounded correction and committed verification recovery. The showcase replays the offline recording. | *Recorded*: [Engineering replay](https://github.com/subhamviky/enterprise-agentic-showcase/pull/6) · [Offline paired evaluation](https://github.com/subhamviky/a2c-framework/pull/32) |
 | **Customer discovery and solution delivery** | Use customer discovery to identify root causes and decide whether an existing capability can meet the need. | Functional and non-functional requirements, integration decisions and validation with customer stakeholders. | *Reported*: [Professional foundation](#foundation-production-engineering) |
-| **Professional Agentic AI work** | Keep authorization and transactional guarantees at the business capability boundary. | Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP based agentic workflows. | *Reported*: [Professional foundation](#foundation-production-engineering) |
+| **Professional Agentic AI work** | Keep authorization and transactional guarantees at the business capability boundary. | Leading the agent creation for the core charges modules in SAP Transportation Management (SAP TM). Agents are the next consumption layer after native UI and APIs. | *Reported*: [Professional foundation](#foundation-production-engineering) |
 | **Governed capability selection and specialist delegation** | Select the implementation through trusted policy and share the caller budget with a read-only specialist. | Synthetic finance and engineering fixtures preserve verified reads and existing approval boundaries. The engineering specialist adds no model calls to the tested investigation. | *Tested in CI*: [E2A capability release](https://github.com/subhamviky/e2a-framework/tree/v1.15.0) · [Finance capability verification](https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/85) · [Engineering evaluation](https://github.com/subhamviky/a2c-framework/blob/ec3a36dee06586f70a7adfdcb12d9986db77bb13/docs/CONVERSATIONAL_AIDLC_EVALUATION.md) |
 | **Concrete agents with an evaluation gate** | Start from the business case, give each step the narrowest mechanism, and gate every change on golden and injection cases. | Governed capabilities on E2A with per-tenant MCP sessions and quote-span grounding; 81 synthetic eval cases in CI. A live free-tier recording and a Cloud Run deployment wait for an owner run. | *Tested in CI*: [Concrete agents design](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md) · [Offline evals](https://github.com/subhamviky/e2a-managed-providers/blob/main/examples/concrete_agents/evals/README.md) · [Tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/concrete-agents) |
 <!-- claims:end -->
@@ -112,7 +113,9 @@ Long ownership shows the cost of early design decisions: regression risk, custom
 
 ### Professional Agentic AI work
 
-Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP based agentic workflows. This extends my established enterprise platform responsibility into AI-enabled integration, applying production engineering rigor, governed execution, and hands-on Agentic AI knowledge.
+Leading the agent creation for the core charges modules in SAP Transportation Management (SAP TM).
+
+Agentic AI is the next consumption layer after native UI and APIs. It keeps every distributed-systems challenge (retries, idempotency, consistency across services) and adds new ones from probabilistic behaviour. As long-term custodian of charge calculation in SAP TM, I have kept transactional and ledger consistency as consumption moved from native UI to APIs, and I now carry the same guarantees into agent-based consumption.
 
 The integration applies existing authorization, compatibility, idempotency and transactional integrity requirements, with controlled effects at the business operation boundary.
 
