@@ -193,9 +193,10 @@ evidence = [{ text = "E2A capability release", url = "https://github.com/subhamv
 [[claim]]
 strength = "Concrete agents with an evaluation gate"
 decision = "Start from the business case, give each step the narrowest mechanism, and gate every change on golden and injection cases."
-output = "Governed capabilities on E2A with per-tenant MCP sessions and quote-span grounding; 81 synthetic eval cases in CI. A live free-tier recording and a Cloud Run deployment wait for an owner run."
+output = "Governed capabilities on E2A with per-tenant MCP sessions and quote-span grounding; 81 synthetic eval cases in CI. The authenticated A2A specialist ran once on Cloud Run (2026-12-21, five of five smoke steps, then torn down); a live free-tier recording waits for an owner run."
 label = "tested"
 lens = ["applied", "customer", "architect"]
 evidence = [{ text = "Concrete agents design", url = "https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md" },
             { text = "Offline evals", url = "https://github.com/subhamviky/e2a-managed-providers/blob/main/examples/concrete_agents/evals/README.md" },
+            { text = "Cloud Run run", url = "https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/evidence/cloud-run-20261221/README.md" },
             { text = "Tour", url = "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/concrete-agents" }]
