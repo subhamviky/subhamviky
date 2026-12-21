@@ -32,12 +32,18 @@ chapters = ["summary", "evidence-map", "how-i-work-frugality-and-judgment", "clo
 [[path]]
 name = "Customer solutions"
 chapters = ["evidence-map", "foundation-production-engineering", "finance-genai-assistant-applied-ai",
-            "customer-solutions-and-applied-ai-architecture"]
+            "concrete-agents-applied-ai-on-e2a", "customer-solutions-and-applied-ai-architecture"]
 
 [[path]]
 name = "Shared platform"
 chapters = ["evidence-map", "foundation-production-engineering", "e2a-governed-runtime", "a2c-architecture-to-code",
-            "managed-providers-and-algorithms", "shared-platform-and-agentic-ai-architecture"]
+            "managed-providers-and-algorithms", "concrete-agents-applied-ai-on-e2a",
+            "shared-platform-and-agentic-ai-architecture"]
+
+[[path]]
+name = "Commerce and payments platforms"
+chapters = ["evidence-map", "foundation-production-engineering", "commerce-billing-and-payments-platform-architecture",
+            "finance-landscape-systems-of-record", "specifications-that-are-checked", "how-i-work-first-principles-and-systems"]
 
 [[path]]
 name = "Everything"
@@ -183,3 +189,13 @@ lens = ["platform", "applied", "architect"]
 evidence = [{ text = "E2A capability release", url = "https://github.com/subhamviky/e2a-framework/tree/v1.15.0" },
             { text = "Finance capability verification", url = "https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/85" },
             { text = "Engineering evaluation", url = "https://github.com/subhamviky/a2c-framework/blob/ec3a36dee06586f70a7adfdcb12d9986db77bb13/docs/CONVERSATIONAL_AIDLC_EVALUATION.md" }]
+
+[[claim]]
+strength = "Concrete agents with an evaluation gate"
+decision = "Start from the business case, give each step the narrowest mechanism, and gate every change on golden and injection cases."
+output = "Governed capabilities on E2A with per-tenant MCP sessions and quote-span grounding; 81 synthetic eval cases in CI. A live free-tier recording and a Cloud Run deployment wait for an owner run."
+label = "tested"
+lens = ["applied", "customer", "architect"]
+evidence = [{ text = "Concrete agents design", url = "https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md" },
+            { text = "Offline evals", url = "https://github.com/subhamviky/e2a-managed-providers/blob/main/examples/concrete_agents/evals/README.md" },
+            { text = "Tour", url = "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/concrete-agents" }]

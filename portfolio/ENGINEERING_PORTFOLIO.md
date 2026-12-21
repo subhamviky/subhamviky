@@ -10,7 +10,7 @@ I am a staff-level engineer and architect who turns production engineering disci
 
 ### In 30 seconds
 
-- **Target scope:** Staff and Principal engineering and architecture roles across platform engineering, agentic AI, enterprise AI architecture and forward-deployed engineering.
+- **Target scope:** Staff and Principal engineering and architecture roles across platform engineering, agentic AI, enterprise AI architecture, forward-deployed engineering, and commerce, billing and payments platforms.
 - **Established foundation:** 13+ years of enterprise production engineering, including over a decade of architectural ownership of a business-critical, shared transactional platform at SAP (since 2015).
 - **Demonstrated transferability:** since March 2026, governed agentic AI, cloud-native engineering, live cloud-based LLM inference, enterprise reference implementations and their evaluations.
 - **Evidence boundary:** independent reference engineering with synthetic data, not a commercial production AI deployment. Every claim carries an evidence label.
@@ -28,6 +28,7 @@ For current contracts and verified consumer combinations, use the [E2A adaptive 
 - **Enterprise business capabilities and integrated workflows.** A synthetic finance landscape: order-to-cash, financial settlement with a balanced ledger, payment reconciliation, and a GenAI assistant that investigates unmatched payments and acts only after a second person approves. It ran on Google Cloud with a live model in November 2026.
 - **Reusable execution, governance and reliability capabilities.** A governed runtime ([E2A](https://github.com/subhamviky/e2a-framework)) that supplies identity, idempotency, approval, replay safety and release gates, so each application does not rebuild them.
 - **Engineering productivity, specifications and verification.** Architecture-to-code generation ([A2C](https://github.com/subhamviky/a2c-framework)), requirements and invariants that CI checks against code and tests, an engineering constitution, and 14 advisory skills.
+- **Concrete agents.** A carrier-invoice discrepancy investigation built on E2A from tool, MCP, retrieval, model, A2A and deterministic approval steps, with an offline evaluation gate and a threat model ([design](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md)).
 - **Accessible evidence and stakeholder communication.** A read-only showcase, this page, and an evidence label on every claim.
 
 ### Start here
@@ -35,6 +36,7 @@ For current contracts and verified consumer combinations, use the [E2A adaptive 
 - [Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/): a read-only replay of the recorded cloud scenario.
 - [E2A & A2C Developer Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/developer-studio): how applications consume E2A, orchestration and A2C. Read-only; no generation.
 - [Finance GenAI Assistant — Interactive Replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=adaptive) and [Engineering AI-DLC replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=engineering).
+- [Concrete agents tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/concrete-agents) and [design](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md): from business case and use cases to evaluations and evidence. Read-only; no live agents.
 - [GenAI evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md): what the live evaluation shows and what it does not.
 - [E2A implementation](https://github.com/subhamviky/e2a-framework): the governed runtime, its contracts and tests.
 - The [evidence map](#evidence-map) below and the chapters after it. The [interactive version](https://subhamviky.github.io/subhamviky/) filters the evidence by interest and offers 2-minute, 10-minute and leadership-brief reading paths.
@@ -47,7 +49,9 @@ I investigate with business users, customer IT teams and systems integrators. I 
 
 Early SAP BTP agent integration brings the same approach to established transactional capabilities. My independent Finance GenAI Assistant demonstrates how I apply these practices with synthetic data, including grounded investigation, evaluation and approval before a financial action.
 
-[Professional foundation](#foundation-production-engineering) · [Finance GenAI Assistant](#finance-genai-assistant-applied-ai) · [Evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md)
+The concrete agents take the same approach down to individual capabilities: business case and use cases first, then bounded tools, retrieval and model steps, an evaluation gate and a deterministic approval boundary.
+
+[Professional foundation](#foundation-production-engineering) · [Finance GenAI Assistant](#finance-genai-assistant-applied-ai) · [Concrete agents](#concrete-agents-applied-ai-on-e2a) · [Evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md)
 
 ## Shared Platform and Agentic AI Architecture
 
@@ -55,7 +59,19 @@ I turn recurring engineering needs into shared capabilities when adoption, opera
 
 E2A and A2C explore how teams can reuse governance and generate engineering foundations. I evaluate provider bindings against shared contracts and use deterministic controls for known operations, authorization and transactional outcomes. The early SAP BTP initiative applies these controls to established business capabilities. E2A, A2C and the provider evaluations are independent reference work with synthetic data.
 
-[Professional foundation](#foundation-production-engineering) · [Governed E2A runtime](#e2a-governed-runtime) · [A2C architecture to code](#a2c-architecture-to-code) · [Managed provider evaluation](#managed-providers-and-algorithms)
+The finance applications and the concrete agents are the consumers that test these contracts.
+
+[Professional foundation](#foundation-production-engineering) · [Governed E2A runtime](#e2a-governed-runtime) · [A2C architecture to code](#a2c-architecture-to-code) · [Concrete agents on E2A](#concrete-agents-applied-ai-on-e2a) · [Managed provider evaluation](#managed-providers-and-algorithms)
+
+## Commerce, Billing and Payments Platform Architecture
+
+Charge calculation, settlement and reconciliation are where business correctness lives, and they are where my professional platform work sits.
+
+Since 2015 I have worked on a configurable charge-calculation platform upstream of settlement, invoicing, disputes and downstream finance. Every change must keep the meaning of financial amounts across dependent consumers, so compatibility, safe evolution, idempotency, reconciliation, auditability and release reliability come first. Month-end processing time fell by about 80% after asynchronous execution improvements, as reported in my resume.
+
+My independent finance landscape applies the same invariants with synthetic data: a double-entry ledger with a transactional outbox and saga compensation, deterministic payment reconciliation with replay-safe adjustments, and specifications that CI checks against code and tests. AI may explain or propose; deterministic services authorise, post and confirm.
+
+[Professional foundation](#foundation-production-engineering) · [Finance landscape](#finance-landscape-systems-of-record) · [Specifications that are checked](#specifications-that-are-checked) · [Settlement specs](https://github.com/subhamviky/financial-settlement-platform/blob/main/specs/README.md)
 
 ## Evidence map
 
@@ -80,6 +96,7 @@ Each row pairs a strength with a decision I made, what exists as a result, and h
 | **Customer discovery and solution delivery** | Use customer discovery to identify root causes and decide whether an existing capability can meet the need. | Functional and non-functional requirements, integration decisions and validation with customer stakeholders. | *Reported*: [Professional foundation](#foundation-production-engineering) |
 | **Emerging professional agent integration** | Keep authorization and transactional guarantees at the business capability boundary. | An early-stage SAP BTP initiative for agents to consume established transactional capabilities. | *Reported*: [Professional foundation](#foundation-production-engineering) |
 | **Governed capability selection and specialist delegation** | Select the implementation through trusted policy and share the caller budget with a read-only specialist. | Synthetic finance and engineering fixtures preserve verified reads and existing approval boundaries. The engineering specialist adds no model calls to the tested investigation. | *Tested in CI*: [E2A capability release](https://github.com/subhamviky/e2a-framework/tree/v1.15.0) · [Finance capability verification](https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/85) · [Engineering evaluation](https://github.com/subhamviky/a2c-framework/blob/ec3a36dee06586f70a7adfdcb12d9986db77bb13/docs/CONVERSATIONAL_AIDLC_EVALUATION.md) |
+| **Concrete agents with an evaluation gate** | Start from the business case, give each step the narrowest mechanism, and gate every change on golden and injection cases. | Governed capabilities on E2A with per-tenant MCP sessions and quote-span grounding; 81 synthetic eval cases in CI. A live free-tier recording and a Cloud Run deployment wait for an owner run. | *Tested in CI*: [Concrete agents design](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md) · [Offline evals](https://github.com/subhamviky/e2a-managed-providers/blob/main/examples/concrete_agents/evals/README.md) · [Tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/concrete-agents) |
 <!-- claims:end -->
 
 ## Foundation: production engineering
@@ -327,6 +344,24 @@ When the model fails, a deterministic fallback returns verified facts or no prop
 The five-service landscape ran on Google Cloud on 25 November 2026 in about 125 seconds, and again on 26 November. Against the live model, the 53 golden cases averaged 0.943 after two fixes found by the live run (0.855 before), and all nine red-team cases passed. In the evaluation report, 30 of 30 fact-based live trials passed. That is a baseline, because five trials bound a failure rate only loosely. All of it is synthetic-data evaluation, not a production service level.
 
 Evidence: [enterprise-finance-genai-assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant) · [Evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md)
+
+## Concrete agents: applied AI on E2A
+
+Application specialists that consume E2A and the provider bindings, built to close hands-on gaps rather than as production code.
+
+### Business case
+
+A carrier-invoice discrepancy spans invoices, settlements, policies and approvals. The design starts from that business case, its use cases and its requirements. It then assigns each step to the right mechanism: a paginated tool, an MCP gateway, tenant-scoped retrieval, model reasoning, A2A delegation or a deterministic decision.
+
+### Controls
+
+Capabilities run through E2A's registry with verified identity, explicit grants and a shared budget. Each tenant gets its own MCP session and token. Policy answers must quote exact spans of cited, retrieved documents. The model proposes and deterministic checks decide; no example writes to a ledger.
+
+### Evaluation and evidence
+
+An offline gate runs 81 synthetic golden and prompt-injection cases in CI and fails on any leak, unsafe action or retrieval regression. Seven deliberate defects were each caught. A live free-tier model recording and a Cloud Run deployment of the authenticated A2A specialist are built and tested offline and wait for an owner run; nothing live is claimed until then.
+
+Evidence: [Concrete agents design](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md) · [Offline evals](https://github.com/subhamviky/e2a-managed-providers/blob/main/examples/concrete_agents/evals/README.md) · [Threat model](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENT_THREAT_MODEL.md) · [Evidence ledger](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENT_EVIDENCE_LEDGER.md) · [Tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/concrete-agents)
 
 ## Cloud deployment and trade-offs
 
