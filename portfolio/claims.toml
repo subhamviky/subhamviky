@@ -32,11 +32,13 @@ chapters = ["summary", "evidence-map", "how-i-work-frugality-and-judgment", "clo
 [[path]]
 name = "Customer solutions"
 chapters = ["evidence-map", "foundation-production-engineering", "finance-genai-assistant-applied-ai",
-            "concrete-agents-applied-ai-on-e2a", "customer-solutions-and-applied-ai-architecture"]
+            "concrete-agents-applied-ai-on-e2a", "ai-dlc-the-build-and-feedback-loop",
+            "customer-solutions-and-applied-ai-architecture"]
 
 [[path]]
 name = "Shared platform"
 chapters = ["evidence-map", "foundation-production-engineering", "e2a-governed-runtime", "a2c-architecture-to-code",
+            "ai-dlc-the-build-and-feedback-loop",
             "managed-providers-and-algorithms", "concrete-agents-applied-ai-on-e2a",
             "shared-platform-and-agentic-ai-architecture"]
 
@@ -189,6 +191,16 @@ lens = ["platform", "applied", "architect"]
 evidence = [{ text = "E2A capability release", url = "https://github.com/subhamviky/e2a-framework/tree/v1.15.0" },
             { text = "Finance capability verification", url = "https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/85" },
             { text = "Engineering evaluation", url = "https://github.com/subhamviky/a2c-framework/blob/ec3a36dee06586f70a7adfdcb12d9986db77bb13/docs/CONVERSATIONAL_AIDLC_EVALUATION.md" }]
+
+[[claim]]
+strength = "An AI-DLC pipeline used on my own portfolio"
+decision = "Scaffold each service from a request through gated generation, then feed what each build finds back into the frameworks."
+output = "P0, G2C and A2C scaffolded the five finance services (untouched scaffolds kept on aidlc/* branches); A2C's changelog names the fixes those builds caused, in v1.1.2, v1.2.0, v1.6.1, v1.6.2 and v1.7.0. Independent projects on synthetic data."
+label = "tested"
+lens = ["platform", "applied", "architect"]
+evidence = [{ text = "What each build changed", url = "https://github.com/subhamviky/a2c-framework#used-to-build-the-finance-portfolio-and-what-each-build-changed" },
+            { text = "E2A AI-DLC design", url = "https://github.com/subhamviky/e2a-framework/blob/main/docs/design/aidlc/E2A_AIDLC_DESIGN.md" },
+            { text = "Engineering AI-DLC replay", url = "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=engineering" }]
 
 [[claim]]
 strength = "Concrete agents with an evaluation gate"

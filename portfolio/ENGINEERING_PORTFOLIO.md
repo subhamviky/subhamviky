@@ -51,6 +51,8 @@ I investigate with business users, customer IT teams and systems integrators. I 
 
 My professional work, leading the agent creation for the core charges modules in SAP TM, brings the same approach to established transactional capabilities. My independent Finance GenAI Assistant demonstrates how I apply these practices with synthetic data, including grounded investigation, evaluation and approval before a financial action.
 
+On the AI-assisted SDLC side, I turn a business request into a gated service scaffold, so generated code meets the same contracts and release gates as hand-written code: [the build and feedback loop](#ai-dlc-the-build-and-feedback-loop).
+
 The concrete agents take the same approach down to individual capabilities: business case and use cases first, then bounded tools, retrieval and model steps, an evaluation gate and a deterministic approval boundary.
 
 [Professional foundation](#foundation-production-engineering) · [Finance GenAI Assistant](#finance-genai-assistant-applied-ai) · [Concrete agents](#concrete-agents-applied-ai-on-e2a) · [Evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md)
@@ -63,7 +65,9 @@ E2A and A2C explore how teams can reuse governance and generate engineering foun
 
 The finance applications and the concrete agents are the consumers that test these contracts.
 
-[Professional foundation](#foundation-production-engineering) · [Governed E2A runtime](#e2a-governed-runtime) · [A2C architecture to code](#a2c-architecture-to-code) · [Concrete agents on E2A](#concrete-agents-applied-ai-on-e2a) · [Managed provider evaluation](#managed-providers-and-algorithms)
+The same family runs an AI-assisted SDLC pipeline (P0, G2C and A2C, governed by E2A's AI-DLC profile). It scaffolded the five services of the finance portfolio, and each build fed fixes back into the frameworks: [the build and feedback loop](#ai-dlc-the-build-and-feedback-loop).
+
+[Professional foundation](#foundation-production-engineering) · [Governed E2A runtime](#e2a-governed-runtime) · [A2C architecture to code](#a2c-architecture-to-code) · [AI-DLC build and feedback loop](#ai-dlc-the-build-and-feedback-loop) · [Concrete agents on E2A](#concrete-agents-applied-ai-on-e2a) · [Managed provider evaluation](#managed-providers-and-algorithms)
 
 ## Commerce, Billing and Payments Platform Architecture
 
@@ -98,6 +102,7 @@ Each row pairs a strength with a decision I made, what exists as a result, and h
 | **Customer discovery and solution delivery** | Use customer discovery to identify root causes and decide whether an existing capability can meet the need. | Functional and non-functional requirements, integration decisions and validation with customer stakeholders. | *Reported*: [Professional foundation](#foundation-production-engineering) |
 | **Professional Agentic AI work** | Keep authorization and transactional guarantees at the business capability boundary. | Leading the agent creation for the core charges modules in SAP Transportation Management (SAP TM). Agents are the next consumption layer after native UI and APIs. | *Reported*: [Professional foundation](#foundation-production-engineering) |
 | **Governed capability selection and specialist delegation** | Select the implementation through trusted policy and share the caller budget with a read-only specialist. | Synthetic finance and engineering fixtures preserve verified reads and existing approval boundaries. The engineering specialist adds no model calls to the tested investigation. | *Tested in CI*: [E2A capability release](https://github.com/subhamviky/e2a-framework/tree/v1.15.0) · [Finance capability verification](https://github.com/subhamviky/enterprise-finance-genai-assistant/pull/85) · [Engineering evaluation](https://github.com/subhamviky/a2c-framework/blob/ec3a36dee06586f70a7adfdcb12d9986db77bb13/docs/CONVERSATIONAL_AIDLC_EVALUATION.md) |
+| **An AI-DLC pipeline used on my own portfolio** | Scaffold each service from a request through gated generation, then feed what each build finds back into the frameworks. | P0, G2C and A2C scaffolded the five finance services (untouched scaffolds kept on aidlc/* branches); A2C's changelog names the fixes those builds caused, in v1.1.2, v1.2.0, v1.6.1, v1.6.2 and v1.7.0. Independent projects on synthetic data. | *Tested in CI*: [What each build changed](https://github.com/subhamviky/a2c-framework#used-to-build-the-finance-portfolio-and-what-each-build-changed) · [E2A AI-DLC design](https://github.com/subhamviky/e2a-framework/blob/main/docs/design/aidlc/E2A_AIDLC_DESIGN.md) · [Engineering AI-DLC replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=engineering) |
 | **Concrete agents with an evaluation gate** | Start from the business case, give each step the narrowest mechanism, and gate every change on golden and injection cases. | Governed capabilities on E2A with per-tenant MCP sessions and quote-span grounding; 81 synthetic eval cases in CI. The authenticated A2A specialist ran once on Cloud Run (2026-12-21, five of five smoke steps, then torn down); a live Gemini API free-tier run was recorded on 2026-12-21 and CI replays the recording. | *Tested in CI*: [Concrete agents design](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md) · [Offline evals](https://github.com/subhamviky/e2a-managed-providers/blob/main/examples/concrete_agents/evals/README.md) · [Live Gemini run](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/evidence/live-gemini-20261221.md) · [Cloud Run run](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/evidence/cloud-run-20261221/README.md) · [Tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/concrete-agents) |
 <!-- claims:end -->
 
@@ -293,9 +298,27 @@ G2C compiles declarative contracts. P0 projects a bounded workspace context. A2C
 
 ### Evidence and limits
 
-The finance assistant's README identifies an A2C-generated scaffold preserved on a separate branch, with the completed domain logic on main. The settlement and reconciliation READMEs describe request-driven scaffolding. A2C is an active design. Projected delivery benefits are goals, not measured outcomes.
+The finance assistant's README identifies an A2C-generated scaffold preserved on a separate branch, with the completed domain logic on main. The settlement, reconciliation and order-to-cash READMEs do the same; the next chapter follows that loop. A2C is an active design. Projected delivery benefits are goals, not measured outcomes.
 
 Evidence: [a2c-framework](https://github.com/subhamviky/a2c-framework) · [enterprise-finance-genai-assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)
+
+## AI-DLC: the build and feedback loop
+
+I used my own AI-assisted SDLC pipeline to scaffold this portfolio's finance services, and fed what each build found back into the frameworks.
+
+### What the pipeline generated
+
+From a short business request, P0 bounded the context, G2C compiled the contracts and A2C generated each service's scaffold: structure, contracts, Terraform, CI and a release gate. E2A's AI-DLC profile governed the run. The domain logic was then completed on those contracts. Each untouched scaffold is kept on an `aidlc/*` branch, so a reader can compare what was generated with what was completed.
+
+### What the builds changed
+
+A2C's changelog names the fixes. Building the order-to-cash landscape (order-to-cash, settlement and reconciliation) led to v1.1.2. Upgrading settlement and reconciliation proved the upgrade path in v1.2.0. The GenAI assistant's generation and first main build found the release-gate and scanner bugs fixed in v1.6.1 and v1.6.2. v1.7.0 made retries safe by default, so the services' outbound calls now declare when they are idempotent.
+
+### Evidence and limits
+
+These are independent projects on synthetic data, built by one engineer. They show the loop working on real repositories; they are not team or production adoption, and they do not measure delivery speed.
+
+Evidence: [What each build changed](https://github.com/subhamviky/a2c-framework#used-to-build-the-finance-portfolio-and-what-each-build-changed) · [E2A AI-DLC design](https://github.com/subhamviky/e2a-framework/blob/main/docs/design/aidlc/E2A_AIDLC_DESIGN.md) · [Engineering AI-DLC replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=engineering) · [Conversational AI-DLC evaluation](https://github.com/subhamviky/a2c-framework/blob/main/docs/CONVERSATIONAL_AIDLC_EVALUATION.md)
 
 ## Managed providers and algorithms
 
