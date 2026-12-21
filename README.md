@@ -6,7 +6,7 @@
 
 **My approach:** Understand the customer and the business outcome → ask **should we do/build this?** → define requirements and business invariants → **consume existing capabilities, extend or compose where justified, build only validated gaps** → implement, verify, and reuse proven patterns.
 
-**Professional Agentic AI work:** Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP BTP-based agentic workflows. This extends my established enterprise platform responsibility into AI-enabled integration, applying production engineering rigor, governed execution, and hands-on Agentic AI knowledge.
+**Professional Agentic AI work:** Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP based agentic workflows. This extends my established enterprise platform responsibility into AI-enabled integration, applying production engineering rigor, governed execution, and hands-on Agentic AI knowledge.
 
 **Independent AI engineering:** E2A, A2C, integrated finance reference applications, and a GenAI assistant developed with synthetic data; selected workflows validated on Google Cloud with live Gemini inference. These are **not commercial production AI deployments**.
 
@@ -24,7 +24,7 @@ My **independent engineering portfolio** demonstrates reusable agent infrastruct
 - **[Managed Providers](https://github.com/subhamviky/e2a-managed-providers)** — Managed AI service integrations behind E2A contracts, chosen by configuration.
 - **[Enterprise Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)** — Governed financial investigation, specialist delegation, and integration testing of managed MCP capabilities.
 
-**Evidence boundary:** Independent portfolio implementations and offline tests are distinct from recorded demonstrations and selected live cloud inference validation; none implies a commercial production Agentic AI deployment. My emerging professional SAP BTP agent work is described separately above.
+**Evidence boundary:** Independent portfolio implementations and offline tests are distinct from recorded demonstrations and selected live cloud inference validation; none implies a commercial production Agentic AI deployment. My professional Agentic AI work is described separately above.
 
 ---
 
@@ -61,7 +61,7 @@ My work spans **13+ years of enterprise product engineering, customer advisory, 
 - **Customer-facing responsibility:** led enterprise customer and partner advisory, working with business users, IT teams, global systems integrators, product and operations teams to resolve 300+ annual escalations through RCA, corrective engineering and validation. I distinguish isolated configuration/integration problems from systemic platform deficiencies and turn recurring needs into product improvements.
 - **Platform responsibility:** own and evolve configurable calculation and service contracts used across transportation, settlement, carrier invoicing, disputes and downstream finance. Preserve transactional integrity, compatibility, authorization, extensibility and release reliability across dependent consumers.
 - **Technical leadership and implementation:** architecture, FR/NFRs, HLD/LLD, regular hands-on engineering, P0 investigations, cross-team initiatives and technical direction for 10+ senior engineers. An asynchronous execution improvement reduced month-end processing from 35 to 7 minutes (~80%), as reported in my professional experience.
-- **Consumption evolution:** native enterprise UI → service APIs/OData → **emerging AI-agent consumption**. I am contributing to early-stage SAP BTP-based agent integration, applying established transactional safeguards and practical independent Agentic AI learning to secure exposure and controlled execution of existing capabilities. I do not claim a completed production AI platform deployment.
+- **Consumption evolution:** native enterprise UI → service APIs/OData → **AI-agent consumption**. I lead the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP based agentic workflows, applying established transactional safeguards and hands-on Agentic AI knowledge to secure exposure and controlled execution of existing capabilities. I do not claim a completed production AI platform deployment.
 
 **Production experience is the foundation. Independent cloud and Agentic AI projects extend the technology-specific skills and explore additional probabilistic risks.**
 

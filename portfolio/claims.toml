@@ -172,9 +172,9 @@ lens = ["customer", "architect"]
 evidence = [{ text = "Professional foundation", url = "#foundation-production-engineering" }]
 
 [[claim]]
-strength = "Emerging professional agent integration"
+strength = "Professional Agentic AI work"
 decision = "Keep authorization and transactional guarantees at the business capability boundary."
-output = "An early-stage SAP BTP initiative for agents to consume established transactional capabilities."
+output = "Leading the design and development of AI agents that connect existing SAP Charge Management platform capabilities to SAP based agentic workflows."
 label = "reported"
 lens = ["customer", "platform", "applied"]
 evidence = [{ text = "Professional foundation", url = "#foundation-production-engineering" }]
