@@ -203,6 +203,16 @@ evidence = [{ text = "What each build changed", url = "https://github.com/subham
             { text = "Engineering AI-DLC replay", url = "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agentic-ai-scenarios?tab=engineering" }]
 
 [[claim]]
+strength = "One change gate, whoever writes the change"
+decision = "Give managed coding agents generated standing context, then check every pull request with the same gate rather than trusting the author."
+output = "A2C generates AGENTS.md, CLAUDE.md and Copilot instructions and runs aidlc-verify on every pull request. A CI field trial on the reconciliation engine (synthetic data) held one PR for a maintainer's label, passed one and failed one that added a dependency. In review, not yet released."
+label = "tested"
+lens = ["platform", "applied", "architect"]
+evidence = [{ text = "A2C change gate (in review)", url = "https://github.com/subhamviky/a2c-framework/pull/44" },
+            { text = "Held for the label", url = "https://github.com/subhamviky/payment-reconciliation-engine/pull/39" },
+            { text = "Failed on a new dependency", url = "https://github.com/subhamviky/payment-reconciliation-engine/pull/41" }]
+
+[[claim]]
 strength = "Concrete agents with an evaluation gate"
 decision = "Start from the business case, give each step the narrowest mechanism, and gate every change on golden and injection cases."
 output = "Governed capabilities on E2A with per-tenant MCP sessions and quote-span grounding; 81 synthetic eval cases in CI. The authenticated A2A specialist ran once on Cloud Run (2026-12-21, five of five smoke steps, then torn down); a live Gemini API free-tier run was recorded on 2026-12-21 and CI replays the recording."
