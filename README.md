@@ -175,13 +175,15 @@ I map engineering **responsibilities**, not superficial technology labels: busin
 
 | Capability | Purpose | Evidence |
 |---|---|---|
-| E2A | Governed agent/workflow runtime, MCP/REST tools, identity, policy, approval and deterministic boundaries | [Repository](https://github.com/subhamviky/e2a-framework) |
-| E2A Orchestration | Optional adaptive evidence collection and typed workflow handoff; tested offline | [Repository](https://github.com/subhamviky/e2a-orchestration) |
-| A2C / P0 / G2C | Architecture-to-code, scaffolding, governed contracts, code/test/IaC/CI artifacts and verification gates | [Repository](https://github.com/subhamviky/a2c-framework) · [Used to build the finance services](https://github.com/subhamviky/a2c-framework#used-to-build-the-finance-portfolio-and-what-each-build-changed) |
-| Managed Provider Adapters | Configuration-driven provider integration behind stable contracts, with varying validation status | [Repository](https://github.com/subhamviky/e2a-managed-providers) |
+| E2A | Governed agent/workflow runtime, MCP/REST tools, identity, policy, approval and deterministic boundaries | [Repository](https://github.com/subhamviky/e2a-framework) · [Challenges handled](https://github.com/subhamviky/e2a-framework#challenges-handled-at-a-glance) |
+| E2A Orchestration | Optional adaptive evidence collection and typed workflow handoff; tested offline | [Repository](https://github.com/subhamviky/e2a-orchestration) · [Challenges handled](https://github.com/subhamviky/e2a-orchestration#challenges-handled-at-a-glance) |
+| A2C / P0 / G2C | Architecture-to-code, scaffolding, governed contracts, code/test/IaC/CI artifacts and verification gates | [Repository](https://github.com/subhamviky/a2c-framework) · [Challenges handled](https://github.com/subhamviky/a2c-framework#challenges-handled-at-a-glance) · [Used to build the finance services](https://github.com/subhamviky/a2c-framework#used-to-build-the-finance-portfolio-and-what-each-build-changed) |
+| Managed Provider Adapters | Configuration-driven provider integration behind stable contracts, with varying validation status | [Repository](https://github.com/subhamviky/e2a-managed-providers) · [Challenges handled](https://github.com/subhamviky/e2a-managed-providers#challenges-handled-at-a-glance) |
 | Concrete Agents | Application specialists that consume E2A and the provider bindings, with evals and a threat model | [Design](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md) · [Tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agent-patterns) |
 | Deterministic CQRS | Command/query separation, idempotency, outbox, concurrency, compensation and reconciliation | [E2A](https://github.com/subhamviky/e2a-framework) |
 | Capability-Oriented DSA | 100 deterministic algorithm operations with governed contracts and tests | [Repository](https://github.com/subhamviky/capability-oriented-dsa) |
+
+Each "Challenges handled" link opens a table of the distributed-system and AI-specific challenges that framework handles, each with the class or method and the test behind it.
 
 These are complementary, evolving reference capabilities, **not claims of commercial products or production equivalence to every managed platform**.
 
