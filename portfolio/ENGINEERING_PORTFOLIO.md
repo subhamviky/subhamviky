@@ -283,7 +283,7 @@ Base agent and workflow classes, declared steps, governed tools and MCP, typed o
 
 These are reference artifacts. Adapter coverage does not prove production operation on every cloud. The goal under replay is effectively-once material effects, not a universal exactly-once delivery guarantee.
 
-Evidence: [e2a-framework](https://github.com/subhamviky/e2a-framework)
+Evidence: [e2a-framework](https://github.com/subhamviky/e2a-framework) · [Challenges handled, each with its class and test](https://github.com/subhamviky/e2a-framework#challenges-handled-at-a-glance) · [Orchestration's](https://github.com/subhamviky/e2a-orchestration#challenges-handled-at-a-glance)
 
 ## A2C: architecture to code
 
@@ -301,7 +301,7 @@ G2C compiles declarative contracts. P0 projects a bounded workspace context. A2C
 
 The finance assistant's README identifies an A2C-generated scaffold preserved on a separate branch, with the completed domain logic on main. The settlement, reconciliation and order-to-cash READMEs do the same; the next chapter follows that loop. A2C is an active design. Projected delivery benefits are goals, not measured outcomes.
 
-Evidence: [a2c-framework](https://github.com/subhamviky/a2c-framework) · [enterprise-finance-genai-assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)
+Evidence: [a2c-framework](https://github.com/subhamviky/a2c-framework) · [Challenges handled](https://github.com/subhamviky/a2c-framework#challenges-handled-at-a-glance) · [enterprise-finance-genai-assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)
 
 ## AI-DLC: the build and feedback loop
 
@@ -331,7 +331,7 @@ Keep stable engineering responsibilities separate from fast-changing implementat
 
 ### Managed-provider bindings
 
-Configuration profiles extend cloud infrastructure profiles with AI capabilities. The design covers model, embedding, vector search, reranking, guardrail and runtime seams for frontier providers. The repository states plainly that its provider paths have not been called live. The separate finance assistant uses a live model.
+Configuration profiles extend cloud infrastructure profiles with AI capabilities. The design covers model, embedding, vector search, reranking, guardrail and runtime seams for frontier providers. The repository states plainly which paths have been called live: only the `gemini_api` profile, from the finance assistant with synthetic data. The other profiles are tested offline through the providers' real SDKs.
 
 ### Capability-oriented DSA
 
@@ -341,7 +341,7 @@ Classical algorithms stay as direct kernels. Optional governed entry points add 
 
 I use standard libraries or managed services where they are enough. A reusable contract is justified by repeated requirements, not by a wish to wrap every function. I make no novel-algorithm or performance claim.
 
-Evidence: [e2a-managed-providers](https://github.com/subhamviky/e2a-managed-providers) · [capability-oriented-dsa](https://github.com/subhamviky/capability-oriented-dsa)
+Evidence: [e2a-managed-providers](https://github.com/subhamviky/e2a-managed-providers) · [Challenges handled](https://github.com/subhamviky/e2a-managed-providers#challenges-handled-at-a-glance) · [capability-oriented-dsa](https://github.com/subhamviky/capability-oriented-dsa)
 
 ## Finance landscape: systems of record
 
