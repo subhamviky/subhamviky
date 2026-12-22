@@ -205,10 +205,10 @@ evidence = [{ text = "What each build changed", url = "https://github.com/subham
 [[claim]]
 strength = "One change gate, whoever writes the change"
 decision = "Give managed coding agents generated standing context, then check every pull request with the same gate rather than trusting the author."
-output = "A2C generates AGENTS.md, CLAUDE.md and Copilot instructions and runs aidlc-verify on every pull request. A CI field trial on the reconciliation engine (synthetic data) held one PR for a maintainer's label, passed one and failed one that added a dependency. In review, not yet released."
+output = "A2C generates AGENTS.md, CLAUDE.md and Copilot instructions and runs aidlc-verify on every pull request. A CI field trial on the reconciliation engine (synthetic data) held one PR for a maintainer's label, passed one and failed one that added a dependency. Released in A2C v1.10.0 and run on all five finance services."
 label = "tested"
 lens = ["platform", "applied", "architect"]
-evidence = [{ text = "A2C change gate (in review)", url = "https://github.com/subhamviky/a2c-framework/pull/44" },
+evidence = [{ text = "A2C v1.10.0", url = "https://github.com/subhamviky/a2c-framework/releases/tag/v1.10.0" },
             { text = "Held for the label", url = "https://github.com/subhamviky/payment-reconciliation-engine/pull/39" },
             { text = "Failed on a new dependency", url = "https://github.com/subhamviky/payment-reconciliation-engine/pull/41" }]
 
