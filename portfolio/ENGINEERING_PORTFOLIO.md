@@ -10,7 +10,7 @@ I am a staff-level engineer and architect who turns production engineering disci
 
 ### In 30 seconds
 
-- **Target scope:** Staff and Principal engineering and architecture roles across platform engineering, agentic AI, enterprise AI architecture, forward-deployed engineering, and commerce, billing and payments platforms.
+- **Target roles:** (1) applied AI architect or specialist solutions architect, integrating customers' core transactional systems with API, cloud-native and agentic AI layers; (2) forward deployed engineer or applied AI engineer; (3) platform architect, first for agentic AI platforms, then for charging, billing and settlement platforms.
 - **Established foundation:** 13+ years of enterprise production engineering, including over a decade of architectural ownership of a business-critical, shared transactional platform at SAP (since 2015).
 - **Professional Agentic AI work:** Leading the agent creation for the core charges modules in SAP Transportation Management (SAP TM).
 - **Positioning:** Agentic AI is the next consumption layer after native UI and APIs. It keeps every distributed-systems challenge (retries, idempotency, consistency across services) and adds new ones from probabilistic behaviour. As long-term custodian of charge calculation in SAP TM, I have kept transactional and ledger consistency as consumption moved from native UI to APIs, and I now carry the same guarantees into agent-based consumption.
@@ -43,21 +43,33 @@ For current contracts and verified consumer combinations, use the [E2A adaptive 
 - [E2A implementation](https://github.com/subhamviky/e2a-framework): the governed runtime, its contracts and tests.
 - The [evidence map](#evidence-map) below and the chapters after it. The [interactive version](https://subhamviky.github.io/subhamviky/) filters the evidence by interest and offers 2-minute, 10-minute and leadership-brief reading paths.
 
-## Customer Solutions and Applied AI Architecture
+## Applied AI and Solutions Architecture
 
-I start by finding out what the customer needs to accomplish and whether new software or AI would help. Leading customer advisory alongside enterprise platform work taught me to distinguish symptoms from systemic causes and turn business needs into functional and non-functional requirements.
+Customers' money, orders and ledgers live in their core transactional systems. I architect how those systems meet the API, cloud-native and agentic AI layers that hyperscalers, managed providers and frontier labs offer, without losing transactional and ledger consistency.
 
-I investigate with business users, customer IT teams and systems integrators. I use those conversations to define integration boundaries, reliability requirements and acceptance criteria, then decide whether to reuse an existing capability, extend it or build a new one.
+The questions I answer: which capability stays deterministic in the core system, which is exposed through APIs and events, which managed service is consumed rather than built, and where authorization, idempotency and approval sit. As long-term custodian of charge calculation in SAP TM, I kept those guarantees as consumption moved from native UI to APIs, and I now lead the agent creation for its core charges modules.
 
-My professional work, leading the agent creation for the core charges modules in SAP TM, brings the same approach to established transactional capabilities. My independent Finance GenAI Assistant demonstrates how I apply these practices with synthetic data, including grounded investigation, evaluation and approval before a financial action.
+I start by finding out what the customer needs to accomplish and whether new software or AI would help, then turn business needs into functional and non-functional requirements, integration boundaries and acceptance criteria.
 
-On the AI-assisted SDLC side, I turn a business request into a gated service scaffold, so generated code meets the same contracts and release gates as hand-written code: [the build and feedback loop](#ai-dlc-the-build-and-feedback-loop).
+My independent work shows this with synthetic data: provider designs for Claude, OpenAI, Gemini and Llama on AWS, Azure and Google Cloud behind one set of contracts; a five-service finance landscape integrated through APIs, events and governed agent actions; and a published OpenAPI contract for each service. On the AI-assisted SDLC side, one change gate checks every change, whoever writes it, including managed coding agents: [the build and feedback loop](#ai-dlc-the-build-and-feedback-loop).
 
-The concrete agents take the same approach down to individual capabilities: business case and use cases first, then bounded tools, retrieval and model steps, an evaluation gate and a deterministic approval boundary.
+[Professional foundation](#foundation-production-engineering) · [Managed providers](#managed-providers-and-algorithms) · [Finance landscape](#finance-landscape-systems-of-record) · [Cloud deployment and trade-offs](#cloud-deployment-and-trade-offs) · [Models × clouds matrix](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/matrix/MODEL_CLOUD_MATRIX.md) · [API request builder](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/api-builder)
+
+## Forward Deployed and Applied AI Engineering
+
+I build what the customer needs, with them, and prove that it works. Leading customer advisory alongside enterprise platform work taught me to investigate with business users, customer IT teams and systems integrators, distinguish symptoms from systemic causes, and fix the right one with corrective engineering and validation.
+
+My independent Finance GenAI Assistant applies this to applied AI with synthetic data: grounded investigation, evaluation with golden and red-team cases, and approval before a financial action. It ran on Google Cloud with a live model, and the deployment surfaced real issues I fixed, from identity-token issuer differences to unstable proposal identity.
+
+The concrete agents take the same approach down to individual capabilities: business case and use cases first, then bounded tools, retrieval and model steps, an evaluation gate and a deterministic approval boundary. I also turn a business request into a gated service scaffold, so generated code meets the same contracts and release gates as hand-written code.
 
 [Professional foundation](#foundation-production-engineering) · [Finance GenAI Assistant](#finance-genai-assistant-applied-ai) · [Concrete agents](#concrete-agents-applied-ai-on-e2a) · [Evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md)
 
-## Shared Platform and Agentic AI Architecture
+## Platform Architecture: Agentic AI and Settlement
+
+My first choice is agentic AI platform architecture; charging, billing and settlement platforms are my second.
+
+### Agentic AI platforms
 
 I turn recurring engineering needs into shared capabilities when adoption, operational risk and long-term value justify the investment. A decade of custodianship of a shared transactional platform informs my independent work on governed agent execution, reusable contracts and supported paths for developers.
 
@@ -69,7 +81,7 @@ The same family runs an AI-assisted SDLC pipeline (P0, G2C and A2C, governed by 
 
 [Professional foundation](#foundation-production-engineering) · [Governed E2A runtime](#e2a-governed-runtime) · [A2C architecture to code](#a2c-architecture-to-code) · [AI-DLC build and feedback loop](#ai-dlc-the-build-and-feedback-loop) · [Concrete agents on E2A](#concrete-agents-applied-ai-on-e2a) · [Managed provider evaluation](#managed-providers-and-algorithms)
 
-## Commerce, Billing and Payments Platform Architecture
+### Charging, billing and settlement platforms
 
 Charge calculation, settlement and reconciliation are where business correctness lives, and they are where my professional platform work sits.
 

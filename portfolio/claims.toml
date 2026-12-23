@@ -30,21 +30,27 @@ chapters = ["summary", "evidence-map", "how-i-work-frugality-and-judgment", "clo
             "evidence-boundaries-and-next-steps"]
 
 [[path]]
-name = "Customer solutions"
-chapters = ["evidence-map", "foundation-production-engineering", "finance-genai-assistant-applied-ai",
-            "concrete-agents-applied-ai-on-e2a", "ai-dlc-the-build-and-feedback-loop",
-            "customer-solutions-and-applied-ai-architecture"]
+name = "Applied AI and solutions architecture"
+chapters = ["evidence-map", "foundation-production-engineering", "applied-ai-and-solutions-architecture",
+            "managed-providers-and-algorithms", "finance-landscape-systems-of-record", "cloud-deployment-and-trade-offs",
+            "ai-dlc-the-build-and-feedback-loop"]
 
 [[path]]
-name = "Shared platform"
+name = "Forward deployed engineering"
+chapters = ["evidence-map", "foundation-production-engineering", "finance-genai-assistant-applied-ai",
+            "concrete-agents-applied-ai-on-e2a", "ai-dlc-the-build-and-feedback-loop",
+            "forward-deployed-and-applied-ai-engineering"]
+
+[[path]]
+name = "Agentic AI platform"
 chapters = ["evidence-map", "foundation-production-engineering", "e2a-governed-runtime", "a2c-architecture-to-code",
             "ai-dlc-the-build-and-feedback-loop",
             "managed-providers-and-algorithms", "concrete-agents-applied-ai-on-e2a",
-            "shared-platform-and-agentic-ai-architecture"]
+            "platform-architecture-agentic-ai-and-settlement"]
 
 [[path]]
-name = "Commerce and payments platforms"
-chapters = ["evidence-map", "foundation-production-engineering", "commerce-billing-and-payments-platform-architecture",
+name = "Charging and settlement platforms"
+chapters = ["evidence-map", "foundation-production-engineering", "platform-architecture-agentic-ai-and-settlement",
             "finance-landscape-systems-of-record", "specifications-that-are-checked", "how-i-work-first-principles-and-systems"]
 
 [[path]]
