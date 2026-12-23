@@ -98,7 +98,7 @@ Each row pairs a strength with a decision I made, what exists as a result, and h
 <!-- claims:begin -->
 | Strength | Decision I made | What exists | Evidence |
 |---|---|---|---|
-| **First principles to transfer** | Map each unfamiliar technology to the invariant it serves, then study where the analogy breaks. | One lower-bound problem mapped across ABAP, Java and Python; an enterprise-to-finance reference landscape; E2A lifecycle contracts. | *Documented*: [capability-oriented-dsa](https://github.com/subhamviky/capability-oriented-dsa) · [Architecture journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey) |
+| **First principles to transfer** | Map each unfamiliar technology to the invariant it serves, then study where the analogy breaks. | One lower-bound problem mapped across a table-driven enterprise language, Java and Python; an enterprise-to-finance reference landscape; E2A lifecycle contracts. | *Documented*: [capability-oriented-dsa](https://github.com/subhamviky/capability-oriented-dsa) · [Architecture journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey) |
 | **Systemic thinking to reusable capability** | Extract a shared control only when repeated spikes show the need. | The E2A runtime: identity, idempotency, approval, leases, outbox and release gates, with Python and Java contracts. | *Tested in CI*: [e2a-framework](https://github.com/subhamviky/e2a-framework) |
 | **Shift left to early verification** | Make requirements and invariants checkable, so drift fails the build. | A specs layer linking requirement and invariant IDs to code and tests, with a CI validator, plus a nine-principle engineering constitution. | *Tested in CI*: [Settlement specs](https://github.com/subhamviky/financial-settlement-platform/blob/main/specs/README.md) · [Reconciliation specs](https://github.com/subhamviky/payment-reconciliation-engine/blob/main/specs/README.md) · [Constitution](https://github.com/subhamviky/e2a-framework/blob/main/docs/constitution.md) |
 | **Frugality to bounded complexity** | Consume a managed capability, extend only the gaps, build only when the lifetime cost is justified. | Managed-provider seams, a cost-aware Google Cloud reference deployment, a small read-only showcase. | *Documented*: [e2a-managed-providers](https://github.com/subhamviky/e2a-managed-providers) · [enterprise-agentic-showcase](https://github.com/subhamviky/enterprise-agentic-showcase) |
@@ -225,14 +225,14 @@ Use production and transactional rigour as the anchor. Map unfamiliar concepts f
 
 These are analogies, not identical semantics, and I study where each one breaks.
 
-- ABAP object-oriented and BOPF execution contracts map to service and agent lifecycles.
-- RAP and OData contracts map to REST contracts and DTOs.
+- Enterprise object-oriented and business-object execution contracts map to service and agent lifecycles.
+- Business-object and OData contracts map to REST contracts and DTOs.
 - Application authorisation maps to middleware and identity boundaries.
 - Background processing and qRFC/tRFC map to asynchronous messaging and replay safety.
 
 ### Technology reach
 
-ABAP, HANA and enterprise UI experience now extends into Java and Spring Boot, Python and FastAPI, Terraform, CI/CD, cloud adapters, LLM services, retrieval, MCP, evaluation and agentic orchestration.
+Enterprise application, in-memory database and enterprise UI experience now extends into Java and Spring Boot, Python and FastAPI, Terraform, CI/CD, cloud adapters, LLM services, retrieval, MCP, evaluation and agentic orchestration.
 
 The preserved spikes, the framework extraction and the rebuilt consumers show the move from experiment to reusable engineering. The ability to bridge gaps is itself a competency.
 
@@ -347,7 +347,7 @@ Configuration profiles extend cloud infrastructure profiles with AI capabilities
 
 ### Capability-oriented DSA
 
-Classical algorithms stay as direct kernels. Optional governed entry points add validation, explicit state and configuration. The README maps ABAP binary search, Java `binarySearch` and Python `bisect_left` onto the same lower-bound problem. In this repository DSA means data structures and algorithms.
+Classical algorithms stay as direct kernels. Optional governed entry points add validation, explicit state and configuration. The README maps a table-driven enterprise language's binary-search read, Java `binarySearch` and Python `bisect_left` onto the same lower-bound problem. In this repository DSA means data structures and algorithms.
 
 ### Rationale
 

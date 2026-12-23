@@ -60,7 +60,7 @@ chapters = ["all"]
 [[claim]]
 strength = "First principles to transfer"
 decision = "Map each unfamiliar technology to the invariant it serves, then study where the analogy breaks."
-output = "One lower-bound problem mapped across ABAP, Java and Python; an enterprise-to-finance reference landscape; E2A lifecycle contracts."
+output = "One lower-bound problem mapped across a table-driven enterprise language, Java and Python; an enterprise-to-finance reference landscape; E2A lifecycle contracts."
 label = "documented"
 lens = ["architect", "platform"]
 evidence = [{ text = "capability-oriented-dsa", url = "https://github.com/subhamviky/capability-oriented-dsa" },
