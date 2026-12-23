@@ -37,7 +37,7 @@ class PortfolioTests(unittest.TestCase):
         for role, chapter_id in (
             ("Applied AI Architect / Specialist Solutions Architect", "applied-ai-and-solutions-architecture"),
             ("Forward Deployed Engineer / Applied AI Engineer", "forward-deployed-and-applied-ai-engineering"),
-            ("Platform Architect: Agentic AI, then Charging &amp; Settlement", "platform-architecture-agentic-ai-and-settlement"),
+            ("Agentic AI Platform Architect", "agentic-ai-platform-architecture"),
         ):
             self.assertIn(f'<a href="#{chapter_id}">{role}', role_nav)
             self.assertEqual(page.count(f'id="{chapter_id}"'), 1)
