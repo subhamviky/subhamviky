@@ -30,21 +30,27 @@ chapters = ["summary", "evidence-map", "how-i-work-frugality-and-judgment", "clo
             "evidence-boundaries-and-next-steps"]
 
 [[path]]
-name = "Customer solutions"
-chapters = ["evidence-map", "foundation-production-engineering", "finance-genai-assistant-applied-ai",
-            "concrete-agents-applied-ai-on-e2a", "ai-dlc-the-build-and-feedback-loop",
-            "customer-solutions-and-applied-ai-architecture"]
+name = "Applied AI and solutions architecture"
+chapters = ["evidence-map", "foundation-production-engineering", "applied-ai-and-solutions-architecture",
+            "managed-providers-and-algorithms", "finance-landscape-systems-of-record", "cloud-deployment-and-trade-offs",
+            "ai-dlc-the-build-and-feedback-loop"]
 
 [[path]]
-name = "Shared platform"
+name = "Forward deployed engineering"
+chapters = ["evidence-map", "foundation-production-engineering", "finance-genai-assistant-applied-ai",
+            "concrete-agents-applied-ai-on-e2a", "ai-dlc-the-build-and-feedback-loop",
+            "forward-deployed-and-applied-ai-engineering"]
+
+[[path]]
+name = "Agentic AI platform architecture"
 chapters = ["evidence-map", "foundation-production-engineering", "e2a-governed-runtime", "a2c-architecture-to-code",
             "ai-dlc-the-build-and-feedback-loop",
             "managed-providers-and-algorithms", "concrete-agents-applied-ai-on-e2a",
-            "shared-platform-and-agentic-ai-architecture"]
+            "agentic-ai-platform-architecture"]
 
 [[path]]
-name = "Commerce and payments platforms"
-chapters = ["evidence-map", "foundation-production-engineering", "commerce-billing-and-payments-platform-architecture",
+name = "Charges, settlement and payment platforms"
+chapters = ["evidence-map", "foundation-production-engineering", "agentic-ai-platform-architecture",
             "finance-landscape-systems-of-record", "specifications-that-are-checked", "how-i-work-first-principles-and-systems"]
 
 [[path]]
@@ -54,11 +60,12 @@ chapters = ["all"]
 [[claim]]
 strength = "First principles to transfer"
 decision = "Map each unfamiliar technology to the invariant it serves, then study where the analogy breaks."
-output = "One lower-bound problem mapped across ABAP, Java and Python; an enterprise-to-finance reference landscape; E2A lifecycle contracts."
+output = "One lower-bound problem mapped across a table-driven enterprise language, Java and Python; an enterprise-to-finance reference landscape; E2A lifecycle contracts."
 label = "documented"
 lens = ["architect", "platform"]
 evidence = [{ text = "capability-oriented-dsa", url = "https://github.com/subhamviky/capability-oriented-dsa" },
-            { text = "Architecture journey", url = "https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey" }]
+            { text = "Architecture journey", url = "https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey" },
+            { text = "Algorithms, run live", url = "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/capability-algorithms" }]
 
 [[claim]]
 strength = "Systemic thinking to reusable capability"
@@ -176,7 +183,7 @@ evidence = [{ text = "Professional foundation", url = "#foundation-production-en
 [[claim]]
 strength = "Professional Agentic AI work"
 decision = "Keep authorization and transactional guarantees at the business capability boundary."
-output = "Leading the agent creation for the core charges modules in SAP Transportation Management (SAP TM). Agents are the next consumption layer after native UI and APIs."
+output = "Leading the agent creation for the core charges modules of an enterprise charges and settlement platform. Agents are the next consumption layer after native UI and APIs."
 label = "reported"
 lens = ["customer", "platform", "applied"]
 evidence = [{ text = "Professional foundation", url = "#foundation-production-engineering" }]
