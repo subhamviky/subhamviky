@@ -64,7 +64,8 @@ output = "One lower-bound problem mapped across a table-driven enterprise langua
 label = "documented"
 lens = ["architect", "platform"]
 evidence = [{ text = "capability-oriented-dsa", url = "https://github.com/subhamviky/capability-oriented-dsa" },
-            { text = "Architecture journey", url = "https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey" }]
+            { text = "Architecture journey", url = "https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey" },
+            { text = "Algorithms, run live", url = "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/capability-algorithms" }]
 
 [[claim]]
 strength = "Systemic thinking to reusable capability"
