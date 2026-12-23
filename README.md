@@ -42,7 +42,7 @@ All three paths start from the same [professional foundation](#professional-foun
 
 Step-by-step reading paths for each role: [portfolio navigation guide](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md#start-here-choose-a-reading-path).
 
-**[Interactive engineering portfolio — business, architecture, decisions, evidence, and reading paths](https://subhamviky.github.io/subhamviky/)** · [Markdown portfolio](portfolio/ENGINEERING_PORTFOLIO.md) · [PDF portfolio](portfolio/Subham_Gupta_Engineering_Portfolio.pdf)
+**[All design documents (Markdown and PDF)](DESIGN_DOCUMENTS.md)** · **[Interactive engineering portfolio — business, architecture, decisions, evidence, and reading paths](https://subhamviky.github.io/subhamviky/)** · [Markdown portfolio](portfolio/ENGINEERING_PORTFOLIO.md) · [PDF portfolio](portfolio/Subham_Gupta_Engineering_Portfolio.pdf)
 
 **Architecture decisions** · [Finance case study](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/05-managed-service-composition-case-study.md) · [Abstraction trade-offs](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/06-abstraction-restraint-and-design-tradeoffs.md)
 
@@ -231,7 +231,7 @@ I distinguish **professional production experience**, **independent architectura
 
 ## Documentation Index
 
-**[All design documents, Markdown and PDF, one table](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md#source-of-truth-documentation)** · [E2A family design index](https://github.com/subhamviky/e2a-framework/blob/main/docs/design/README.md) · [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey) · [Cross-runtime mapping](https://github.com/subhamviky/e2a-framework/blob/main/reference/mapping-tables.md) · [E2A constitution](https://github.com/subhamviky/e2a-framework/blob/main/docs/constitution.md) · [Settlement specs](https://github.com/subhamviky/financial-settlement-platform/blob/main/specs/README.md) · [Reconciliation specs](https://github.com/subhamviky/payment-reconciliation-engine/blob/main/specs/README.md) · [Portfolio](https://subhamviky.github.io/subhamviky/)
+**[All design documents, Markdown and PDF to view or download](DESIGN_DOCUMENTS.md)** · [Role-based reading paths](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md#source-of-truth-documentation) · [E2A family design index](https://github.com/subhamviky/e2a-framework/blob/main/docs/design/README.md) · [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey) · [Cross-runtime mapping](https://github.com/subhamviky/e2a-framework/blob/main/reference/mapping-tables.md) · [E2A constitution](https://github.com/subhamviky/e2a-framework/blob/main/docs/constitution.md) · [Settlement specs](https://github.com/subhamviky/financial-settlement-platform/blob/main/specs/README.md) · [Reconciliation specs](https://github.com/subhamviky/payment-reconciliation-engine/blob/main/specs/README.md) · [Portfolio](https://subhamviky.github.io/subhamviky/)
 
 ## Independence, Confidentiality and Attribution
 
