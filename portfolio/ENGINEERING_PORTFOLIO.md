@@ -35,7 +35,7 @@ For current contracts and verified consumer combinations, use the [E2A adaptive 
 
 ### Start here
 
-- [E2A documentation](https://subhamviky.github.io/e2a-docs/): quickstarts, guides and API reference for the framework family, with samples that run on every build.
+- [Enterprise-to-Agentic (E2A) Framework Documentation](https://subhamviky.github.io/e2a-docs/): quickstarts, guides and API reference for the framework family, with samples that run on every build.
 - [Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/): a read-only replay of the recorded cloud scenario.
 - [Agent Framework Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/framework-studio): how applications consume E2A, orchestration and A2C. Read-only; no generation.
 - [Finance GenAI Assistant — Interactive Replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/finance-assistant?tab=adaptive) and [Engineering AI-DLC replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/finance-assistant?tab=engineering).

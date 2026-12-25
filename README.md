@@ -12,7 +12,7 @@
 
 **Independent AI engineering:** E2A, A2C, integrated finance reference applications, and a GenAI assistant developed with synthetic data; selected workflows validated on Google Cloud with live Gemini inference. These are **not commercial production AI deployments**.
 
-[LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · **[E2A Documentation](https://subhamviky.github.io/e2a-docs/)** · [Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) · [Agent Framework Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/framework-studio) · [Finance GenAI Assistant — Interactive Replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/finance-assistant?tab=adaptive) · [GitHub](https://github.com/subhamviky)
+[LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · **[E2A Framework Docs](https://subhamviky.github.io/e2a-docs/)** · [Enterprise Agentic Showcase](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/) · [Agent Framework Studio](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/framework-studio) · [Finance GenAI Assistant — Interactive Replay](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/finance-assistant?tab=adaptive) · [GitHub](https://github.com/subhamviky)
 
 ---
 
@@ -20,7 +20,7 @@
 
 My **independent engineering portfolio** demonstrates reusable agent infrastructure and governed enterprise finance workflows. Start with the [portfolio architecture and navigation guide](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md) for role-based reading paths and evidence boundaries.
 
-- **[E2A documentation](https://subhamviky.github.io/e2a-docs/)** — Quickstarts, guides and API reference for the whole framework family: [E2A Core](https://subhamviky.github.io/e2a-docs/core/), [CQRS](https://subhamviky.github.io/e2a-docs/cqrs/), [adaptive agents](https://subhamviky.github.io/e2a-docs/orchestration/), [building a service with AI-DLC, P0, G2C and A2C](https://subhamviky.github.io/e2a-docs/build/), and [six provider profiles](https://subhamviky.github.io/e2a-docs/providers/). Every sample runs on each build.
+- **[Enterprise-to-Agentic (E2A) Framework Documentation](https://subhamviky.github.io/e2a-docs/)** — Quickstarts, guides and API reference for the whole framework family: [E2A Core](https://subhamviky.github.io/e2a-docs/core/), [CQRS](https://subhamviky.github.io/e2a-docs/cqrs/), [adaptive agents](https://subhamviky.github.io/e2a-docs/orchestration/), [building a service with AI-DLC, P0, G2C and A2C](https://subhamviky.github.io/e2a-docs/build/), and [six provider profiles](https://subhamviky.github.io/e2a-docs/providers/). Every sample runs on each build.
 - **[Enterprise Agentic Showcase](https://github.com/subhamviky/enterprise-agentic-showcase)** — Integrated demos, agent framework studio, finance scenarios, and architecture navigation.
 - **[E2A Framework](https://github.com/subhamviky/e2a-framework)** — Reusable agent runtime, capability contracts, governance, orchestration, and reliable execution.
 - **[Concrete Agents](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md)** — A carrier-invoice investigation built from tool, MCP, retrieval, model, A2A and deterministic approval steps on E2A, with an offline eval gate and a threat model ([tour](https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agent-patterns)).
@@ -43,7 +43,7 @@ All three paths start from the same [professional foundation](#professional-foun
 
 Step-by-step reading paths for each role: [portfolio navigation guide](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md#start-here-choose-a-reading-path).
 
-**[E2A documentation website](https://subhamviky.github.io/e2a-docs/)** · **[All design documents (Markdown and PDF)](DESIGN_DOCUMENTS.md)** · **[Interactive engineering portfolio — business, architecture, decisions, evidence, and reading paths](https://subhamviky.github.io/subhamviky/)** · [Markdown portfolio](portfolio/ENGINEERING_PORTFOLIO.md) · [PDF portfolio](portfolio/Subham_Gupta_Engineering_Portfolio.pdf)
+**[Enterprise-to-Agentic (E2A) Framework: Guides and API Reference](https://subhamviky.github.io/e2a-docs/)** · **[All design documents (Markdown and PDF)](DESIGN_DOCUMENTS.md)** · **[Interactive engineering portfolio — business, architecture, decisions, evidence, and reading paths](https://subhamviky.github.io/subhamviky/)** · [Markdown portfolio](portfolio/ENGINEERING_PORTFOLIO.md) · [PDF portfolio](portfolio/Subham_Gupta_Engineering_Portfolio.pdf)
 
 **Architecture decisions** · [Finance case study](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/05-managed-service-composition-case-study.md) · [Abstraction trade-offs](https://github.com/subhamviky/e2a-framework/blob/main/docs/architecture-journey/06-abstraction-restraint-and-design-tradeoffs.md)
 
@@ -192,7 +192,7 @@ I map engineering **responsibilities**, not superficial technology labels: busin
 
 ## The Framework Family
 
-**Documentation:** [website](https://subhamviky.github.io/e2a-docs/) · [quickstart](https://subhamviky.github.io/e2a-docs/core/quickstart/) · [evidence and limits](https://subhamviky.github.io/e2a-docs/core/limits/) · [PDF manuals](https://github.com/subhamviky/e2a-docs/tree/main/pdf)
+**Documentation:** [E2A Framework Docs](https://subhamviky.github.io/e2a-docs/) · [quickstart](https://subhamviky.github.io/e2a-docs/core/quickstart/) · [evidence and limits](https://subhamviky.github.io/e2a-docs/core/limits/) · [PDF manuals](https://github.com/subhamviky/e2a-docs/tree/main/pdf)
 
 | Capability | Purpose | Evidence |
 |---|---|---|
@@ -234,7 +234,7 @@ I distinguish **professional production experience**, **independent architectura
 
 ## Documentation Index
 
-**How to use the frameworks:** [E2A documentation website](https://subhamviky.github.io/e2a-docs/) ([source](https://github.com/subhamviky/e2a-docs))
+**How to use the frameworks:** [Enterprise-to-Agentic (E2A) Framework: Guides and API Reference](https://subhamviky.github.io/e2a-docs/) ([source](https://github.com/subhamviky/e2a-docs))
 
 **[All design documents, Markdown and PDF to view or download](DESIGN_DOCUMENTS.md)** · [Role-based reading paths](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md#source-of-truth-documentation) · [E2A family design index](https://github.com/subhamviky/e2a-framework/blob/main/docs/design/README.md) · [Architecture Journey](https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey) · [Cross-runtime mapping](https://github.com/subhamviky/e2a-framework/blob/main/reference/mapping-tables.md) · [E2A constitution](https://github.com/subhamviky/e2a-framework/blob/main/docs/constitution.md) · [Settlement specs](https://github.com/subhamviky/financial-settlement-platform/blob/main/specs/README.md) · [Reconciliation specs](https://github.com/subhamviky/payment-reconciliation-engine/blob/main/specs/README.md) · [Portfolio](https://subhamviky.github.io/subhamviky/)
 
