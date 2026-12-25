@@ -2,7 +2,7 @@
 
 Every design document across my portfolio repositories. Each is Markdown on GitHub, with a PDF copy to view or download where one exists. All projects are independent reference implementations on synthetic data; each document states its own evidence boundary.
 
-**Looking for how to use the frameworks?** Start with the [E2A documentation website](https://subhamviky.github.io/e2a-docs/): [Core](https://subhamviky.github.io/e2a-docs/core/) · [CQRS](https://subhamviky.github.io/e2a-docs/cqrs/) · [Adaptive agents](https://subhamviky.github.io/e2a-docs/orchestration/) · [Build](https://subhamviky.github.io/e2a-docs/build/) · [Providers](https://subhamviky.github.io/e2a-docs/providers/) · [PDF manuals](https://github.com/subhamviky/e2a-docs/tree/main/pdf). The documents below explain the design behind them.
+**Looking for how to use the frameworks?** Start with the [Enterprise-to-Agentic (E2A) Framework: Guides and API Reference](https://subhamviky.github.io/e2a-docs/): [Core](https://subhamviky.github.io/e2a-docs/core/) · [CQRS](https://subhamviky.github.io/e2a-docs/cqrs/) · [Adaptive agents](https://subhamviky.github.io/e2a-docs/orchestration/) · [Build](https://subhamviky.github.io/e2a-docs/build/) · [Providers](https://subhamviky.github.io/e2a-docs/providers/) · [PDF manuals](https://github.com/subhamviky/e2a-docs/tree/main/pdf). The documents below explain the design behind them.
 
 | Repository | Documents |
 |---|---|
