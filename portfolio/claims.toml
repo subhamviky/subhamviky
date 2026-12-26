@@ -65,7 +65,7 @@ label = "documented"
 lens = ["architect", "platform"]
 evidence = [{ text = "capability-oriented-dsa", url = "https://github.com/subhamviky/capability-oriented-dsa" },
             { text = "Architecture journey", url = "https://github.com/subhamviky/e2a-framework/tree/main/docs/architecture-journey" },
-            { text = "Algorithms, run live", url = "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/capability-algorithms" }]
+            { text = "Algorithms, run live", url = "https://subhamviky.github.io/enterprise-agentic-showcase/capability-algorithms/" }]
 
 [[claim]]
 strength = "Systemic thinking to reusable capability"
@@ -207,7 +207,7 @@ label = "tested"
 lens = ["platform", "applied", "architect"]
 evidence = [{ text = "What each build changed", url = "https://github.com/subhamviky/a2c-framework#used-to-build-the-finance-portfolio-and-what-each-build-changed" },
             { text = "E2A AI-DLC design", url = "https://github.com/subhamviky/e2a-framework/blob/main/docs/design/aidlc/E2A_AIDLC_DESIGN.md" },
-            { text = "Engineering AI-DLC replay", url = "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/finance-assistant?tab=engineering" }]
+            { text = "Engineering AI-DLC replay", url = "https://subhamviky.github.io/enterprise-agentic-showcase/finance-assistant/?tab=engineering" }]
 
 [[claim]]
 strength = "One change gate, whoever writes the change"
@@ -229,4 +229,4 @@ evidence = [{ text = "Concrete agents design", url = "https://github.com/subhamv
             { text = "Offline evals", url = "https://github.com/subhamviky/e2a-managed-providers/blob/main/examples/concrete_agents/evals/README.md" },
             { text = "Live Gemini run", url = "https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/evidence/live-gemini-20261221.md" },
             { text = "Cloud Run run", url = "https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/evidence/cloud-run-20261221/README.md" },
-            { text = "Tour", url = "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/agent-patterns" }]
+            { text = "Tour", url = "https://subhamviky.github.io/enterprise-agentic-showcase/agent-patterns/" }]

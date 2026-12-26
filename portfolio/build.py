@@ -28,8 +28,7 @@ PDF = HERE / "Subham_Gupta_Engineering_Portfolio.pdf"
 PDF_STAMP = HERE / "pdf.sha256"
 BEGIN, END = "<!-- claims:begin -->", "<!-- claims:end -->"
 SITE_URL = "https://subhamviky.github.io/subhamviky/"
-ALLOWED = ("https://github.com/subhamviky/", "https://subhamviky.github.io/", "#",
-           "https://enterprise-agentic-showcase-cvbpnzmp8t3d5r8s8eoz7j.streamlit.app/")
+ALLOWED = ("https://github.com/subhamviky/", "https://subhamviky.github.io/", "#")
 # Text that must never reach the public document: employer-confidential figures and names, and private career content.
 FORBIDDEN = ["350M", "10,000", "300+", "Amazon", "sponsorship", "visa", "L6", "o2c-platform-hub",
              "Hyderabad", "Private |"]
