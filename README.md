@@ -6,6 +6,10 @@
 
 **My approach:** Understand the customer and the business outcome → ask **should we do/build this?** → define requirements and business invariants → **consume existing capabilities, extend or compose where justified, build only validated gaps** → implement, verify, and reuse proven patterns.
 
+**Where my frameworks fit:** E2A and A2C are not replacements for hyperscaler managed AI services or established agent frameworks. They are an enterprise extension layer around them — domain contracts, governed tool use, authorization and approvals, evaluation, auditability and transaction safety for a specific business vertical. Consume the managed capability first; extend it where enterprise invariants require; build only the validated gap.
+
+**With customers and partners:** my pattern is to enable consumption of the standard solution first, resolve adoption, integration and production issues with business users, customer IT and partners, and feed recurring needs back into reusable product and platform improvements.
+
 **Professional Agentic AI work:** Leading the agent creation for the core charges modules of an enterprise charges and settlement platform.
 
 **Positioning:** Agentic AI is the next consumption layer after native UI and APIs. It keeps every distributed-systems challenge (retries, idempotency, consistency across services) and adds new ones from probabilistic behaviour. As long-term custodian of charge calculation in an enterprise charges and settlement platform, I have kept transactional and ledger consistency as consumption moved from native UI to APIs, and I now carry the same guarantees into agent-based consumption.
