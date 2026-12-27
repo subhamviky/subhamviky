@@ -14,7 +14,7 @@
 
 **Positioning:** Agentic AI is the next consumption layer after native UI and APIs. It keeps every distributed-systems challenge (retries, idempotency, consistency across services) and adds new ones from probabilistic behaviour. As long-term custodian of charge calculation in an enterprise charges and settlement platform, I have kept transactional and ledger consistency as consumption moved from native UI to APIs, and I now carry the same guarantees into agent-based consumption.
 
-**Independent AI engineering:** E2A, A2C, integrated finance reference applications, and a GenAI assistant developed with synthetic data; selected workflows validated on Google Cloud with live Gemini inference. These are **not commercial production AI deployments**.
+**Independent AI engineering:** Production-derived reference implementations of E2A, A2C, integrated finance applications and a GenAI assistant. I translate invariants from 13+ years of enterprise platform, customer advisory and transactional-system experience into governed agentic architectures, validated with synthetic data, CI/emulator tests and selected live cloud/model execution. These are reference implementations, not customer production deployments.
 
 [LinkedIn](https://www.linkedin.com/in/subham-gupta-0a05a058/) · [Engineering Portfolio](https://subhamviky.github.io/subhamviky/) · **[E2A Framework Docs](https://subhamviky.github.io/e2a-docs/)** · [Enterprise Agentic Showcase](https://subhamviky.github.io/enterprise-agentic-showcase/) · [Agent Framework Studio](https://subhamviky.github.io/enterprise-agentic-showcase/framework-studio/) · [Finance GenAI Assistant — Interactive Replay](https://subhamviky.github.io/enterprise-agentic-showcase/finance-assistant/?tab=adaptive) · [GitHub](https://github.com/subhamviky)
 
@@ -22,7 +22,7 @@
 
 ## Agentic AI Engineering — Explore the Implementations
 
-My **independent engineering portfolio** demonstrates reusable agent infrastructure and governed enterprise finance workflows. Start with the [portfolio architecture and navigation guide](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md) for role-based reading paths and evidence boundaries.
+My **production-derived independent engineering portfolio** demonstrates reusable agent infrastructure and governed enterprise finance workflows, applying enterprise platform discipline to cloud-native and agentic technologies. Start with the [portfolio architecture and navigation guide](https://github.com/subhamviky/enterprise-agentic-showcase/blob/main/docs/PORTFOLIO_ARCHITECTURE_AND_NAVIGATION.md) for role-based reading paths and evidence boundaries.
 
 - **[Enterprise-to-Agentic (E2A) Framework Documentation](https://subhamviky.github.io/e2a-docs/)** — Quickstarts, guides and API reference for the whole framework family: [E2A Core](https://subhamviky.github.io/e2a-docs/core/), [CQRS](https://subhamviky.github.io/e2a-docs/cqrs/), [adaptive agents](https://subhamviky.github.io/e2a-docs/orchestration/), [building a service with AI-DLC, P0, G2C and A2C](https://subhamviky.github.io/e2a-docs/build/), and [six provider profiles](https://subhamviky.github.io/e2a-docs/providers/). Every sample runs on each build.
 - **[Enterprise Agentic Showcase](https://github.com/subhamviky/enterprise-agentic-showcase)** — Integrated demos, agent framework studio, finance scenarios, and architecture navigation.
@@ -31,7 +31,7 @@ My **independent engineering portfolio** demonstrates reusable agent infrastruct
 - **[Managed Providers](https://github.com/subhamviky/e2a-managed-providers)** — Managed AI service integrations behind E2A contracts, chosen by configuration.
 - **[Enterprise Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)** — Governed financial investigation, specialist delegation, and integration testing of managed MCP capabilities.
 
-**Evidence boundary:** Independent portfolio implementations and offline tests are distinct from recorded demonstrations and selected live cloud inference validation; none implies a commercial production Agentic AI deployment. My professional Agentic AI work is described separately above.
+**Evidence boundary:** Portfolio implementations combine offline tests, recorded demonstrations and selected live cloud inference validation; professional production experience and independent reference work are described separately throughout.
 
 ---
 
@@ -68,7 +68,7 @@ My work spans **13+ years of enterprise product engineering, customer advisory, 
 - **Customer-facing responsibility:** led enterprise customer and partner advisory, working with business users, IT teams, global systems integrators, product and operations teams to resolve 300+ annual escalations through RCA, corrective engineering and validation. I distinguish isolated configuration/integration problems from systemic platform deficiencies and turn recurring needs into product improvements.
 - **Platform responsibility:** own and evolve configurable calculation and service contracts used across transportation, settlement, carrier invoicing, disputes and downstream finance. Preserve transactional integrity, compatibility, authorization, extensibility and release reliability across dependent consumers.
 - **Technical leadership and implementation:** architecture, FR/NFRs, HLD/LLD, regular hands-on engineering, P0 investigations, cross-team initiatives and technical direction for 10+ senior engineers. An asynchronous execution improvement reduced month-end processing from 35 to 7 minutes (~80%), as reported in my professional experience.
-- **Consumption evolution:** native enterprise UI → service APIs/OData → **AI agents**. I lead the agent creation for the core charges modules of that platform, keeping the transactional and ledger consistency that held through UI and API consumption and handling the added risks of probabilistic behaviour. I do not claim a completed production AI platform deployment.
+- **Consumption evolution:** native enterprise UI → service APIs/OData → **AI agents**. I lead the agent creation for the core charges modules of that platform, keeping the transactional and ledger consistency that held through UI and API consumption and handling the added risks of probabilistic behaviour. The professional agent work is in exploration and initial creation; the production foundation is the charges platform itself.
 
 **Production experience is the foundation. Independent cloud and Agentic AI projects extend the technology-specific skills and explore additional probabilistic risks.**
 
@@ -96,7 +96,7 @@ My independent work shows the same approach with synthetic data: provider design
 
 Leading customer and partner advisory taught me to work directly with business users, customer IT teams and systems integrators, separate a one-off configuration problem from a systemic platform deficiency, and then fix the right one with corrective engineering and validation. I bring the same hands-on, customer-facing engineering to applied AI.
 
-The **[Enterprise Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)** investigates finance exceptions using grounded evidence, proposes policy-bounded resolutions and invokes deterministic business services only after authorization and independent human approval. It is a **synthetic-data reference application**, not an employer or customer deployment. It ran on Google Cloud with live Gemini inference, and the deployment surfaced real issues I fixed: credential formatting, identity-token issuer differences, Markdown-fenced JSON and unstable proposal identity.
+The **[Enterprise Finance GenAI Assistant](https://github.com/subhamviky/enterprise-finance-genai-assistant)** investigates finance exceptions using grounded evidence, proposes policy-bounded resolutions and invokes deterministic business services only after authorization and independent human approval. It is a **production-derived, synthetic-data reference application** that translates enterprise finance invariants into a governed agentic workflow. It ran on Google Cloud with live Gemini inference, and the deployment surfaced real issues I fixed: credential formatting, identity-token issuer differences, Markdown-fenced JSON and unstable proposal identity.
 
 The **[concrete agents](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/CONCRETE_AGENTS_DESIGN.md)** go one level down: a carrier-invoice discrepancy investigation that starts from the business case and use cases, then works through tools, MCP, retrieval, model reasoning and A2A delegation, with a deterministic approval boundary, an offline eval gate and a threat model.
 
@@ -148,7 +148,7 @@ The independent integrated finance landscape was exercised on **real Google Clou
 | Concrete agents | Governed capabilities on E2A with per-tenant MCP sessions and quote-span grounded answers; an 81-case offline eval gate (golden and prompt-injection) in CI. The authenticated A2A specialist ran once on Cloud Run (2026-12-21, five of five smoke steps, then torn down; [evidence](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/evidence/cloud-run-20261221/README.md)). A live Gemini API free-tier run was recorded on 2026-12-21 and CI replays the recording ([report](https://github.com/subhamviky/e2a-managed-providers/blob/main/docs/design/evidence/live-gemini-20261221.md)). |
 | Specs and traceability | Requirements/invariant IDs linked to code and tests with CI link checks; link checks alone do not establish behavioral correctness. |
 
-**Evidence boundary:** these are independent reference implementations and selected synthetic-data validation paths. They do **not** establish commercial AI operations at scale, production SLAs, or multi-team organizational adoption of the independent frameworks.
+**Evidence boundary:** these are production-derived reference implementations validated through selected synthetic-data, cloud and live-model paths; commercial AI operations, production SLAs and multi-team adoption are separate evidence categories.
 
 [Integrated GenAI implementation](https://github.com/subhamviky/enterprise-finance-genai-assistant) · [Evaluation report](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/EVALUATION_REPORT.md) · [Platform leverage](https://github.com/subhamviky/enterprise-finance-genai-assistant/blob/main/docs/engineering/product/platform-leverage.md)
 
@@ -210,7 +210,7 @@ I map engineering **responsibilities**, not superficial technology labels: busin
 
 Each "Challenges handled" link opens a table of the distributed-system and AI-specific challenges that framework handles, each with the class or method and the test behind it.
 
-These are complementary, evolving reference capabilities, **not claims of commercial products or production equivalence to every managed platform**.
+These are complementary, evolving reference capabilities for extending managed platforms with enterprise domain controls.
 
 A business-oriented walkthrough of how applications consume the family is in the [Agent Framework Studio](https://subhamviky.github.io/enterprise-agentic-showcase/framework-studio/) (read-only; no generation UI, no live execution).
 
@@ -232,7 +232,7 @@ A business-oriented walkthrough of how applications consume the family is in the
 
 ## Claim and Evidence Discipline
 
-I distinguish **professional production experience**, **independent architectural exploration**, **implemented code**, **CI/emulator tests**, **real-cloud synthetic execution**, **live-model validation**, **recorded demonstrations**, and **directional designs**. Not every provider adapter or execution path has the same validation status. I do not equate independent reference implementations with commercial production AI operations.
+I distinguish **professional production experience**, **independent architectural exploration**, **implemented code**, **CI/emulator tests**, **real-cloud synthetic execution**, **live-model validation**, **recorded demonstrations**, and **directional designs**. Not every provider adapter or execution path has the same validation status, and each path is labelled by its evidence level.
 
 ---
 
@@ -244,7 +244,7 @@ I distinguish **professional production experience**, **independent architectura
 
 ## Independence, Confidentiality and Attribution
 
-Independent, AI-assisted architecture R&D informed by professional experience and public concepts. Synthetic data and independently developed implementations only; no employer source code, confidential customer information or proprietary implementation details. Technology names are for comparison and do not imply endorsement.
+Independent, AI-assisted architecture R&D informed by 13+ years of professional enterprise production experience and public concepts. Synthetic data and independently developed implementations only; no employer source code, confidential customer information or proprietary implementation details. Technology names are for comparison and do not imply endorsement.
 
 ## Connect
 
